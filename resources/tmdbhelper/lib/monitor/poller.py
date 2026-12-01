@@ -1,5 +1,9 @@
+import xbmc
 from tmdbhelper.lib.addon.plugin import get_condvisibility, get_infolabel
 from jurialmunkey.window import WindowChecker
+
+# Kine (Kodi fork for Meta Quest) can destroy the GUI surface while the process keeps running
+is_gui_suspended = getattr(xbmc, 'isGuiSuspended', lambda: False)
 
 POLL_MIN_INCREMENT = 0.2
 POLL_MID_INCREMENT = 1
@@ -143,6 +147,10 @@ class Poller(WindowChecker):
         return get_condvisibility(ON_SCREENSAVER)
 
     @property
+    def is_on_gui_suspended(self):
+        return is_gui_suspended()
+
+    @property
     def is_on_modal(self):
         if self.is_current_window_xml(WINDOW_XML_MODAL):
             return True
@@ -198,12 +206,17 @@ class Poller(WindowChecker):
 
     def poller(self):
         while not self.update_monitor.abortRequested() and not self.exit:
-            self.get_current_base_window()
-            self.get_current_window()
-
             if self.get_window_property('ServiceStop', is_home=True):
                 self.exit = True
                 break
+
+            # Sit idle without checking windows while there is no GUI surface to update
+            if self.is_on_gui_suspended:
+                self._on_idle(POLL_MAX_INCREMENT)
+                continue
+
+            self.get_current_base_window()
+            self.get_current_window()
 
             # sit idle when on fullscreen video and treat like screensaver
             if self.is_on_fullscreen:
