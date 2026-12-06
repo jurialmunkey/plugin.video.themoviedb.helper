@@ -2240,10 +2240,6 @@ msgctxt "#32597"
 msgid "Use TMDb numbers, ask for a group, or use the current group. Individual players can override this choice."
 msgstr "Utilise la numérotation TMDb, demande un groupe ou utilise le groupe actuel. Chaque lecteur peut remplacer ce choix."
 
-msgctxt "#32598"
-msgid "Statistics"
-msgstr "Statistiques"
-
 msgctxt "#32599"
 msgid "Choose providers to receive playback activity. Clear all selections to disable scrobbling."
 msgstr "Choisissez les fournisseurs qui recevront l'activité de lecture. Désélectionnez tout pour désactiver le scrobbling."
@@ -2551,10 +2547,6 @@ msgstr "Choisissez un fournisseur de liste de suivi, installez-en un ou sélecti
 msgctxt "#32678"
 msgid "Choose a collection provider, install one, or select None to disable collection lists."
 msgstr "Choisissez un fournisseur de collection, installez-en un ou sélectionnez Aucun pour désactiver les listes de collection."
-
-msgctxt "#32679"
-msgid "Choose a statistics provider, install one, or select None to disable statistics lists."
-msgstr "Choisissez un fournisseur de statistiques, installez-en un ou sélectionnez Aucun pour désactiver les listes de statistiques."
 
 msgctxt "#32680"
 msgid "Choose a supported sync provider to install or enable."

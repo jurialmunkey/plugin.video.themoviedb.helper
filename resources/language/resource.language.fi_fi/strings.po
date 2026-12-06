@@ -308,8 +308,8 @@ msgstr "Täsmää KAIKKI arvot"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
-msgid "Also accepts X days relative from today in the format T-X or T+X (e.g. T-10 is ten days ago)"
-msgstr "Hyväksyy myös X päivää suhteessa tähän päivään muodossa \"T-X\" tai \"T+X\" (esim. T-10 tarkoittaa kymmenen päivää sitten)"
+msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
+msgstr ""
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -350,8 +350,8 @@ msgstr "Haluatko varmasti lisätä tämän Trakt-listan Kodin kirjastoon?"
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Halautko päivittää kirjaston Trakt-listoista nyt?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1220,18 +1220,18 @@ msgstr "fanart-kuvat"
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
-msgid "Constructing Players"
-msgstr "Rakennetaan soittimia"
+msgid "Constructing players"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32375"
-msgid "Retrieving Item Details"
-msgstr "Noudetaan kohteen tietoja"
+msgid "Retrieving item details"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32376"
-msgid "Building Player Dialog"
-msgstr "Rakennetaan soittimen ikkunaa"
+msgid "Building players dialog"
+msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32387"
@@ -1526,10 +1526,8 @@ msgstr "Poista suosikeista"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32492"
-msgid "{} already exists in {}!\\nDo you wish to remove this item from the list?"
+msgid "{} already exists in {}!"
 msgstr ""
-"{} on jo kohteessa {}!\n"
-"Haluatko poistaa kohteen listalta?"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32493"
@@ -1548,8 +1546,8 @@ msgstr "Luo uusi solmu"
 
 #: /resources/tmdbhelper/lib/items/container.py
 msgctxt "#32496"
-msgid "Add/Remove as Custom Node"
-msgstr "Lisää/poista mukautetuista solmuista"
+msgid "Add node"
+msgstr ""
 
 
 
@@ -1752,5 +1750,5 @@ msgstr "Soittimet"
 
 #: /resources/settings.xml
 msgctxt "#32027"
-msgid "Clear default players"
-msgstr "Tyhjennä oletussoittimet"
+msgid "Successfully cleared {} sync data"
+msgstr ""

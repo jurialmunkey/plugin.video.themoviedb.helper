@@ -2769,11 +2769,6 @@ msgid "Episode player"
 msgstr "剧集播放器"
 
 #: /resources/settings.xml
-msgctxt "#32598"
-msgid "Statistics"
-msgstr "统计"
-
-#: /resources/settings.xml
 msgctxt "#32599"
 msgid "Choose providers to receive playback activity. Clear all selections to disable scrobbling."
 msgstr "选择接收播放活动的提供商。清空所有选择即可关闭播放同步。"
@@ -3157,11 +3152,6 @@ msgstr "选择观看列表提供商、安装一个，或选择「无」以关闭
 msgctxt "#32678"
 msgid "Choose a collection provider, install one, or select None to disable collection lists."
 msgstr "选择合集提供商、安装一个，或选择「无」以关闭合集列表。"
-
-#: /resources/settings.xml
-msgctxt "#32679"
-msgid "Choose a statistics provider, install one, or select None to disable statistics lists."
-msgstr "选择统计提供商、安装一个，或选择「无」以关闭统计列表。"
 
 #: /resources/settings.xml
 msgctxt "#32680"

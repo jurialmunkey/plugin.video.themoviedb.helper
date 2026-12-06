@@ -1776,8 +1776,8 @@ msgstr "Aggiornamento rapido"
 
 #: /resources/settings.xml
 msgctxt "#32395"
-msgid "Directory timings"
-msgstr "Tempi di creazione delle directory"
+msgid "Timer reports"
+msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32397"

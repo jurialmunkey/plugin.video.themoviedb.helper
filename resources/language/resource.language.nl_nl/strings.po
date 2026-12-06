@@ -307,8 +307,8 @@ msgstr "Overeenkomen met ALLE waarden"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
-msgid "Also accepts X days relative from today in the format T-X or T+X (e.g. T-10 is ten days ago)"
-msgstr "Accepteert ook X dagen relatief vanaf vandaag in het formaat T-X of T+X (bijv. T-10 is tien dagen geleden)"
+msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
+msgstr ""
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -349,8 +349,8 @@ msgstr "Weet je zeker dat je deze Trakt lijst aan je Kodi bibliotheek wilt toevo
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Wilt u de bibliotheek nu bijwerken vanuit de Trakt lijst(en)?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1219,18 +1219,18 @@ msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
-msgid "Constructing Players"
-msgstr "Spelers bouwen"
+msgid "Constructing players"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32375"
-msgid "Retrieving Item Details"
-msgstr "Item details ophalen"
+msgid "Retrieving item details"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32376"
-msgid "Building Player Dialog"
-msgstr "Spelers dialoogvenster bouwen"
+msgid "Building players dialog"
+msgstr ""
 
 
 #: /resources/lib/script/router.py
@@ -1472,5 +1472,5 @@ msgstr "spelers"
 
 #: /resources/settings.xml
 msgctxt "#32027"
-msgid "Clear default players"
-msgstr "Standaard spelers wissen"
+msgid "Successfully cleared {} sync data"
+msgstr ""

@@ -1713,8 +1713,8 @@ msgstr "Zaktualizowano listę dozwolonych dostawców"
 
 #: /resources/lib/script/method.py
 msgctxt "#32439"
-msgid "The provider allowlist has been updated. Please note that updating provider details requires the item cache to be refreshed. The item cache can be deleted in the expert settings section."
-msgstr "Lista dozwolonych dostawców została zaktualizowana. Pamiętaj, że aktualizacja danych dostawcy wymaga odświeżenia pamięci podręcznej pozycji. Pamięć podręczną można usunąć w sekcji ustawień eksperckich."
+msgid "The provider allowlist has been updated."
+msgstr ""
 
 #: /resources/lib/player/configure.py
 msgctxt "#32440"

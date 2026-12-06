@@ -47,7 +47,10 @@ class CollectionClient:
                 return
             # Recheck the shared cooldown after waking; workers must not all
             # issue their preallocated requests together after a 429 pause.
-            time.sleep(delay)
+            self.wait(delay)
+
+    def wait(self, delay):
+        time.sleep(delay)
 
     def get_request_delay(self, details):
         with self.lock:
@@ -102,7 +105,7 @@ class CollectionClient:
         delay = self.get_retry_delay(retry_after, attempt)
         if status == 429:
             self.set_cooldown(delay)
-        time.sleep(delay)
+        self.wait(delay)
 
     def set_cooldown(self, delay):
         with self.lock:
@@ -111,7 +114,7 @@ class CollectionClient:
     def retry_connection_error(self, label, attempt):
         if attempt == self.attempts - 1:
             raise CollectionAPIError(f'{label}: connection failed') from None
-        time.sleep(2 ** attempt)
+        self.wait(2 ** attempt)
 
     def get_export(self, snapshot_date):
         name = f'collection_ids_{snapshot_date:%m_%d_%Y}.json.gz'

@@ -48,7 +48,7 @@ class Downloader(object):
             kodi_log(f'URL is not of a valid schema: {url}', 1)
             return False
         try:
-            response = requests.head(url, allow_redirects=True, auth=cred)
+            response = requests.head(url, allow_redirects=True, auth=cred, timeout=10.000)
             if response.status_code < 300:
                 kodi_log(f'URL check passed for {url}: Status code [{response.status_code}]', 1)
                 return True

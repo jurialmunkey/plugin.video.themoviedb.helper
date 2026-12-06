@@ -3583,3 +3583,18 @@ msgstr ""
 msgctxt "#32772"
 msgid "Choose which extra fanart slots (fanart1 to fanart9) are included when cycling image sources such as Art(fanart{x}). The main fanart is always included."
 msgstr ""
+
+#: /resources/tmdbhelper/lib/script/method/tmdb.py
+msgctxt "#32773"
+msgid "Choose media type"
+msgstr ""
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32774"
+msgid "List name"
+msgstr ""
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32775"
+msgid "List description"
+msgstr ""
