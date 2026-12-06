@@ -22,6 +22,7 @@ from tmdbhelper.lib.query.database.episode_parent import FindQueriesDatabaseEpis
 from tmdbhelper.lib.query.database.trakt_id import FindQueriesDatabaseTraktID
 from tmdbhelper.lib.query.database.identifier import FindQueriesDatabaseIdentifier
 from tmdbhelper.lib.query.database.user_ratings import FindQueriesDatabaseUserRatings
+from tmdbhelper.lib.query.database.cooldown import FindQueriesDatabaseCooldown
 
 
 class FindQueriesDatabase(
@@ -45,6 +46,7 @@ class FindQueriesDatabase(
     FindQueriesDatabaseTraktID,
     FindQueriesDatabaseIdentifier,
     FindQueriesDatabaseUserRatings,
+    FindQueriesDatabaseCooldown,
 ):
     cache_filename = 'ItemQueries.db'
 
@@ -101,6 +103,7 @@ class FindQueriesDatabase(
             'external_ids': self.external_ids_columns,
             'identifier': self.identifier_columns,
             'user_ratings': self.user_ratings_columns,
+            'cooldown': self.cooldown_columns,
         }
 
     def __init__(self):

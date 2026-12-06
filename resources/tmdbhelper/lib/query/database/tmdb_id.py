@@ -1,6 +1,7 @@
 import operator
 from tmdbhelper.lib.files.dbdata import DatabaseStatements
 from jurialmunkey.ftools import cached_property
+from tmdbhelper.lib.query.database.cooldown import TMDbIDCooldown
 
 
 class TableID:
@@ -41,8 +42,21 @@ class TableID:
             values=self.values,
             conditions=self.conditions))
 
+    @property
+    def cooldown_keys(self):
+        return (*self.func_args, *self.values)
+
+    @cached_property
+    def cooldown(self):
+        return TMDbIDCooldown(self.parent, self.cooldown_keys)
+
     def set_id(self):
+        if self.cooldown.is_active:
+            return
+
         if not self.tmdb_id or not self.tmdb_type:
+            # Failed requests return an empty response and must not start a cooldown.
+            self.cooldown.set() if self.func_data else None
             return
 
         statement_insert = DatabaseStatements.insert_or_ignore(self.table, ('tmdb_id', 'tmdb_type'))
@@ -76,6 +90,11 @@ class TableFindID(TableID):
     @property
     def func_args(self):
         return ('find', self.data_id)
+
+    @property
+    def cooldown_keys(self):
+        # A find succeeds for one tmdb_type and not another, so both source and type are part of the key.
+        return (*self.func_args, self.external_source, self.tmdb_type)
 
     @property
     def func_kwgs(self):
