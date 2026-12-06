@@ -588,8 +588,8 @@ msgstr "Ein weiteres Element hinzufügen?"
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Soll die Bibliothek jetzt aus der/den Trakt-Liste(n) aktualisiert werden?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1851,8 +1851,8 @@ msgstr "Aus Favoriten entfernen"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32492"
-msgid "{} already exists in {}!\\nDo you wish to remove this item from the list?"
-msgstr "{} existiert bereits in {}!\\nDiesen Eintrag aus der Liste entfernen?"
+msgid "{} already exists in {}!"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32493"

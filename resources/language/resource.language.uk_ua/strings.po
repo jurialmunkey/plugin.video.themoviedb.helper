@@ -307,8 +307,8 @@ msgstr "Підбирати ВСІ значення"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
-msgid "Also accepts X days relative from today in the format T-X or T+X (e.g. T-10 is ten days ago)"
-msgstr "Також допускає X днів відносно сьогоднішнього дня в форматі T-X або T+X (напр. T-10 = десять днів тому)"
+msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
+msgstr ""
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -349,8 +349,8 @@ msgstr "Додати список Trakt до локальної медіатек
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Оновити медіатеку із списків Trakt зараз?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1219,18 +1219,18 @@ msgstr "фанарт"
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
-msgid "Constructing Players"
-msgstr "Будуємо плеєри"
+msgid "Constructing players"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32375"
-msgid "Retrieving Item Details"
-msgstr "Отримання відомостей"
+msgid "Retrieving item details"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32376"
-msgid "Building Player Dialog"
-msgstr "Будуємо вікно плеєру"
+msgid "Building players dialog"
+msgstr ""
 
 
 
@@ -1507,8 +1507,8 @@ msgstr "Сертифікація ( < або = )"
 
 #: /resources/tmdbhelper/lib/api/tmdb/discover.py
 msgctxt "#32488"
-msgid "Certification ( > або = )"
-msgstr "Сертифікація ( > або = )"
+msgid "Certification ( > or = )"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/sync.py
 msgctxt "#32489"
@@ -1527,8 +1527,8 @@ msgstr "Видалити з улюблених"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32492"
-msgid "{} already exists in {}!\\nDo you wish to remove this item from the list?"
-msgstr "{} вже додано до {}!\\Видалити цей елемент зі списку?"
+msgid "{} already exists in {}!"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32493"
@@ -1547,8 +1547,8 @@ msgstr "Створити новий вузол"
 
 #: /resources/tmdbhelper/lib/items/container.py
 msgctxt "#32496"
-msgid "Add/Remove as Custom Node"
-msgstr "Додати/Видалити в якості користувацького вузла"
+msgid "Add node"
+msgstr ""
 
 
 
@@ -1755,5 +1755,5 @@ msgstr "Плеєри"
 
 #: /resources/settings.xml
 msgctxt "#32027"
-msgid "Clear default players"
-msgstr "Скинути стандартні плеєри"
+msgid "Successfully cleared {} sync data"
+msgstr ""

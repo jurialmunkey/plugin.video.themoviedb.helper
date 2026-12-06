@@ -42,6 +42,7 @@ class KeyboardInputter(SafeThread):
 
     def run(self):
         while self.loop_condition:
-            self.xbmc_monitor.waitForAbort(self.poll)
+            if self.xbmc_monitor.waitForAbort(self.poll):
+                break
             self.timeout -= self.poll
             self.poller()

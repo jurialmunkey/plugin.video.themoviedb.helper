@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="plugin.video.themoviedb.helper"
-version="6.22.6"
+version="6.22.7"
 name="TMDb Helper"
 provider-name="jurialmunkey">
 <requires>
@@ -46,5 +46,9 @@ provider-name="jurialmunkey">
     <screenshot>resources/screenshot-01.jpg</screenshot>
     <screenshot>resources/screenshot-02.jpg</screenshot>
   </assets>
+  <news>- Extrafanart cycles through its slots without repeats; new setting to choose which slots are used
+- fanart.tv image URLs are requoted without importing requests
+- Ratings cache retries entries with missing provider values, and rolls back if a save fails
+- Monitor polling pauses while Kine has the GUI suspended</news>
 </extension>
 </addon>

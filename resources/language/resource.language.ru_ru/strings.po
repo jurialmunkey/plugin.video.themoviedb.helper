@@ -396,12 +396,8 @@ msgstr "Совпадает со ВСЕМИ значениями"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
-msgid ""
-"Also accepts X days relative from today in the format T-X or T+X (e.g. T-10 "
-"is ten days ago)"
+msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
 msgstr ""
-"Также допускает X дней относительно сегодняшнего дня в формате T-X или T+X "
-"(например, T-10 — десять дней назад)"
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -446,8 +442,8 @@ msgstr "Добавить этот список Trakt в локальную ме�
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Обновить медиатеку из списков Trakt сейчас?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1324,18 +1320,18 @@ msgstr "фанарт"
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
-msgid "Constructing Players"
-msgstr "Построение проигрывателей"
+msgid "Constructing players"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32375"
-msgid "Retrieving Item Details"
-msgstr "Получение сведений"
+msgid "Retrieving item details"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32376"
-msgid "Building Player Dialog"
-msgstr "Построение окна проигрывателя"
+msgid "Building players dialog"
+msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32387"
@@ -1644,9 +1640,8 @@ msgstr "Удалить из избранного"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32492"
-msgid ""
-"{} already exists in {}!\\nDo you wish to remove this item from the list?"
-msgstr "{} уже существует в {}!\\nВы хотите удалить этот элемент из списка?"
+msgid "{} already exists in {}!"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32493"
@@ -1665,8 +1660,8 @@ msgstr "Создать новый узел"
 
 #: /resources/tmdbhelper/lib/items/container.py
 msgctxt "#32496"
-msgid "Add/Remove as Custom Node"
-msgstr "Добавить/Удалить как пользовательский узел"
+msgid "Add node"
+msgstr ""
 
 
 
@@ -1713,8 +1708,8 @@ msgstr "Добавить в {}"
 
 #: /resources/settings.xml
 msgctxt "#32529"
-msgid "Scrobble items played via TMDbHelper"
-msgstr "Скробблинг воспроизводимого через TMDbHelper"
+msgid "Scrobble items on Trakt while watching"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/sync.py
 msgctxt "#32530"

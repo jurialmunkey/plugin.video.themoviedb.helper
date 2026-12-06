@@ -1941,7 +1941,7 @@ msgstr "Zaktualizowano listę dozwolonych dostawców"
 #: /resources/lib/script/method.py
 msgctxt "#32439"
 msgid "The provider allowlist has been updated."
-msgstr "Lista dozwolonych dostawców została zaktualizowana."
+msgstr "Zaktualizowano listę dozwolonych dostawców."
 
 #: /resources/lib/player/configure.py
 msgctxt "#32440"
