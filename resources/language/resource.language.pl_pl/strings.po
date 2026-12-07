@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: XBMC-Addons\n"
 "Report-Msgid-Bugs-To: alanwww1@xbmc.org\n"
 "POT-Creation-Date: 2014-10-26 17:05+0000\n"
-"PO-Revision-Date: 2026-12-06 12:00+0100\n"
+"PO-Revision-Date: 2026-12-07 12:00+0100\n"
 "Last-Translator: 3vtv\n"
 "Language-Team: POLISH\n"
 "Language: pl_PL\n"
@@ -149,7 +149,7 @@ msgstr "Angielski (Stany Zjednoczone Ameryki)"
 
 msgctxt "#30019"
 msgid "Esperanto (None)"
-msgstr "Esperanto (brak)"
+msgstr "Esperanto (n.d.)"
 
 msgctxt "#30020"
 msgid "Spanish (Spain)"
@@ -339,7 +339,7 @@ msgstr "Uwierzytelnianie nie powiodło się."
 #: /resources/lib/downloader.py
 msgctxt "#32056"
 msgid "Either the username or password were invalid. Would you like to try again?"
-msgstr "Nazwa użytkownika lub hasło są nieprawidłowe. Czy chcesz spróbować ponownie?"
+msgstr "Nieprawidłowa nazwa użytkownika lub hasło. Czy chcesz spróbować ponownie?"
 
 #: /resources/lib/downloader.py
 msgctxt "#32057"
@@ -659,7 +659,7 @@ msgstr "Wyczyść historię wyszukiwania"
 #: /resources/lib/context.py
 msgctxt "#32122"
 msgid "XBMCVFS reports unable to create path"
-msgstr "XBMCVFS zgłasza brak możliwości utworzenia ścieżki"
+msgstr "XBMCVFS zgłasza, że nie można utworzyć ścieżki"
 
 #: /resources/lib/context.py
 msgctxt "#32123"
@@ -713,7 +713,7 @@ msgid ""
 "This limit is set to ensure that the APIs providing data for free are respected."
 msgstr ""
 "Dodawanie list Trakt do biblioteki jest ograniczone do [B]{}[/B] seriali i [B]{}[/B] filmów na listę.\n"
-"Limit ten ma na celu zapewnienie poszanowania zasad API udostępniających dane bezpłatnie."
+"Limit ten chroni bezpłatne interfejsy API przed przeciążeniem."
 
 #: /resources/lib/context.py
 msgctxt "#32166"
@@ -1013,7 +1013,7 @@ msgstr "Podobne"
 #: /resources/tmdbhelper/lib/addon/consts.py
 msgctxt "#32238"
 msgid "Scripted"
-msgstr "Scenariusz"
+msgstr "Fabularny"
 
 #: /resources/lib/plugin.py
 msgctxt "#32225"
@@ -1103,12 +1103,12 @@ msgstr "Kinowe"
 #: /resources/lib/userdiscover.py
 msgctxt "#32245"
 msgid "Digital"
-msgstr "Cyfrowe"
+msgstr "Wydanie cyfrowe"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32246"
 msgid "Physical"
-msgstr "Fizyczne"
+msgstr "Nośnik fizyczny"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32247"
@@ -1445,7 +1445,7 @@ msgstr "Dodaj do polubionych list"
 #: /resources/lib/trakt/api.py
 msgctxt "#32316"
 msgid "Successfully {} list!"
-msgstr "Pomyślnie {} listę!"
+msgstr "Udało się {} listę!"
 
 #: /resources/lib/trakt/api.py
 msgctxt "#32317"
@@ -1465,12 +1465,12 @@ msgstr "Usuń z polubionych list"
 #: /resources/lib/trakt/api.py
 msgctxt "#32320"
 msgid "unliked"
-msgstr "odlubione"
+msgstr "odlubić"
 
 #: /resources/lib/trakt/api.py
 msgctxt "#32321"
 msgid "liked"
-msgstr "polubione"
+msgstr "polubić"
 
 #: /addon.xml
 msgctxt "#32322"
@@ -1640,7 +1640,7 @@ msgstr "Czy chcesz teraz dodać tę pozycję do biblioteki?"
 #: /resources/settings.xml
 msgctxt "#32363"
 msgid "Resolve delay (s)"
-msgstr "Opóźnienie rozwiązania (s)"
+msgstr "Opóźnienie rozwiązywania linku (s)"
 
 #: /resources/settings.xml
 msgctxt "#32377"
@@ -1690,7 +1690,7 @@ msgstr "Oceny online w monitorze"
 #: /resources/settings.xml
 msgctxt "#32373"
 msgid "Resolve library STRM only"
-msgstr "Ogranicz rozwiązywanie do plików STRM biblioteki"
+msgstr "Ogranicz rozwiązywanie linków do plików STRM biblioteki"
 
 #: /resources/settings.xml
 msgctxt "#32388"
@@ -2221,7 +2221,7 @@ msgstr "Ocenione"
 #: /resources/settings.xml
 msgctxt "#32522"
 msgid "TMDb options"
-msgstr "Opcje TMDB"
+msgstr "Opcje TMDb"
 
 #: /resources/tmdbhelper/lib/api/tmdb/useritemmethods.py
 msgctxt "#32524"
@@ -2281,7 +2281,7 @@ msgstr "Moje ulubione"
 #: /resources/tmdbhelper/lib/script/discover/trakt.py
 msgctxt "#32539"
 msgid "Streaming now"
-msgstr "Obecnie w streamingu"
+msgstr "Dostępne w streamingu"
 
 #: /resources/tmdbhelper/lib/script/discover/trakt.py
 msgctxt "#32540"
@@ -3032,7 +3032,7 @@ msgstr "Wybierz i dostosuj dostępne definicje playerów."
 #: /resources/settings.xml
 msgctxt "#32652"
 msgid "Ask for a TMDb rating after watching an item when signed in to TMDb."
-msgstr "Pytaj o ocenę TMDb po obejrzeniu pozycji po zalogowaniu do TMDb."
+msgstr "Pytaj o ocenę w TMDb po obejrzeniu pozycji (wymaga zalogowania do TMDb)."
 
 #: /resources/settings.xml
 msgctxt "#32653"
@@ -3192,7 +3192,7 @@ msgstr "Używaj grafiki TMDbHelper zamiast clearlogo dostarczanego przez monitor
 #: /resources/settings.xml
 msgctxt "#32687"
 msgid "Set how long the dummy video plays when resolving playback, in seconds."
-msgstr "Ustaw, jak długo odtwarzane jest fikcyjne wideo podczas rozwiązywania odtwarzania, w sekundach."
+msgstr "Ustaw czas odtwarzania fikcyjnego wideo podczas uruchamiania strumienia, w sekundach."
 
 #: /resources/settings.xml
 msgctxt "#32688"
@@ -3202,7 +3202,7 @@ msgstr "Ustaw opóźnienie po zatrzymaniu fikcyjnego wideo przed kontynuowaniem 
 #: /resources/settings.xml
 msgctxt "#32689"
 msgid "Restrict URL resolving to library STRM playback."
-msgstr "Ogranicz rozwiązywanie adresów URL do odtwarzania plików STRM biblioteki."
+msgstr "Ogranicz rozwiązywanie linków do odtwarzania plików STRM biblioteki."
 
 #: /resources/settings.xml
 msgctxt "#32690"
@@ -3497,7 +3497,7 @@ msgstr "Ustawienia Trakt"
 #: /resources/settings.xml
 msgctxt "#32750"
 msgid "Configure Trakt list caching, genre icons, and next-episode calendar checks."
-msgstr "Skonfiguruj buforowanie list Trakt, ikony gatunków oraz sprawdzanie kalendarza pod kątem następnych odcinków."
+msgstr "Skonfiguruj pamięć podręczną list Trakt, ikony gatunków oraz sprawdzanie kalendarza pod kątem następnych odcinków."
 
 #: /resources/settings.xml
 msgctxt "#32751"
@@ -3604,3 +3604,18 @@ msgstr "Dodatkowe sloty fanartów do wyświetlania cyklicznego"
 msgctxt "#32772"
 msgid "Choose which extra fanart slots (fanart1 to fanart9) are included when cycling image sources such as Art(fanart{x}). The main fanart is always included."
 msgstr "Wybierz, które dodatkowe sloty fanartów (fanart1 do fanart9) mają być uwzględnione podczas cyklicznego wyświetlania źródeł obrazów, takich jak Art(fanart{x}). Główny fanart jest zawsze uwzględniany."
+
+#: /resources/tmdbhelper/lib/script/method/tmdb.py
+msgctxt "#32773"
+msgid "Choose media type"
+msgstr "Wybierz typ mediów"
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32774"
+msgid "List name"
+msgstr "Nazwa listy"
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32775"
+msgid "List description"
+msgstr "Opis listy"
