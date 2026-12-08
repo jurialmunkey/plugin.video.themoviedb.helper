@@ -1,6 +1,7 @@
 from tmdbhelper.lib.addon.plugin import get_condvisibility, get_setting
 from jurialmunkey.ftools import cached_property
 from tmdbhelper.lib.monitor.images import ImageManipulations
+from tmdbhelper.lib.monitor.titleparser import PVRTitleParser
 from tmdbhelper.lib.items.listitem import ListItem
 from tmdbhelper.lib.api.mapping import get_empty_item
 from tmdbhelper.lib.query.database.identifier import make_identifier_id
@@ -11,11 +12,13 @@ class MonitorItemDetails(ImageManipulations):
     allow_tvshowtitle_query = ('seasons', 'episodes', 'multi')
     allow_title_query = ('movies', 'tvshows', 'actors', 'sets', 'multi')
     allow_label_query = ('movies', 'tvshows', 'actors', 'sets', 'multi')
+    allow_channelname_query = ('multi', )
     allow_episode = ('episodes', 'multi')
     allow_season = ('seasons', 'episodes', 'multi')
     allow_base_id = ('movies', 'tvshows', 'actors', 'sets')
     allow_episode_year = ('seasons', 'episodes', )
     allow_year = ('movies', 'tvshows', )
+    allow_title_parsing = ('multi', )
 
     container_dbtype_to_tmdb_type = {
         'movies': 'movie',
@@ -164,7 +167,7 @@ class MonitorItemDetails(ImageManipulations):
         return self.fuzzy_dbtype
 
     @cached_property
-    def query(self):
+    def raw_query(self):
         query = ''
         if not query and self.dbtype in self.allow_tvshowtitle_query:
             query = self.get_infolabel('tvshowtitle')
@@ -172,7 +175,21 @@ class MonitorItemDetails(ImageManipulations):
             query = self.get_infolabel('title')
         if not query and self.dbtype in self.allow_label_query:
             query = self.get_infolabel('label')
+        if not query and self.dbtype in self.allow_channelname_query:
+            query = self.get_infolabel('ChannelName')
         return query
+
+    @cached_property
+    def title_parser(self):
+        return PVRTitleParser(self.raw_query)
+
+    @cached_property
+    def is_title_parsing(self):
+        return self.dbtype in self.allow_title_parsing
+
+    @cached_property
+    def query(self):
+        return self.title_parser.query if self.is_title_parsing else self.raw_query
 
     @cached_property
     def year(self):
@@ -190,14 +207,22 @@ class MonitorItemDetails(ImageManipulations):
     def season(self):
         if self.dbtype not in self.allow_season:
             return
-        season = self.get_infolabel('season')
+        season = self.get_infolabel('season') or self.parsed_season
         return season if season or season == 0 else None
 
     @cached_property
     def episode(self):
         if self.dbtype not in self.allow_episode:
             return
-        return self.get_infolabel('episode') or None
+        return self.get_infolabel('episode') or self.parsed_episode or None
+
+    @cached_property
+    def parsed_season(self):
+        return self.title_parser.season if self.is_title_parsing else None
+
+    @cached_property
+    def parsed_episode(self):
+        return self.title_parser.episode if self.is_title_parsing else None
 
     @cached_property
     def imdb_id(self):
