@@ -164,11 +164,6 @@ class ListItemMonitorFinaliser:
         self.set_property('monitor.episode', item.episode)
         return item
 
-    @cached_property
-    def listitem(self):
-        listitem = self.listitem_monitor_functions._last_listitem = self.item.listitem
-        return listitem
-
     def finalise(self):
         # Initial checks for item
         if not self.initial_checks():
@@ -185,18 +180,56 @@ class ListItemMonitorFinaliser:
 
 
 class ListItemMonitorFinaliserContainerMethod(ListItemMonitorFinaliser):
+    """
+    Kodi's render thread reads an item added to the container without a lock, so later details
+    are merged into the item's details and added as a new item rather than set on the added one
+    """
+
+    is_added = False
+
+    @cached_property
+    def listitem(self):
+        return self.get_listitem()
+
+    def get_listitem(self):
+        return self.item.listitem
+
+    @cached_property
+    def window_id(self):
+        return self.listitem_monitor_functions.cur_window
+
+    @cached_property
+    def container_id(self):
+        return self.listitem_monitor_functions._listcontainer
+
+    @property
+    def is_replaced(self):
+        """A later item, or the blank item on exit, took this item's place in the container"""
+        return self.is_added and self.listitem_monitor_functions._last_listitem is not self.listitem
+
+    def add_listitem(self):
+        self.add_item_listcontainer(self.listitem, self.window_id, self.container_id)
+        self.listitem_monitor_functions._last_listitem = self.listitem
+        self.is_added = True
+
+    def update_listitem(self, item_details, details):
+        with self.mutex_lock:
+            if self.is_replaced:
+                return
+            item_details.update(details)
+            self.listitem = self.item.get_listitem()
+            if self.is_added:
+                self.add_listitem()
 
     def start_process_default(self):
         with self.mutex_lock:
-            self.add_item_listcontainer(self.listitem)  # Add item to container
+            self.add_listitem()
 
     def set_ratings(self, ratings):
-        with self.mutex_lock:
-            self.listitem.setProperties(ratings)
+        self.update_listitem(self.item.item['infoproperties'], ratings)
 
     def set_artwork(self, artwork):
-        with self.mutex_lock:
-            self.listitem.setArt(artwork)
+        self.update_listitem(self.item.item['art'], artwork)
 
     def initial_checks(self):
         if not self.item:

@@ -141,10 +141,16 @@ class ListItemMonitorFunctions(CommonMonitorFunctions, ListItemInfoGetter):
     def on_scroll(self):
         return
 
+    def clear_listcontainer(self):
+        """Add a blank item, and stop the last item's ratings and artwork from adding it back"""
+        with self.service_monitor.mutex_lock:
+            self.add_item_listcontainer(ListItem().get_listitem())
+            self._last_listitem = None
+
     def on_exit(self, is_done=True):
 
         if self._listcontainer:
-            self.add_item_listcontainer(ListItem().get_listitem())
+            self.clear_listcontainer()
 
         self.clear_properties()
 
