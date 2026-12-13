@@ -1,6 +1,6 @@
 from tmdbhelper.lib.addon.plugin import get_setting
 from jurialmunkey.window import get_property, wait_for_property
-from tmdbhelper.lib.monitor.listitemtools import ListItemMonitorFunctions
+from tmdbhelper.lib.monitor.listitemtools import ServiceListItemMonitorFunctions
 from tmdbhelper.lib.monitor.cronjob import CronJobMonitor
 from tmdbhelper.lib.monitor.player import PlayerMonitor
 from tmdbhelper.lib.monitor.update import UpdateMonitor
@@ -31,7 +31,7 @@ class ServiceMonitor(Poller):
         self.run_cron_job()
         self.run_images_monitor()
 
-        self.listitem_funcs = ListItemMonitorFunctions(self)
+        self.listitem_funcs = ServiceListItemMonitorFunctions(self)
 
         get_property('ServiceStarted', 'True')
 

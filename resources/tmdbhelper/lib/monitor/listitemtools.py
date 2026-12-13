@@ -3,6 +3,7 @@ from tmdbhelper.lib.addon.plugin import get_condvisibility, get_localized
 from tmdbhelper.lib.addon.logger import kodi_try_except
 from tmdbhelper.lib.monitor.common import CommonMonitorFunctions
 from tmdbhelper.lib.monitor.listitemgetter import ListItemInfoGetter
+from tmdbhelper.lib.monitor.pollerstate import PollerWindowStateGetters
 from tmdbhelper.lib.monitor.listitemfinaliser import ListItemMonitorFinaliserContainerMethod, ListItemMonitorFinaliserWindowMethod
 from tmdbhelper.lib.items.listitem import ListItem
 
@@ -149,3 +150,11 @@ class ListItemMonitorFunctions(CommonMonitorFunctions, ListItemInfoGetter):
 
         if is_done:
             self.get_property('IsUpdating', clear_property=True)
+
+
+class ServiceListItemMonitorFunctions(PollerWindowStateGetters, ListItemMonitorFunctions):
+    """ListItem monitor driven by the service monitor, reading the window state of its poll tick"""
+
+    @property
+    def window_state(self):
+        return self.service_monitor.window_state
