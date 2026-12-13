@@ -45,6 +45,10 @@ class MonitorItemDetails(ImageManipulations):
     def get_skin_settings(self):
         return self.parent.skin_settings
 
+    def get_property_window(self):
+        """ Share the Home window kept by the parent rather than fetching it again for each item """
+        return self.parent.property_window
+
     @property
     def is_extended(self):
         if not self.skin_settings.is_enabled('DisableExtendedProperties'):

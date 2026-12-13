@@ -9,7 +9,8 @@ class ListItemInfoGetter(BaseItemInfoGetter):
     # ==========
 
     def get_cur_item(self):
-        return self._item.get_identifier()
+        """ Identifier read from Kodi when setup_current_item() made the item for this check """
+        return self._item.identifier
 
     def get_cur_info(self):
         """

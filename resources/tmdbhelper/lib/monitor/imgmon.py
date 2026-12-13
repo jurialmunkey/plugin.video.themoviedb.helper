@@ -36,6 +36,7 @@ class RemoteArtwork:
 class ImagesMonitor(SafeThread, PollerWindowStateGetters, ListItemInfoGetter, ImageManipulations, Poller):
     _artwork_skin_settings = ('EnableCrop', 'EnableBlur', 'EnableDesaturate', 'EnableColors', )
     _enabled_skin_settings = ('Service', *_artwork_skin_settings, )
+    is_on_scroll = False  # Updates continue while scrolling so Container.Scrolling is not read
 
     _allow_list = ('crop', 'blur', 'desaturate', 'colors', )
     _prewarm_allow_list = ('crop', 'blur', )
@@ -60,7 +61,6 @@ class ImagesMonitor(SafeThread, PollerWindowStateGetters, ListItemInfoGetter, Im
         self.exit = False
         self.update_monitor = parent.update_monitor
         self.remote_artwork = RemoteArtwork()
-        self._allow_on_scroll = True  # Allow updating while scrolling
         self._parent = parent
         self.properties = set()
         self.properties_lock = RLock()  # Image workers set properties from their own threads
@@ -88,8 +88,6 @@ class ImagesMonitor(SafeThread, PollerWindowStateGetters, ListItemInfoGetter, Im
         if not self.image_workers.is_idle:
             return False
         if self.container_item == self._unpositioned_container_item:
-            return False
-        if self.is_on_scroll:
             return False
         if self.is_artwork_disabled:
             return False
@@ -249,11 +247,6 @@ class ImagesMonitor(SafeThread, PollerWindowStateGetters, ListItemInfoGetter, Im
 
     def _on_listitem(self):
         self.on_listitem()
-        self._on_idle(POLL_MIN_INCREMENT)
-
-    def _on_scroll(self):
-        if self._allow_on_scroll:
-            return self._on_listitem()
         self._on_idle(POLL_MIN_INCREMENT)
 
     def _on_clear(self):
