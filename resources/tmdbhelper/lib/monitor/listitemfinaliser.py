@@ -1,4 +1,4 @@
-from tmdbhelper.lib.addon.plugin import get_condvisibility, get_setting
+from tmdbhelper.lib.addon.plugin import get_setting
 from tmdbhelper.lib.addon.thread import SafeThread
 from jurialmunkey.ftools import cached_property
 
@@ -15,7 +15,7 @@ class ListItemMonitorFinaliser:
     def artwork_enabled(self):
         if not get_setting('use_online_artwork'):
             return False
-        return get_condvisibility("!Skin.HasSetting(TMDbHelper.DisableArtwork)")
+        return not self.listitem_monitor_functions.skin_settings.is_enabled('DisableArtwork')
 
     @property
     def baseitem_properties(self):

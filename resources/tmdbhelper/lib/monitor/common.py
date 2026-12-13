@@ -1,10 +1,11 @@
 from threading import Lock
 from jurialmunkey.ftools import cached_property
 from tmdbhelper.lib.addon.logger import kodi_try_except
-from tmdbhelper.lib.addon.plugin import get_condvisibility, get_setting
+from tmdbhelper.lib.addon.plugin import get_setting
 from tmdbhelper.lib.api.contains import CommonContainerAPIs
 from tmdbhelper.lib.monitor.ratings import MonitorPartialRatings
 from jurialmunkey.window import WindowPropertySetter
+from tmdbhelper.lib.monitor.skinsettings import SkinSettingsGetter
 
 
 class CommonMonitorDetails(CommonContainerAPIs):
@@ -67,7 +68,7 @@ class CommonMonitorDetails(CommonContainerAPIs):
     def is_ratings_enabled(self):
         if not get_setting('use_online_ratings'):
             return False
-        return get_condvisibility('!Skin.HasSetting(TMDbHelper.DisableRatings)')
+        return not self.skin_settings.is_enabled('DisableRatings')
 
     @property
     def ratings_mode(self):
@@ -205,7 +206,7 @@ class CommonMonitorItem:
             self.clear_property(k)
 
 
-class CommonMonitorFunctions(WindowPropertySetter, CommonMonitorDetails):
+class CommonMonitorFunctions(SkinSettingsGetter, WindowPropertySetter, CommonMonitorDetails):
     def __init__(self):
         self.cur_item_instance = None
         self.pre_item_instance = None

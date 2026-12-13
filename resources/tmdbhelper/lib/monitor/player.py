@@ -197,7 +197,7 @@ class PlayerItem():
             return {}
         if not get_setting('use_online_artwork'):
             return {}
-        if get_condvisibility("Skin.HasSetting(TMDbHelper.DisableArtwork)"):
+        if self._parent.skin_settings.is_enabled('DisableArtwork'):
             return {}
         return self.artwork
 
@@ -377,7 +377,7 @@ class PlayerMonitor(Player, CommonMonitorFunctions):
         )
 
     def update_crop(self):
-        if get_condvisibility("!Skin.HasSetting(TMDbHelper.EnableCrop)"):
+        if not self.skin_settings.is_enabled('EnableCrop'):
             return
 
         clearlogo = self.get_clearlogo()
@@ -387,7 +387,7 @@ class PlayerMonitor(Player, CommonMonitorFunctions):
             self.previous_clearlogo = clearlogo
 
     def update_blur(self):
-        if get_condvisibility("!Skin.HasSetting(TMDbHelper.EnableBlur)"):
+        if not self.skin_settings.is_enabled('EnableBlur'):
             return
 
         art = self.player_item.get_artwork()

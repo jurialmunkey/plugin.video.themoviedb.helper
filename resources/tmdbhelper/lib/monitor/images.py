@@ -9,6 +9,7 @@ from xbmc import skinHasImage, Monitor
 from tmdbhelper.lib.addon.plugin import get_infolabel, get_condvisibility, IMAGECACHE, ADDON
 from tmdbhelper.lib.monitor.imagecycle import ImageArtworkCycle
 from jurialmunkey.window import WindowPropertySetter
+from tmdbhelper.lib.monitor.skinsettings import SkinSettingsGetter
 from jurialmunkey.parser import try_int, try_float
 from tmdbhelper.lib.files.futils import make_path
 from tmdbhelper.lib.addon.thread import SafeThread
@@ -484,7 +485,7 @@ class ImageArtworkGetter():
         return self.built_artwork.get(item.format(x=x)[4:-1])
 
 
-class ImageManipulations(WindowPropertySetter):
+class ImageManipulations(SkinSettingsGetter, WindowPropertySetter):
     def get_infolabel(self, info):
         return get_infolabel(f'ListItem.{info}')
 
@@ -534,27 +535,27 @@ class ImageManipulations(WindowPropertySetter):
     def get_image_manipulation_configs(self, built_artwork=None):
         return (
             {'method': 'crop',
-                'active': lambda: get_condvisibility("Skin.HasSetting(TMDbHelper.EnableCrop)"),
+                'active': lambda: self.skin_settings.is_enabled('EnableCrop'),
                 'images': lambda: self.get_artwork(
                     source=CROPIMAGE_SOURCE,
                     build_fallback=True,
                     built_artwork=built_artwork)},
             {'method': 'blur',
-                'active': lambda: get_condvisibility("Skin.HasSetting(TMDbHelper.EnableBlur)"),
+                'active': lambda: self.skin_settings.is_enabled('EnableBlur'),
                 'images': lambda: self.get_artwork(
                     source=self.get_property('Blur.SourceImage'),
                     build_fallback=True,
                     built_artwork=built_artwork)
                 or self.get_blur_fallback()},
             {'method': 'desaturate',
-                'active': lambda: get_condvisibility("Skin.HasSetting(TMDbHelper.EnableDesaturate)"),
+                'active': lambda: self.skin_settings.is_enabled('EnableDesaturate'),
                 'images': lambda: self.get_artwork(
                     source=self.get_property('Desaturate.SourceImage'),
                     build_fallback=True,
                     built_artwork=built_artwork)
                 or self.get_property('Desaturate.Fallback')},
             {'method': 'colors',
-                'active': lambda: get_condvisibility("Skin.HasSetting(TMDbHelper.EnableColors)"),
+                'active': lambda: self.skin_settings.is_enabled('EnableColors'),
                 'images': lambda: self.get_artwork(
                     source=self.get_property('Colors.SourceImage'),
                     build_fallback=True,

@@ -18,12 +18,12 @@ CV_USE_LISTITEM = (
     "Window.IsVisible(tvguide)]")
 
 
+def get_container_item(container, is_listitem):
+    return 'ListItem.' if is_listitem else f'{container}ListItem({{}}).'
+
+
 def container_item(container='Container.'):
-    return (
-        'ListItem.'
-        if get_condvisibility(CV_USE_LISTITEM) else
-        f'{container}ListItem({{}}).'
-    )
+    return get_container_item(container, get_condvisibility(CV_USE_LISTITEM))
 
 
 def container(widget_id=''):

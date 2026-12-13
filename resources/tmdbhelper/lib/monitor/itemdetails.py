@@ -38,19 +38,24 @@ class MonitorItemDetails(ImageManipulations):
     infolabels
     """
 
+    @cached_property
+    def skin_settings(self):
+        return self.get_skin_settings()
+
+    def get_skin_settings(self):
+        return self.parent.skin_settings
+
     @property
     def is_extended(self):
-        return get_condvisibility((
-            '!Skin.HasSetting(TMDbHelper.DisableExtendedProperties) | '
-            '!String.IsEmpty(Window.Property(TMDbHelper.EnableExtendedProperties))'
-        ))
+        if not self.skin_settings.is_enabled('DisableExtendedProperties'):
+            return True
+        return get_condvisibility('!String.IsEmpty(Window.Property(TMDbHelper.EnableExtendedProperties))')
 
     @property
     def is_translation(self):
-        return get_condvisibility((
-            'Skin.HasSetting(TMDbHelper.EnableTranslationProperties) | '
-            '!String.IsEmpty(Window.Property(TMDbHelper.EnableTranslationProperties))'
-        ))
+        if self.skin_settings.is_enabled('EnableTranslationProperties'):
+            return True
+        return get_condvisibility('!String.IsEmpty(Window.Property(TMDbHelper.EnableTranslationProperties))')
 
     @cached_property
     def infolabel_property_tmdb_type(self):
@@ -127,7 +132,7 @@ class MonitorItemDetails(ImageManipulations):
 
     @cached_property
     def is_pvr_lookups(self):
-        return get_condvisibility("!Skin.HasSetting(TMDbHelper.DisablePVR)")
+        return not self.skin_settings.is_enabled('DisablePVR')
 
     @cached_property
     def is_container_content_lookups(self):

@@ -1,5 +1,5 @@
 import xbmc
-from tmdbhelper.lib.addon.plugin import get_condvisibility, get_infolabel
+from tmdbhelper.lib.addon.plugin import get_infolabel
 from jurialmunkey.window import WindowChecker
 from tmdbhelper.lib.monitor.pollerstate import PollerWindowState
 
@@ -10,8 +10,6 @@ POLL_MIN_INCREMENT = 0.2
 POLL_MID_INCREMENT = 1
 POLL_MAX_INCREMENT = 2
 
-
-CV_DISABLED = "!Skin.HasSetting(TMDbHelper.Service)"
 
 WINDOW_PROPERTY_MODAL = ("ServicePause")
 WINDOW_XML_MODAL = (
@@ -54,8 +52,6 @@ WINDOW_XML_INFODIALOG = (
 
 CV_USE_LOCAL_WINDOWIDS = "Skin.String(TMDbHelper.UseLocalWindowIDs)"
 
-CV_SCROLL = "Container.Scrolling"
-
 WINDOW_XML_CONTEXT = (
     "DialogContextMenu.xml",
     "DialogVideoManager.xml",
@@ -64,14 +60,12 @@ WINDOW_XML_CONTEXT = (
     "DialogPictureInfo.xml",
 )
 
-ON_SCREENSAVER = "System.ScreenSaverActive"
-
 ON_FULLSCREEN = "Window.IsVisible(VideoFullScreen.xml)"
 WINDOW_XML_FULLSCREEN = ('VideoFullScreen.xml', )
 
 
 class Poller(WindowChecker):
-    _cond_on_disabled = CV_DISABLED
+    _enabled_skin_settings = ('Service', )  # Monitor is disabled unless one of these skin settings is enabled
     _cleared_property = False
 
     def _on_idle(self, wait_time=30):
@@ -148,11 +142,11 @@ class Poller(WindowChecker):
 
     @property
     def is_on_disabled(self):
-        return get_condvisibility(self._cond_on_disabled)
+        return not any((self.window_state.skin_settings.is_enabled(i) for i in self._enabled_skin_settings))
 
     @property
     def is_on_screensaver(self):
-        return get_condvisibility(ON_SCREENSAVER)
+        return self.update_monitor.is_screensaver_active
 
     @property
     def is_on_gui_suspended(self):
@@ -174,7 +168,7 @@ class Poller(WindowChecker):
 
     @property
     def is_on_scroll(self):
-        return get_condvisibility(CV_SCROLL)
+        return self.window_state.is_scrolling
 
     @property
     def is_on_listitem(self):
@@ -206,7 +200,7 @@ class Poller(WindowChecker):
 
     @property
     def is_on_infodialog(self):
-        return any((get_condvisibility(f'Window.IsVisible({i})') for i in WINDOW_XML_INFODIALOG))
+        return self.is_current_window_xml(WINDOW_XML_INFODIALOG)
 
     def poller(self):
         while not self.update_monitor.abortRequested() and not self.exit:
