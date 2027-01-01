@@ -139,7 +139,7 @@ class ItemMapperMethods:
                 'iso_country': get_blanks_none(translation['iso_3166_1']),
                 'iso_language': get_blanks_none(translation['iso_639_1']),
                 'title': get_blanks_none(translation['data'].get('title') or translation['data'].get('name')),
-                'plot': get_blanks_none(translation['data'].get('overview')),
+                'plot': get_blanks_none(translation['data'].get('overview') or translation['data'].get('biography')),
                 'tagline': get_blanks_none(translation['data'].get('tagline')),
             } for translation in results
         ]

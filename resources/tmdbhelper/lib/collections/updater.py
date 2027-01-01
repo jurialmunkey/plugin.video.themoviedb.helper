@@ -4,6 +4,7 @@ from datetime import datetime, timedelta, timezone
 from http.client import HTTPException
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
+from jurialmunkey.ftools import cached_property
 from tmdbhelper.lib.collections.client import (
     CollectionClient, CollectionAPIError, RequestBudgetExceeded, get_utc_timestamp)
 from tmdbhelper.lib.collections.runtime_database import RuntimeCollectionDatabase
@@ -27,6 +28,15 @@ class BudgetedCollectionClient(CollectionClient):
 
     def check_abort(self):
         if self.abort():
+            raise RequestBudgetExceeded('Collection maintenance stopped')
+
+    @cached_property
+    def xbmc_monitor(self):
+        from xbmc import Monitor
+        return Monitor()
+
+    def wait(self, delay):
+        if self.xbmc_monitor.waitForAbort(delay):
             raise RequestBudgetExceeded('Collection maintenance stopped')
 
     def reserve_daily_request(self):

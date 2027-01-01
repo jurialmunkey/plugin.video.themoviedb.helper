@@ -113,6 +113,7 @@ class ItemListSyncData(ItemListSyncDataProperties, ItemListSyncDataMethods):
         'plays': ('plays', True, 0, ),
         'runtime': ('runtime', True, 0, ),
         'collected': ('collection_last_collected_at', True, '', ),
+        'added': ('watchlist_listed_at', True, '', ),
         'airdate': ('last_watched_at', True, '', ),
         'todays': ('last_watched_at', True, '', ),
         'lastweek': ('last_watched_at', True, '', ),

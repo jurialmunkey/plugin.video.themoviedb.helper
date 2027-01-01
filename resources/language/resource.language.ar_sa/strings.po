@@ -602,8 +602,8 @@ msgstr "إضافة عنصر آخر؟"
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "هل ترغب في تحديث المكتبة من قائمة/قوائم Trakt الآن؟"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
