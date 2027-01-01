@@ -960,7 +960,7 @@ msgstr ""
 
 #: /resources/lib/plugin.py
 msgctxt "#32210"
-msgid "Liked Lists"
+msgid "Your Liked Lists"
 msgstr ""
 
 #: /resources/lib/plugin.py
@@ -1794,7 +1794,7 @@ msgstr ""
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32411"
-msgid "Providers"
+msgid "Watch Providers"
 msgstr ""
 
 #: /resources/lib/api/tmdb/discover.py
@@ -2495,7 +2495,7 @@ msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32019"
-msgid "Fanart.tv key"
+msgid "Fanart.tv client key"
 msgstr ""
 
 #: /resources/settings.xml
@@ -2715,7 +2715,7 @@ msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32591"
-msgid "Provider priority"
+msgid "Ratings provider priority"
 msgstr ""
 
 #: /resources/settings.xml
@@ -2955,7 +2955,7 @@ msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32641"
-msgid "Choose the folder containing custom TMDb watch-provider icons."
+msgid "Choose the folder containing custom TMDb watch provider icons."
 msgstr ""
 
 #: /resources/settings.xml
@@ -2965,7 +2965,7 @@ msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32643"
-msgid "Retrieve background artwork for watch-provider entries."
+msgid "Retrieve background artwork for watch provider entries."
 msgstr ""
 
 #: /resources/settings.xml
@@ -3090,7 +3090,7 @@ msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32668"
-msgid "Open settings"
+msgid "MDbList settings"
 msgstr ""
 
 #: /resources/settings.xml
@@ -3597,4 +3597,9 @@ msgstr ""
 #: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
 msgctxt "#32775"
 msgid "List description"
+msgstr ""
+
+#: /resources/settings.xml
+msgctxt "#32776"
+msgid "Sync providers"
 msgstr ""

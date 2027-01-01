@@ -801,7 +801,7 @@
                 </setting>
             </group>
             <group id="4" label="32028">
-                <setting id="ratings_providers" type="action" label="32411" help="32582">
+                <setting id="ratings_providers" type="action" label="32581" help="32582">
                     <level>0</level>
                     <data>RunScript(plugin.video.themoviedb.helper,configure_ratings_providers,return_settings=true)</data>
                     <control type="button" format="action">
@@ -870,7 +870,7 @@
             </group>
         </category>
         <category id="accounts" label="32403" help="">
-            <group id="1" label="32411">
+            <group id="1" label="32776">
                 <setting id="sync_provider_watched" type="string" label="32408" help="32548">
                     <level>0</level>
                     <default></default>
