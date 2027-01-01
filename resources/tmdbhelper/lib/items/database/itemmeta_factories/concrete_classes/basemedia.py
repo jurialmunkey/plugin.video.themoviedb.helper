@@ -419,7 +419,7 @@ class MediaItem(BaseItem):
         return infoproperties
 
     @staticmethod
-    def get_collected_date(timestamp):
+    def get_local_date(timestamp):
         return format_date_obj(convert_timestamp(timestamp, utc_convert=True), '%Y-%m-%d')
 
     def get_infoproperties_ranks(self, infoproperties):
@@ -429,7 +429,8 @@ class MediaItem(BaseItem):
         for column, name, func in (
             ('favorites_rank', 'favorites_rank', None),
             ('watchlist_rank', 'watchlist_rank', None),
-            ('collection_last_collected_at', 'collected_date', self.get_collected_date),
+            ('collection_last_collected_at', 'collected_date', self.get_local_date),
+            ('dropped_hidden_at', 'dropped_date', self.get_local_date),
         ):
             rank = func_get(func_dbc('item_sync_state'), column)
             if not rank:
