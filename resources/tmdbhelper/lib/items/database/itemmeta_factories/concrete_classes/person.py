@@ -1,5 +1,6 @@
 from tmdbhelper.lib.items.database.itemmeta_factories.concrete_classes.baseclass import BaseItem
 from tmdbhelper.lib.items.database.itemmeta_factories.concrete_classes.basemedia import MediaItem
+from tmdbhelper.lib.items.database.itemmeta_factories.concrete_classes.baseroutes import MediaItemInfoLabelItemRoutes
 from tmdbhelper.lib.addon.tmdate import age_difference
 from tmdbhelper.lib.addon.plugin import get_localized
 
@@ -13,13 +14,16 @@ class Person(BaseItem):
         (('art_fanart', None), 'fanart'),
     )
 
+    infolabels_dbcitem_routes = (
+        MediaItemInfoLabelItemRoutes.english_plot,
+    )
+
     infoproperties_person_routes = (
         ('birthday', 'birthday'),
         ('deathday', 'deathday'),
         ('department', 'known_for_department'),
         ('aliases', 'also_known_as'),
         ('born', 'place_of_birth'),
-        ('biography', 'biography'),
         ('numitems.tmdb.cast', 'total_cast'),
         ('numitems.tmdb.movies.cast', 'total_movies_cast'),
         ('numitems.tmdb.tvshows.cast', 'total_tvshows_cast'),
@@ -89,6 +93,7 @@ class Person(BaseItem):
             infoproperties[ikey] = value
         infoproperties['age'] = self.get_age()
         infoproperties['gender'] = self.get_gender()
+        infoproperties['biography'] = self.infolabels['plot']  # Includes the English fallback
         infoproperties['tmdb_type'] = 'person'
         return infoproperties
 

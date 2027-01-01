@@ -2,9 +2,10 @@ from jurialmunkey.ftools import cached_property
 from jurialmunkey.window import get_current_window
 from tmdbhelper.lib.addon.plugin import get_infolabel, get_condvisibility, get_skindir
 import tmdbhelper.lib.monitor.utils as monitor_utils
+from tmdbhelper.lib.monitor.skinsettings import SkinSettingsGetter
 
 
-class BaseItemInfoGetter:
+class BaseItemInfoGetter(SkinSettingsGetter):
 
     """
     Basic Details

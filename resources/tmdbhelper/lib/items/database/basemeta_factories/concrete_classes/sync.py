@@ -45,6 +45,10 @@ class CollectedDate(SimpleCache):
     keys = ('collection_last_collected_at', )
 
 
+class DroppedDate(SimpleCache):
+    keys = ('dropped_hidden_at', )
+
+
 class LastPlayed(SimpleCache):
     keys = ('last_watched_at', 'playback_paused_at')
     cached_data_keys = ('MAX(ifnull(last_watched_at, ""), ifnull(playback_paused_at, "")) as lastplayed', )
@@ -55,6 +59,7 @@ class ItemSyncState(SimpleCache):
 
     keys = (
         *PlayCount.keys, *WatchedCount.keys, *AiredCount.keys, *PlayProgress.keys,
-        *FavoritesRank.keys, *WatchlistRank.keys, *CollectedDate.keys, *LastPlayed.keys,
+        *FavoritesRank.keys, *WatchlistRank.keys, *CollectedDate.keys, *DroppedDate.keys,
+        *LastPlayed.keys,
     )
     cached_data_keys = (*keys, *LastPlayed.cached_data_keys)

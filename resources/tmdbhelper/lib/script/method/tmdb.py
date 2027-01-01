@@ -84,14 +84,17 @@ def delete_itemtype(mediatype=None, confirmation=True, **kwargs):
 
     routes = {
         'movie': {
+            'label': get_localized(342),
             'baseitems': ('movie', 'collection', ),
             'tables': (),
         },
         'tvshow': {
+            'label': get_localized(20343),
             'baseitems': ('tvshow', 'season', 'episode', ),
             'tables': (),
         },
         'all': {
+            'label': get_localized(593),
             'baseitems': ('person', 'tvshow', 'season', 'episode', 'movie', 'collection', ),
             'tables': ('user_art', ),
         },
@@ -99,7 +102,7 @@ def delete_itemtype(mediatype=None, confirmation=True, **kwargs):
 
     if not mediatype:
         choices = [i for i in routes.keys()]
-        x = Dialog().select('Choose mediatype', choices)
+        x = Dialog().select(get_localized(32773), [routes[i]['label'] for i in choices])
         if x == -1:
             return
         mediatype = choices[x]

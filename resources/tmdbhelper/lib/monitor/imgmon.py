@@ -6,7 +6,7 @@ from tmdbhelper.lib.monitor.imageworkers import ImageManipulationWorkers
 from tmdbhelper.lib.monitor.itemdetails import MonitorItemDetails
 from tmdbhelper.lib.monitor.poller import Poller, POLL_MIN_INCREMENT
 from tmdbhelper.lib.monitor.listitemgetter import ListItemInfoGetter
-from tmdbhelper.lib.addon.plugin import get_condvisibility
+from tmdbhelper.lib.monitor.pollerstate import PollerWindowState, PollerWindowStateGetters
 from tmdbhelper.lib.addon.tmdate import set_timestamp, get_timestamp
 from tmdbhelper.lib.addon.logger import kodi_try_except
 from tmdbhelper.lib.addon.thread import SafeThread
@@ -33,21 +33,10 @@ class RemoteArtwork:
         self[item] = data
 
 
-class ImagesMonitor(SafeThread, ListItemInfoGetter, ImageManipulations, Poller):
-    _cond_on_disabled = (
-        "!Skin.HasSetting(TMDbHelper.Service) + "
-        "!Skin.HasSetting(TMDbHelper.EnableCrop) + "
-        "!Skin.HasSetting(TMDbHelper.EnableBlur) + "
-        "!Skin.HasSetting(TMDbHelper.EnableDesaturate) + "
-        "!Skin.HasSetting(TMDbHelper.EnableColors)")
-
-    _cond_service_disabled = "!Skin.HasSetting(TMDbHelper.Service)"
-
-    _cond_artwork_disabled = (
-        "!Skin.HasSetting(TMDbHelper.EnableCrop) + "
-        "!Skin.HasSetting(TMDbHelper.EnableBlur) + "
-        "!Skin.HasSetting(TMDbHelper.EnableDesaturate) + "
-        "!Skin.HasSetting(TMDbHelper.EnableColors)")
+class ImagesMonitor(SafeThread, PollerWindowStateGetters, ListItemInfoGetter, ImageManipulations, Poller):
+    _artwork_skin_settings = ('EnableCrop', 'EnableBlur', 'EnableDesaturate', 'EnableColors', )
+    _enabled_skin_settings = ('Service', *_artwork_skin_settings, )
+    is_on_scroll = False  # Updates continue while scrolling so Container.Scrolling is not read
 
     _allow_list = ('crop', 'blur', 'desaturate', 'colors', )
     _prewarm_allow_list = ('crop', 'blur', )
@@ -63,8 +52,6 @@ class ImagesMonitor(SafeThread, ListItemInfoGetter, ImageManipulations, Poller):
     _next_refresh_increment = 10  # Reupdate idle item every ten seconds for extrafanart TODO: Allow skin to set value?
     _this_refresh_increment = 3   # How long to wait for ListItem.Art() availability check
 
-    _cond_current_window_images = "Skin.HasSetting(TMDbHelper.EnableCurrentWindowImages)"
-
     def __init__(self, parent):
         SafeThread.__init__(self)
         self.artwork_cycles = ImageArtworkCycles()
@@ -74,11 +61,11 @@ class ImagesMonitor(SafeThread, ListItemInfoGetter, ImageManipulations, Poller):
         self.exit = False
         self.update_monitor = parent.update_monitor
         self.remote_artwork = RemoteArtwork()
-        self._allow_on_scroll = True  # Allow updating while scrolling
         self._parent = parent
         self.properties = set()
         self.properties_lock = RLock()  # Image workers set properties from their own threads
         self.image_workers = ImageManipulationWorkers()
+        self.window_state = PollerWindowState(self.home_window)  # Forced updates from the service can arrive before the first tick
 
     def reset_current_item(self):
         self.cur_item = 0
@@ -94,7 +81,7 @@ class ImagesMonitor(SafeThread, ListItemInfoGetter, ImageManipulations, Poller):
 
     @property
     def is_artwork_disabled(self):
-        return get_condvisibility(self._cond_artwork_disabled)
+        return not any((self.skin_settings.is_enabled(i) for i in self._artwork_skin_settings))
 
     @property
     def is_prewarm_allowed(self):
@@ -102,19 +89,17 @@ class ImagesMonitor(SafeThread, ListItemInfoGetter, ImageManipulations, Poller):
             return False
         if self.container_item == self._unpositioned_container_item:
             return False
-        if self.is_on_scroll:
-            return False
         if self.is_artwork_disabled:
             return False
         return True
 
     @property
     def is_service_disabled(self):
-        return get_condvisibility(self._cond_service_disabled)
+        return not self.skin_settings.is_enabled('Service')
 
     @property
     def is_current_window_images(self):
-        return get_condvisibility(self._cond_current_window_images)
+        return self.skin_settings.is_enabled('EnableCurrentWindowImages')
 
     # Unused method see update_artwork comments further below
     """
@@ -262,11 +247,6 @@ class ImagesMonitor(SafeThread, ListItemInfoGetter, ImageManipulations, Poller):
 
     def _on_listitem(self):
         self.on_listitem()
-        self._on_idle(POLL_MIN_INCREMENT)
-
-    def _on_scroll(self):
-        if self._allow_on_scroll:
-            return self._on_listitem()
         self._on_idle(POLL_MIN_INCREMENT)
 
     def _on_clear(self):

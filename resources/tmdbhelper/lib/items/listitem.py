@@ -372,10 +372,7 @@ class _Image(_ListItem):
         self.is_folder = False
 
     def set_infotag(self, listitem):
-        listitem.setInfo('pictures', {
-            'title': self.label,
-            'picturepath': self.url,
-        })
+        listitem.getPictureInfoTag()  # Marks a picture item; get_listitem() already sets its label and path
         return listitem
 
 

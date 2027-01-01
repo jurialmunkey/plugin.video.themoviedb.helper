@@ -307,8 +307,8 @@ msgstr "Corresponde a TODO valor"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
-msgid "Also accepts X days relative from today in the format T-X or T+X (e.g. T-10 is ten days ago)"
-msgstr "Também aceita X dias relativos a partir de hoje no formato T-X ou T+X (por exemplo, T-10 é dez dias atrás)"
+msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
+msgstr ""
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -349,8 +349,8 @@ msgstr "Tem certeza de que deseja adicionar esta lista Trakt à sua biblioteca K
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Deseja actualizar a biblioteca da(s) lista(s) Trakt agora?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1205,18 +1205,18 @@ msgstr "fanart"
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
-msgid "Constructing Players"
-msgstr "Construindo leitores"
+msgid "Constructing players"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32375"
-msgid "Retrieving Item Details"
-msgstr "Recuperando detalhes do item"
+msgid "Retrieving item details"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32376"
-msgid "Building Player Dialog"
-msgstr "Criando caixa de diálogo do leitor"
+msgid "Building players dialog"
+msgstr ""
 
 
 
@@ -1662,5 +1662,5 @@ msgstr "Leitores"
 
 #: /resources/settings.xml
 msgctxt "#32027"
-msgid "Clear default players"
-msgstr "Limpar leitores padrão"
+msgid "Successfully cleared {} sync data"
+msgstr ""

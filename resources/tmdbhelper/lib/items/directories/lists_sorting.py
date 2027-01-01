@@ -31,6 +31,14 @@ def get_sort_methods(info=None):
             'params': {'sort_by': 'collected', 'sort_how': 'desc'},
             'allowlist': ('sync_collection',)},
         {
+            'name': f'{get_localized(32287)}: {get_localized(570)} {get_localized(584)}',
+            'params': {'sort_by': 'added', 'sort_how': 'asc'},
+            'allowlist': ('sync_watchlist', 'sync_watchlist_released', 'sync_watchlist_anticipated',)},
+        {
+            'name': f'{get_localized(32287)}: {get_localized(570)} {get_localized(585)}',
+            'params': {'sort_by': 'added', 'sort_how': 'desc'},
+            'allowlist': ('sync_watchlist', 'sync_watchlist_released', 'sync_watchlist_anticipated',)},
+        {
             'name': f'{get_localized(32287)}: {get_localized(369)} (A-Z)',
             'params': {'sort_by': 'title', 'sort_how': 'asc'}},
         {

@@ -319,12 +319,8 @@ msgstr "Matcha ALLA värden"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
-msgid ""
-"Also accepts X days relative from today in the format T-X or T+X (e.g. T-10 "
-"is ten days ago)"
+msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
 msgstr ""
-"Accepterar även X dagar relativt från idag i formatet T-X eller T+X (t.ex. "
-"T-10 är för tio dagar sedan)"
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -371,8 +367,8 @@ msgstr ""
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "Vill du uppdatera biblioteket från Trakt-listan/-listorna nu?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 
@@ -1251,18 +1247,18 @@ msgstr "fanart"
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
-msgid "Constructing Players"
-msgstr "Konstruerar spelare"
+msgid "Constructing players"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32375"
-msgid "Retrieving Item Details"
-msgstr "Hämta postdetaljer"
+msgid "Retrieving item details"
+msgstr ""
 
 #: /resources/lib/player/players.py
 msgctxt "#32376"
-msgid "Building Player Dialog"
-msgstr "Bygger spelardialog"
+msgid "Building players dialog"
+msgstr ""
 
 #: /resources/settings.xml
 msgctxt "#32387"
@@ -1571,9 +1567,8 @@ msgstr "Ta bort från favoriter"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32492"
-msgid ""
-"{} already exists in {}!\\nDo you wish to remove this item from the list?"
-msgstr "{} finns redan i {}!\\nVill du ta bort den här posten från listan?"
+msgid "{} already exists in {}!"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32493"
@@ -1592,8 +1587,8 @@ msgstr "Skapa ny nod"
 
 #: /resources/tmdbhelper/lib/items/container.py
 msgctxt "#32496"
-msgid "Add/Remove as Custom Node"
-msgstr "Lägg till/ta bort som anpassad nod"
+msgid "Add node"
+msgstr ""
 
 
 
@@ -1640,8 +1635,8 @@ msgstr "Lägg till i {}"
 
 #: /resources/settings.xml
 msgctxt "#32529"
-msgid "Scrobble items played via TMDbHelper"
-msgstr "Skrobbla poster spelade via TMDbHelper"
+msgid "Scrobble items on Trakt while watching"
+msgstr ""
 
 #: /resources/tmdbhelper/lib/script/sync.py
 msgctxt "#32530"

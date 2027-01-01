@@ -1,9 +1,11 @@
+from threading import Lock
 from jurialmunkey.ftools import cached_property
 from tmdbhelper.lib.addon.logger import kodi_try_except
-from tmdbhelper.lib.addon.plugin import get_condvisibility, get_setting
+from tmdbhelper.lib.addon.plugin import get_setting
 from tmdbhelper.lib.api.contains import CommonContainerAPIs
 from tmdbhelper.lib.monitor.ratings import MonitorPartialRatings
 from jurialmunkey.window import WindowPropertySetter
+from tmdbhelper.lib.monitor.skinsettings import SkinSettingsGetter
 
 
 class CommonMonitorDetails(CommonContainerAPIs):
@@ -66,7 +68,7 @@ class CommonMonitorDetails(CommonContainerAPIs):
     def is_ratings_enabled(self):
         if not get_setting('use_online_ratings'):
             return False
-        return get_condvisibility('!Skin.HasSetting(TMDbHelper.DisableRatings)')
+        return not self.skin_settings.is_enabled('DisableRatings')
 
     @property
     def ratings_mode(self):
@@ -78,10 +80,28 @@ class CommonMonitorDetails(CommonContainerAPIs):
 
 
 class CommonMonitorItem:
-    def __init__(self, common_monitor_functions_instance, item):
+    """
+    Window properties of one item, which follow those of the previous item in the same chain
+    Values that the previous item already set are not written again, so each chain must own its keys:
+    no other chain or writer may set or clear them while the chain is in use
+    """
+
+    def __init__(self, common_monitor_functions_instance, item, previous_item_instance=None):
         self.common_monitor_functions_instance = common_monitor_functions_instance
-        self.properties = set()
+        self.previous_values = self.get_previous_values(previous_item_instance)  # Keep values only so instances do not chain
+        self.values = {}
         self.item = item
+
+    @staticmethod
+    def get_previous_values(previous_item_instance):
+        try:
+            return previous_item_instance.values
+        except AttributeError:  # No previous item since the properties were cleared
+            return {}
+
+    @property
+    def properties(self):
+        return self.values.keys()
 
     def set_single_property(self, key, dictionary):
         if not isinstance(dictionary, dict):
@@ -90,21 +110,26 @@ class CommonMonitorItem:
             return
         if dictionary[key] in (None, ''):
             return
-        self.common_monitor_functions_instance.set_property(key, dictionary[key])
-        self.properties.add(key)
+        self.update_property(key, dictionary[key])
+
+    def is_unchanged_property(self, key, value):
+        return self.previous_values.get(key) == value
 
     def update_property(self, key, value):
+        value = f'{value}'
+        self.values[key] = value
+        if self.is_unchanged_property(key, value):
+            return
         self.common_monitor_functions_instance.set_property(key, value)
-        self.properties.add(key)
 
     def set_property(self, key, value):
-        if key in self.properties:
+        if key in self.values:
             return
         self.update_property(key, value)
 
     def clear_property(self, key):
         self.common_monitor_functions_instance.clear_property(key)
-        self.properties.discard(key)
+        self.values.pop(key, None)
 
     @cached_property
     def cast(self):
@@ -181,30 +206,31 @@ class CommonMonitorItem:
             self.clear_property(k)
 
 
-class CommonMonitorFunctions(WindowPropertySetter, CommonMonitorDetails):
+class CommonMonitorFunctions(SkinSettingsGetter, WindowPropertySetter, CommonMonitorDetails):
     def __init__(self):
         self.cur_item_instance = None
         self.pre_item_instance = None
         self.cur_ratings_item_instance = None
         self.pre_ratings_item_instance = None
+        self.ratings_lock = Lock()  # Ratings are set from their own thread but cleared with the item
         self.property_prefix = 'ListItem'
         super().__init__()
 
     def clear_property(self, key):
         key = f'{self.property_prefix}.{key}'
-        self.get_property(key, clear_property=True)
+        self.remove_property(key)
 
     def set_property(self, key, value):
         key = f'{self.property_prefix}.{key}'
         if value is None:
-            self.get_property(key, clear_property=True)
+            self.remove_property(key)
             return
         self.get_property(key, set_property=f'{value}')
 
     @kodi_try_except('lib.monitor.common set_properties')
     def set_properties(self, item):
         self.pre_item_instance = self.cur_item_instance
-        self.cur_item_instance = CommonMonitorItem(self, item)
+        self.cur_item_instance = CommonMonitorItem(self, item, self.pre_item_instance)
         self.cur_item_instance.set_properties()
         if not self.pre_item_instance:
             return
@@ -212,12 +238,13 @@ class CommonMonitorFunctions(WindowPropertySetter, CommonMonitorDetails):
 
     @kodi_try_except('lib.monitor.common set_ratings_properties')
     def set_ratings_properties(self, item):
-        self.pre_ratings_item_instance = self.cur_ratings_item_instance
-        self.cur_ratings_item_instance = CommonMonitorItem(self, item)
-        self.cur_ratings_item_instance.set_info_properties(self.cur_ratings_item_instance.ratings)
-        if not self.pre_ratings_item_instance:
-            return
-        self.pre_ratings_item_instance.clear_properties(ignore_keys=self.cur_ratings_item_instance.properties)
+        with self.ratings_lock:
+            self.pre_ratings_item_instance = self.cur_ratings_item_instance
+            self.cur_ratings_item_instance = CommonMonitorItem(self, item, self.pre_ratings_item_instance)
+            self.cur_ratings_item_instance.set_info_properties(self.cur_ratings_item_instance.ratings)
+            if not self.pre_ratings_item_instance:
+                return
+            self.pre_ratings_item_instance.clear_properties(ignore_keys=self.cur_ratings_item_instance.properties)
 
     @kodi_try_except('lib.monitor.common clear_properties')
     def clear_properties(self):
@@ -226,7 +253,8 @@ class CommonMonitorFunctions(WindowPropertySetter, CommonMonitorDetails):
             self.cur_item_instance = None
             self.pre_item_instance = None
 
-        if self.cur_ratings_item_instance:
-            self.cur_ratings_item_instance.clear_properties()
-            self.cur_ratings_item_instance = None
-            self.pre_ratings_item_instance = None
+        with self.ratings_lock:
+            if self.cur_ratings_item_instance:
+                self.cur_ratings_item_instance.clear_properties()
+                self.cur_ratings_item_instance = None
+                self.pre_ratings_item_instance = None

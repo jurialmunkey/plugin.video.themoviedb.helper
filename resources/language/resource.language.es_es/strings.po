@@ -592,8 +592,8 @@ msgstr "¿Añadir otro elemento?"
 
 #: /resources/lib/script.py
 msgctxt "#32132"
-msgid "Do you wish to update the library from the Trakt list(s) now?"
-msgstr "¿Desea actualizar la biblioteca desde las listas de Trakt ahora?"
+msgid "Do you wish to update the library from the list(s) now?"
+msgstr ""
 
 
 

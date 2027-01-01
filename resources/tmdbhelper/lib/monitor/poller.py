@@ -1,12 +1,15 @@
-from tmdbhelper.lib.addon.plugin import get_condvisibility, get_infolabel
+import xbmc
+from tmdbhelper.lib.addon.plugin import get_infolabel
 from jurialmunkey.window import WindowChecker
+from tmdbhelper.lib.monitor.pollerstate import PollerWindowState
+
+# Kine (Kodi fork for Meta Quest) can destroy the GUI surface while the process keeps running
+is_gui_suspended = getattr(xbmc, 'isGuiSuspended', lambda: False)
 
 POLL_MIN_INCREMENT = 0.2
 POLL_MID_INCREMENT = 1
 POLL_MAX_INCREMENT = 2
 
-
-CV_DISABLED = "!Skin.HasSetting(TMDbHelper.Service)"
 
 WINDOW_PROPERTY_MODAL = ("ServicePause")
 WINDOW_XML_MODAL = (
@@ -47,10 +50,7 @@ WINDOW_XML_INFODIALOG = (
     'DialogPVRInfo.xml'
 )
 
-CV_USE_LOCAL_CONTAINER = "Skin.HasSetting(TMDbHelper.UseLocalWidgetContainer)"
 CV_USE_LOCAL_WINDOWIDS = "Skin.String(TMDbHelper.UseLocalWindowIDs)"
-
-CV_SCROLL = "Container.Scrolling"
 
 WINDOW_XML_CONTEXT = (
     "DialogContextMenu.xml",
@@ -60,14 +60,12 @@ WINDOW_XML_CONTEXT = (
     "DialogPictureInfo.xml",
 )
 
-ON_SCREENSAVER = "System.ScreenSaverActive"
-
 ON_FULLSCREEN = "Window.IsVisible(VideoFullScreen.xml)"
 WINDOW_XML_FULLSCREEN = ('VideoFullScreen.xml', )
 
 
 class Poller(WindowChecker):
-    _cond_on_disabled = CV_DISABLED
+    _enabled_skin_settings = ('Service', )  # Monitor is disabled unless one of these skin settings is enabled
     _cleared_property = False
 
     def _on_idle(self, wait_time=30):
@@ -100,6 +98,14 @@ class Poller(WindowChecker):
     )
 
     @property
+    def current_window(self):
+        return self.window_state.current_window_id
+
+    @property
+    def current_base_window(self):
+        return self.window_state.base_window_id
+
+    @property
     def localwidgetcontainer_window_ids(self):
         try:
             values = get_infolabel(CV_USE_LOCAL_WINDOWIDS).split('|')
@@ -120,27 +126,31 @@ class Poller(WindowChecker):
 
     @property
     def is_on_localwidgetcontainer(self):
-        if not get_condvisibility(CV_USE_LOCAL_CONTAINER):
+        if not self.window_state.is_local_widget_container:
             return False
-        if not self.get_window_property('WidgetContainer'):
+        if not self.window_state.widget_container:
             return False
         return True
 
     @property
     def is_on_globalwidgetcontainer(self):
-        if get_condvisibility(CV_USE_LOCAL_CONTAINER):
+        if self.window_state.is_local_widget_container:
             return False
-        if not self.get_window_property('WidgetContainer', is_home=True):
+        if not self.window_state.widget_container:
             return False
         return True
 
     @property
     def is_on_disabled(self):
-        return get_condvisibility(self._cond_on_disabled)
+        return not any((self.window_state.skin_settings.is_enabled(i) for i in self._enabled_skin_settings))
 
     @property
     def is_on_screensaver(self):
-        return get_condvisibility(ON_SCREENSAVER)
+        return self.update_monitor.is_screensaver_active
+
+    @property
+    def is_on_gui_suspended(self):
+        return is_gui_suspended()
 
     @property
     def is_on_modal(self):
@@ -158,7 +168,7 @@ class Poller(WindowChecker):
 
     @property
     def is_on_scroll(self):
-        return get_condvisibility(CV_SCROLL)
+        return self.window_state.is_scrolling
 
     @property
     def is_on_listitem(self):
@@ -172,8 +182,6 @@ class Poller(WindowChecker):
 
     @property
     def is_on_mediawindow(self):
-        # Get the current window again just to double check that it hasn't changed in the interim
-        self.get_current_window()
         if self.is_current_window_xml(WINDOW_XML_INFODIALOG):
             return True
         if self.is_current_window_xml(WINDOW_XML_MEDIA):
@@ -182,8 +190,6 @@ class Poller(WindowChecker):
 
     @property
     def is_on_clear(self):
-        # Get the current base window again just to double check that it hasn't changed in the interim
-        self.get_current_base_window()
         if self.current_base_window in self.localwidgetcontainer_window_ids:
             return False
         if self.is_on_infodialog:
@@ -194,16 +200,21 @@ class Poller(WindowChecker):
 
     @property
     def is_on_infodialog(self):
-        return any((get_condvisibility(f'Window.IsVisible({i})') for i in WINDOW_XML_INFODIALOG))
+        return self.is_current_window_xml(WINDOW_XML_INFODIALOG)
 
     def poller(self):
         while not self.update_monitor.abortRequested() and not self.exit:
-            self.get_current_base_window()
-            self.get_current_window()
-
             if self.get_window_property('ServiceStop', is_home=True):
                 self.exit = True
                 break
+
+            # Sit idle without checking windows while there is no GUI surface to update
+            if self.is_on_gui_suspended:
+                self._on_idle(POLL_MAX_INCREMENT)
+                continue
+
+            # Read the window state once for the checks of this tick
+            self.window_state = PollerWindowState(self.home_window)
 
             # sit idle when on fullscreen video and treat like screensaver
             if self.is_on_fullscreen:
