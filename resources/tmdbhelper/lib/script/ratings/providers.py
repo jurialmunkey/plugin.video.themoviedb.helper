@@ -4,7 +4,7 @@ from tmdbhelper.lib.sync.providers.ratings_settings import RatingsProviderSettin
 
 
 class RatingsProviderSelection:
-    setting_label = 32411
+    setting_label = 32581
     dialog_label = 32581
 
     def __init__(self, settings=None):

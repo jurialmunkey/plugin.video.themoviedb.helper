@@ -69,7 +69,11 @@ class Certification(ItemDetailsList):
 class Video(ItemDetailsList):
     table = 'video'
     keys = tuple(VIDEO_COLUMNS.keys())
-    conditions = 'parent_id=? AND content=? ORDER BY iso_language=? DESC, release_date DESC LIMIT 1'  # WHERE conditions
+    conditions = (  # WHERE conditions
+        'parent_id=? AND content=? ORDER BY iso_language=? DESC, '
+        '(name LIKE "%trailer%" AND name NOT LIKE "%teaser%") DESC, '  # Promos such as "Tickets on Sale" are also typed as trailers
+        'release_date DESC LIMIT 1'
+    )
     conflict_constraint = 'path, parent_id'
 
     @property

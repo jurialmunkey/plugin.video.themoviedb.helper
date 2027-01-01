@@ -1776,8 +1776,8 @@ msgstr "Aggiornamento rapido"
 
 #: /resources/settings.xml
 msgctxt "#32395"
-msgid "Directory timings"
-msgstr "Tempi di creazione delle directory"
+msgid "Timer reports"
+msgstr "Report del timer"
 
 #: /resources/settings.xml
 msgctxt "#32397"
@@ -3595,3 +3595,13 @@ msgstr "Nessun elemento riproducibile trovato."
 msgctxt "#32770"
 msgid "Browse next episodes"
 msgstr "Sfoglia i prossimi episodi"
+
+#: /resources/settings.xml
+msgctxt "#32771"
+msgid "Extra fanart slots to cycle"
+msgstr "Slot di fanart aggiuntive da scorrere"
+
+#: /resources/settings.xml
+msgctxt "#32772"
+msgid "Choose which extra fanart slots (fanart1 to fanart9) are included when cycling image sources such as Art(fanart{x}). The main fanart is always included."
+msgstr "Scegli quali slot di fanart aggiuntive (da fanart1 a fanart9) includere durante la rotazione delle sorgenti delle immagini, come Art(fanart{x}). La fanart principale è sempre inclusa."

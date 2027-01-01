@@ -10,6 +10,7 @@ from tkinter import Tk
 import os
 
 
+# Developer tool run from a terminal outside Kodi, so print() is used for its output.
 if __name__ == "__main__":
 
     z_string = 'msgctxt'

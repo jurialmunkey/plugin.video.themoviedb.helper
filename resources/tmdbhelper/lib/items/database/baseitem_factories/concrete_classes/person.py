@@ -7,7 +7,6 @@ class Person(BaseItem):
     ftv_id = None
     append_to_response_tmdbtype = 'person'
     append_to_response_extended = False
-    append_to_response_language = False
     metadata_save_scope = 'family'  # Credited titles only gain shared details that were missing
 
     @property
@@ -69,6 +68,7 @@ class Person(BaseItem):
             self.return_basemeta_db('belongs'),
             self.return_basemeta_db('movie'),
             self.return_basemeta_db('tvshow'),
+            self.return_basemeta_db('translation'),
             self.return_basemeta_db('unique_id'),
             self.return_basemeta_db('custom'),
             self.return_basemeta_db('castmember'),

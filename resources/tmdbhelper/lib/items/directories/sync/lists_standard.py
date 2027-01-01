@@ -2,7 +2,7 @@ from tmdbhelper.lib.sync.itemlist import ItemListSyncDataFactory
 from tmdbhelper.lib.items.directories.lists_default import ListDefault, ListProperties
 from tmdbhelper.lib.items.directories.sync.lists_provider import SyncProviderListProperties
 from tmdbhelper.lib.items.itemlist import ItemListPagination
-from tmdbhelper.lib.addon.plugin import convert_type, get_setting
+from tmdbhelper.lib.addon.plugin import convert_type, get_localized, get_setting
 from jurialmunkey.ftools import cached_property
 from jurialmunkey.parser import try_int
 
@@ -216,13 +216,13 @@ class ListOnDeck(ListStandardSync):
         list_properties.sync_type = 'playback'
         list_properties.sort_by = 'paused'
         list_properties.sort_how = 'desc'
-        list_properties.localize = 32406
         list_properties.plugin_name = '{localized}'
         return list_properties
 
     def get_items(self, tmdb_type, **kwargs):
         self.list_properties.container_content = 'episodes' if tmdb_type == 'tv' else 'movies'
         self.list_properties.item_type = 'episode' if tmdb_type == 'tv' else 'movie'
+        self.list_properties.localize = 32406 if tmdb_type == 'tv' else 32045
         return super().get_items(tmdb_type=tmdb_type, **kwargs)
 
 
@@ -230,6 +230,7 @@ class ListOnDeckUnWatched(ListOnDeck):
     def configure_list_properties(self, list_properties):
         list_properties = super().configure_list_properties(list_properties)
         list_properties.sync_type = 'unwatchedplayback'
+        list_properties.plugin_name = f'{{localized}} ({get_localized(16101)})'
         return list_properties
 
 
@@ -248,5 +249,4 @@ class ListInProgress(ListOnDeck):
             self.list_properties.localize = 32041
             return super(ListOnDeck, self).get_items(tmdb_type=tmdb_type, **kwargs)
 
-        self.list_properties.localize = 32045
         return super().get_items(tmdb_type=tmdb_type, **kwargs)
