@@ -177,6 +177,13 @@ several layers, each retaining its own responsibility.
   `week_number` means seven-day blocks within the month: days 1-7 are week 1,
   days 8-14 are week 2, and days 29-31 are week 5.
 
+## Language files
+
+- Add or change strings only in `resources/language/resource.language.en_gb/strings.po`.
+- Never edit the other `resource.language.*` files. Translations are maintained
+  by contributors through translation-only pull requests.
+- Exceptions, such as fixing Kodi repo checker errors, require explicit approval.
+
 ## Verification
 
 - Before reporting completion, review the completed implementation diff against
