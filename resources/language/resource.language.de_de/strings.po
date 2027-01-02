@@ -8,14 +8,13 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
-"Last-Translator: jamal2362\n"
+"Last-Translator: 7r0j4n3r\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
 
 msgctxt "#30000"
 msgid "Arabic (United Arab Emirates)"
@@ -77,11 +76,19 @@ msgctxt "#30009"
 msgid "German (Austria)"
 msgstr "Deutsch (Österreich)"
 
+#: /resources/settings.xml
+msgctxt "#32013"
+msgid "Sync watched and resume"
+msgstr "Gesehen-Status und Wiedergabeposition synchronisieren"
 
 msgctxt "#30010"
 msgid "German (Switzerland)"
 msgstr "Deutsch (Schweiz)"
 
+#: /resources/settings.xml
+msgctxt "#32015"
+msgid "Up next"
+msgstr "Als Nächstes"
 
 msgctxt "#30011"
 msgid "German (Germany)"
@@ -91,11 +98,19 @@ msgctxt "#30012"
 msgid "Greek (Greece)"
 msgstr "Griechisch (Griechenland)"
 
+#: /resources/settings.xml
+msgctxt "#32018"
+msgid "Anticipated"
+msgstr "Erwartete"
 
 msgctxt "#30013"
 msgid "English (Australia)"
 msgstr "Englisch (Australien)"
 
+#: /resources/settings.xml
+msgctxt "#32020"
+msgid "Specials"
+msgstr "Sonderfolgen"
 
 msgctxt "#30014"
 msgid "English (Canada)"
@@ -104,7 +119,7 @@ msgstr "Englisch (Kanada)"
 #: /resources/settings.xml
 msgctxt "#32022"
 msgid "Clear sync data"
-msgstr "Synchronisationsdaten löschen"
+msgstr "Synchronisierungsdaten löschen"
 
 msgctxt "#30015"
 msgid "English (United Kingdom)"
@@ -121,7 +136,7 @@ msgstr "Englisch (Neuseeland)"
 #: /resources/tmdbhelper/lib/script/method/trakt.py
 msgctxt "#32027"
 msgid "Successfully cleared {} sync data"
-msgstr "Synchronisationsdaten {} erfolgreich gelöscht"
+msgstr "Synchronisierungsdaten {} erfolgreich gelöscht"
 
 #: /resources/tmdbhelper/lib/script/method/trakt.py
 msgctxt "#32028"
@@ -170,16 +185,20 @@ msgctxt "#30025"
 msgid "Finnish (Finland)"
 msgstr "Finnisch (Finnland)"
 
+#: /resources/settings.xml
+msgctxt "#32039"
+msgid "Prefer Fanart.tv"
+msgstr "Fanart.tv bevorzugen"
 
 #: /resources/tmdbhelper/lib/items/directories/tmdb/lists_seasons.py
 msgctxt "#32040"
 msgid "All seasons"
 msgstr "Alle Staffeln"
 
-#: /resources/tmdbhelper/lib/items/directories/trakt/lists_sync.py
+#: /resources/tmdbhelper/lib/items/directories/sync/lists_standard.py
 msgctxt "#32041"
 msgid "Your In-Progress TV Shows"
-msgstr "Deine laufenden Serien"
+msgstr "Deine angefangenen Serien"
 
 msgctxt "#30026"
 msgid "French (Canada)"
@@ -193,10 +212,10 @@ msgctxt "#30028"
 msgid "Galician (Spain)"
 msgstr "Galizisch (Spanien)"
 
-#: /resources/tmdbhelper/lib/items/directories/trakt/lists_sync.py
+#: /resources/tmdbhelper/lib/items/directories/sync/lists_standard.py
 msgctxt "#32045"
 msgid "Your In-Progress Movies"
-msgstr "Deine laufenden Filme"
+msgstr "Deine angefangenen Filme"
 
 #: /resources/tmdbhelper/lib/script/sync/basic.py
 msgctxt "#32046"
@@ -208,19 +227,35 @@ msgctxt "#32047"
 msgid "Undrop TV show"
 msgstr "Serie reaktivieren"
 
-#: /resources/tmdbhelper/lib/items/directories/trakt/lists_sync.py
+#: /resources/tmdbhelper/lib/items/directories/sync/lists_standard.py
 msgctxt "#32048"
 msgid "Dropped TV Shows"
 msgstr "Abgebrochene Serien"
 
+#: /resources/settings.xml
+msgctxt "#32049"
+msgid "Sort next episodes by airdate or recent viewing, optionally prioritising episodes airing today or in the past week."
+msgstr "Nächste Episoden nach Ausstrahlungsdatum oder letzter Wiedergabe sortieren und dabei optional Episoden priorisieren, die heute oder in der vergangenen Woche ausgestrahlt werden."
 
+#: /resources/settings.xml
+msgctxt "#32050"
+msgid "Prefer my language"
+msgstr "Meine Sprache bevorzugen"
 
 #: /resources/tmdbhelper/lib/script/method/tmdb.py
 msgctxt "#32051"
 msgid "Deleted cached {} items"
-msgstr "Zwischengespeicherte {} Cache-Elemente löschen"
+msgstr "Zwischengespeicherte {}-Einträge gelöscht"
 
+#: /resources/settings.xml
+msgctxt "#32052"
+msgid "Delete item cache"
+msgstr "Zwischengespeicherte Einträge löschen"
 
+#: /resources/settings.xml
+msgctxt "#32053"
+msgid "Delete cached TMDb item details for troubleshooting. Routine deletion slows lookups and increases API requests."
+msgstr "Zwischengespeicherte TMDb-Eintragsdetails zur Fehlerbehebung löschen. Regelmäßiges Löschen verlangsamt Suchvorgänge und erhöht die Anzahl der API-Anfragen."
 
 msgctxt "#30029"
 msgid "Hebrew (Israel)"
@@ -254,7 +289,7 @@ msgstr "Mitgelieferte Player verwenden"
 #: /resources/tmdbhelper/lib/items/directories/lists_base.py
 msgctxt "#32062"
 msgid "Networks"
-msgstr "Netzwerke"
+msgstr "Sender"
 
 #: /resources/tmdbhelper/lib/api/trakt/sorting.py
 msgctxt "#32063"
@@ -269,7 +304,12 @@ msgstr "Ähnlich"
 #: /resources/tmdbhelper/lib/items/directories/trakt/lists_related.py
 msgctxt "#32065"
 msgid "Watchers"
-msgstr "Beobachter"
+msgstr "Zuschauer"
+
+#: /resources/settings.xml
+msgctxt "#32038"
+msgid "Kodi library details"
+msgstr "Kodi-Bibliotheksdetails"
 
 #: /resources/settings.xml
 msgctxt "#32042"
@@ -321,7 +361,15 @@ msgctxt "#32060"
 msgid "files extracted"
 msgstr "Dateien extrahiert"
 
+#: /resources/settings.xml
+msgctxt "#32082"
+msgid "Other page multiplier"
+msgstr "Multiplikator für weitere Seiten"
 
+#: /resources/settings.xml
+msgctxt "#32083"
+msgid "Sync page multiplier"
+msgstr "Multiplikator für Synchronisierungsseiten"
 
 #: /resources/lib/player.py
 msgctxt "#32061"
@@ -341,7 +389,7 @@ msgstr "Männlich"
 #: /resources/tmdbhelper/lib/script/method/modify_identifier.py
 msgctxt "#32087"
 msgid "Search for TMDb ID or input manually?"
-msgstr "Nach TMDb ID suchen oder manuell eingeben?"
+msgstr "Nach TMDb-ID suchen oder manuell eingeben?"
 
 #: /resources/lib/tmdb.py
 msgctxt "#32071"
@@ -353,8 +401,20 @@ msgctxt "#32074"
 msgid "Library Integration"
 msgstr "Bibliotheksintegration"
 
+#: /resources/settings.xml
+msgctxt "#32075"
+msgid "TV shows folder"
+msgstr "Serienordner"
 
+#: /resources/settings.xml
+msgctxt "#32076"
+msgid "Scan after adding"
+msgstr "Nach dem Hinzufügen scannen"
 
+#: /resources/settings.xml
+msgctxt "#32077"
+msgid "Skip folder checks"
+msgstr "Ordnerprüfungen überspringen"
 
 #: /resources/tmdbhelper/lib/script/method/modify_identifier.py
 msgctxt "#32094"
@@ -364,9 +424,17 @@ msgstr "TMDb-Typ auswählen"
 #: /resources/lib/container/basedir.py
 msgctxt "#32078"
 msgid "Still to Watch"
-msgstr "Noch anzusehen"
+msgstr "Ausstehend"
 
+#: /resources/settings.xml
+msgctxt "#32080"
+msgid "Artwork"
+msgstr "Artwork"
 
+#: /resources/settings.xml
+msgctxt "#32081"
+msgid "Widget next page"
+msgstr "Widget „Nächste Seite“"
 
 #: /resources/tmdbhelper/lib/script/method/modify_identifier.py
 msgctxt "#32098"
@@ -378,6 +446,10 @@ msgctxt "#32085"
 msgid "Flatten seasons"
 msgstr "Serienstaffeln reduzieren"
 
+#: /resources/settings.xml
+msgctxt "#32086"
+msgid "Auto-update episodes"
+msgstr "Episoden automatisch aktualisieren"
 
 #: /resources/settings.xml
 msgctxt "#32090"
@@ -392,9 +464,17 @@ msgstr "leer lassen zum Löschen"
 #: /resources/tmdbhelper/lib/script/method/modify_artwork.py
 msgctxt "#32106"
 msgid "Enter {} URL"
-msgstr "{} URL eingeben"
+msgstr "{}-URL eingeben"
 
+#: /resources/settings.xml
+msgctxt "#32092"
+msgid "Lists"
+msgstr "Listen"
 
+#: /resources/settings.xml
+msgctxt "#32093"
+msgid "Sort order"
+msgstr "Sortierreihenfolge"
 
 #: /resources/settings.xml
 msgctxt "#32095"
@@ -414,7 +494,7 @@ msgstr "Trakt-Authentifizierung"
 #: /resources/lib/container.py
 msgctxt "#32100"
 msgid "Do you wish to clear the existing items or add more?"
-msgstr "Sollen die vorhandenen Elemente gelöscht oder weitere hinzufügt werden?"
+msgstr "Sollen die vorhandenen Einträge gelöscht oder weitere hinzugefügt werden?"
 
 #: /resources/tmdbhelper/lib/script/method/modify_artwork.py
 msgctxt "#32115"
@@ -424,22 +504,22 @@ msgstr "Artwork {} auf Standard zurücksetzen?"
 #: /resources/tmdbhelper/lib/script/method/modify_artwork.py
 msgctxt "#32116"
 msgid "Remove user artwork override and reset artwork to default artwork selection as defined in the settings."
-msgstr "Entfernt die Überschreibung der Benutzervorlage und setzt die Vorlage auf die in den Einstellungen definierte Standardvorlagenauswahl zurück."
+msgstr "Benutzerdefinierte Artwork-Überschreibung entfernen und die in den Einstellungen definierte Standardauswahl wiederherstellen."
 
 #: /resources/lib/container.py
 msgctxt "#32101"
 msgid "Clear Items"
-msgstr "Elemente löschen"
+msgstr "Einträge löschen"
 
 #: /resources/tmdbhelper/lib/items/context.py
 msgctxt "#32118"
 msgid "Modify artwork"
-msgstr "Artwork ändern"
+msgstr "Artwork bearbeiten"
 
 #: /resources/lib/container.py
 msgctxt "#32102"
 msgid "Add Items"
-msgstr "Elemente hinzufügen"
+msgstr "Einträge hinzufügen"
 
 #: /resources/lib/container.py
 msgctxt "#32107"
@@ -449,7 +529,7 @@ msgstr "Match-Methode festlegen"
 #: /resources/settings.xml
 msgctxt "#32124"
 msgid "RatingPosterDB API"
-msgstr "RatingPosterDB API"
+msgstr "RatingPosterDB-API"
 
 #: /resources/lib/container.py
 msgctxt "#32109"
@@ -461,17 +541,25 @@ msgctxt "#32110"
 msgid "Match ALL Values"
 msgstr "Übereinstimmung mit ALLEN Werten"
 
+#: /resources/settings.xml
+msgctxt "#32127"
+msgid "RatingPosterDB key"
+msgstr "RatingPosterDB-Schlüssel"
 
 #: /resources/tmdbhelper/lib/items/database/baseview_factories/concrete_classes/ftv_fanart.py
 msgctxt "#32128"
 msgid "Likes"
 msgstr "Gefällt mir"
 
+#: /resources/settings.xml
+msgctxt "#32129"
+msgid "Override playback clearlogo"
+msgstr "Clearlogo der Wiedergabe überschreiben"
 
 #: /resources/lib/container.py
 msgctxt "#32113"
 msgid "Also accepts days from today as T-X or T+X (e.g. T-10 is ten days ago)"
-msgstr "Akzeptiert auch Tage ab heute als T-X oder T+X (z.B. T-10 war vor 10 Tagen)"
+msgstr "Akzeptiert auch Tage ab heute als T-X oder T+X (z. B. T-10 war vor 10 Tagen)"
 
 #: /resources/lib/container.py
 msgctxt "#32114"
@@ -503,6 +591,10 @@ msgctxt "#32138"
 msgid "Scrobbling"
 msgstr "Wiedergabeverfolgung"
 
+#: /resources/settings.xml
+msgctxt "#32139"
+msgid "Rate on TMDb"
+msgstr "Auf TMDb bewerten"
 
 #: /resources/tmdbhelper/lib/player/configure.py
 msgctxt "#32140"
@@ -522,7 +614,7 @@ msgstr "Stichwort"
 #: /resources/tmdbhelper/lib/player/players.py
 msgctxt "#32144"
 msgid "Retrieving player files"
-msgstr "Abrufen von Playerdateien"
+msgstr "Player-Dateien werden abgerufen"
 
 #: /resources/tmdbhelper/lib/player/dialog/player.py
 msgctxt "#32145"
@@ -533,6 +625,11 @@ msgstr "Bibliotheksdaten werden geladen"
 msgctxt "#32146"
 msgid "Successfully refreshed {} sync data"
 msgstr "Synchronisierungsdaten {} erfolgreich aufgefrischt"
+
+#: /resources/tmdbhelper/lib/items/directories/base/basedir_nodes.py
+msgctxt "#32152"
+msgid "Remove node"
+msgstr "Knoten entfernen"
 
 #: /resources/tmdbhelper/lib/script/discover/trakt.py
 msgctxt "#32153"
@@ -547,7 +644,7 @@ msgstr "Jahrzehnte"
 #: /resources/tmdbhelper/lib/items/directories/base/basedir_trakt.py
 msgctxt "#32158"
 msgid "Certifications"
-msgstr "Zertifizierungen"
+msgstr "Altersfreigaben"
 
 #: /resources/tmdbhelper/lib/items/directories/base/basedir_trakt.py
 msgctxt "#32159"
@@ -567,7 +664,7 @@ msgstr "XBMCVFS meldet, dass der Pfad nicht erstellt werden kann"
 #: /resources/lib/context.py
 msgctxt "#32123"
 msgid "If error persists and the folders are created correctly, please disable folder path creation checking in TMDBHelper settings."
-msgstr "Wenn die Ordner trotz Fehlermeldung korrekt erstellt wurden, bitte die Überprüfung der Ordnererstellung in den TMDBHelper-Einstellungen deaktivieren."
+msgstr "Wenn die Ordner trotz Fehlermeldung korrekt erstellt wurden, bitte die Überprüfung der Ordnererstellung in den TMDb-Helper-Einstellungen deaktivieren."
 
 #: /resources/lib/context.py
 msgctxt "#32125"
@@ -582,16 +679,32 @@ msgstr "Soll diese Trakt-Liste wirklich zur Kodi-Bibliothek hinzugefügt werden?
 #: /resources/tmdbhelper/lib/script/discover/tmdb.py
 msgctxt "#32165"
 msgid "Add another item?"
-msgstr "Ein weiteres Element hinzufügen?"
+msgstr "Einen weiteren Eintrag hinzufügen?"
 
+#: /resources/lib/context.py
+msgctxt "#32130"
+msgid "Update time"
+msgstr "Aktualisierungszeit"
 
+#: /resources/settings.xml
+msgctxt "#32131"
+msgid "Source lists"
+msgstr "Quelllisten"
 
 #: /resources/lib/script.py
 msgctxt "#32132"
 msgid "Do you wish to update the library from the list(s) now?"
-msgstr ""
+msgstr "Möchtest du die Bibliothek jetzt anhand der Liste(n) aktualisieren?"
 
+#: /resources/lib/context.py
+msgctxt "#32154"
+msgid "Update now"
+msgstr "Jetzt aktualisieren"
 
+#: /resources/settings.xml
+msgctxt "#32156"
+msgid "Link to library shows"
+msgstr "Mit Serien in der Bibliothek verknüpfen"
 
 #: /resources/lib/context.py
 msgctxt "#32164"
@@ -599,24 +712,28 @@ msgid ""
 "Adding Trakt lists to library is limited to [B]{}[/B] TV Shows and [B]{}[/B] Movies per list.\n"
 "This limit is set to ensure that the APIs providing data for free are respected."
 msgstr ""
-"Das Hinzufügen von Trakt-Listen zur Bibliothek ist auf [B]{}[/B] Serien und [B]{}[/B] Filme pro Liste beschränkt\n"
-"Dieses Limit wird festgelegt um sicherzustellen, dass die kostenlos bereitgestellten Daten der APIs respektiert werden."
+"Das Hinzufügen von Trakt-Listen zur Bibliothek ist auf [B]{}[/B] Serien und [B]{}[/B] Filme pro Liste beschränkt.\n"
+"Dieses Limit wird festgelegt, um sicherzustellen, dass die kostenlos bereitgestellten Daten der APIs respektiert werden."
 
 #: /resources/lib/context.py
 msgctxt "#32166"
 msgid "Adding items to library..."
-msgstr "Elemente zur Bibliothek hinzufügen..."
+msgstr "Einträge zur Bibliothek hinzufügen …"
 
 #: /resources/lib/context.py
 msgctxt "#32167"
 msgid "Updating"
-msgstr "Wird aktualisiert..."
+msgstr "Wird aktualisiert"
 
 #: /resources/lib/libraryupdate.py
 msgctxt "#32168"
 msgid "[B]{}[/B] by user [B]{}[/B]"
-msgstr "[B]{}[/B] nach Benutzer [B]{}[/B]"
+msgstr "[B]{}[/B] von Benutzer [B]{}[/B]"
 
+#: /resources/settings.xml
+msgctxt "#32169"
+msgid "Sign out"
+msgstr "Abmelden"
 
 #: /resources/lib/libraryupdate.py
 msgctxt "#32170"
@@ -626,7 +743,7 @@ msgstr "[B][COLOR=red]Warnung[/COLOR][/B] Diese Liste enthält [B]{}[/B] Serien 
 #: /resources/lib/libraryupdate.py
 msgctxt "#32171"
 msgid "[B][COLOR=red]Warning[/COLOR][/B] This list contains {} items"
-msgstr "[B][COLOR=rosso]Warnung[/COLOR][/B] Diese Liste enthält {} Elemente"
+msgstr "[B][COLOR=red]Warnung[/COLOR][/B] Diese Liste enthält {} Einträge"
 
 #: /resources/lib/constants.py
 msgctxt "#32172"
@@ -656,7 +773,7 @@ msgstr "Bestbewertete"
 #: /resources/lib/plugin.py
 msgctxt "#32177"
 msgid "Upcoming"
-msgstr "Demnächst"
+msgstr "Kommende"
 
 #: /resources/lib/plugin.py
 msgctxt "#32178"
@@ -676,17 +793,17 @@ msgstr "Im Kino"
 #: /resources/lib/plugin.py
 msgctxt "#32181"
 msgid "Airing Today"
-msgstr "Heute ausgestrahlt"
+msgstr "Heute im TV"
 
 #: /resources/lib/plugin.py
 msgctxt "#32182"
 msgid "Currently Airing"
-msgstr "Momentan auf Sendung"
+msgstr "Im TV"
 
 #: /resources/lib/plugin.py
 msgctxt "#32183"
 msgid "Next Aired Library"
-msgstr "Nächste ausgestrahlte in Bibliothek"
+msgstr "Ausstrahlungskalender (Bibliothek)"
 
 #: /resources/lib/plugin.py
 msgctxt "#32184"
@@ -696,7 +813,7 @@ msgstr "Höchster Umsatz"
 #: /resources/lib/plugin.py
 msgctxt "#32185"
 msgid "Most Voted"
-msgstr "Am meisten gewählte"
+msgstr "Am häufigsten bewertete"
 
 #: /resources/lib/plugin.py
 msgctxt "#32186"
@@ -706,12 +823,12 @@ msgstr "Alle"
 #: /resources/lib/plugin.py
 msgctxt "#32187"
 msgid "Collections"
-msgstr "Kollektionen"
+msgstr "Filmreihen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32188"
 msgid "Reviews"
-msgstr "Bewertungen"
+msgstr "Rezensionen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32189"
@@ -736,47 +853,47 @@ msgstr "Kollektion"
 #: /resources/lib/plugin.py
 msgctxt "#32193"
 msgid "Watchlist"
-msgstr "Beobachtungsliste"
+msgstr "Merkliste"
 
 #: /resources/lib/plugin.py
 msgctxt "#32194"
 msgid "Your Recently Watched"
-msgstr "Persönlich kürzlich angesehen"
+msgstr "Deine zuletzt gesehenen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32195"
 msgid "Your Most Watched"
-msgstr "Persönlich meistgesehen"
+msgstr "Deine am meisten gesehenen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32196"
 msgid "Your In-Progress"
-msgstr "Persönlich begonnen"
+msgstr "Deine angefangenen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32197"
 msgid "Your Next Episodes"
-msgstr "Persönliche nächste Episoden"
+msgstr "Deine nächsten Episoden"
 
 #: /resources/lib/plugin.py
 msgctxt "#32198"
 msgid "Recommended For You"
-msgstr "Persönlich empfohlen"
+msgstr "Für dich empfohlene"
 
 #: /resources/lib/plugin.py
 msgctxt "#32199"
 msgid "Based on Recently Watched"
-msgstr "Basierend auf Kürzlich gesehene"
+msgstr "Empfehlungen anhand zuletzt gesehener"
 
 #: /resources/lib/plugin.py
 msgctxt "#32200"
 msgid "Based on Most Watched"
-msgstr "Basierend auf den Meistgesehenen"
+msgstr "Empfehlungen anhand am meisten gesehener"
 
 #: /resources/lib/plugin.py
 msgctxt "#32201"
 msgid "Your"
-msgstr "Persönliche"
+msgstr "Deine"
 
 #: /resources/lib/plugin.py
 msgctxt "#32202"
@@ -791,7 +908,7 @@ msgstr "Kalender"
 #: /resources/lib/plugin.py
 msgctxt "#32204"
 msgid "Trending"
-msgstr "Im Trend"
+msgstr "Angesagte"
 
 #: /resources/tmdbhelper/lib/script/discover/tmdb.py
 msgctxt "#32217"
@@ -806,7 +923,7 @@ msgstr "Mit Monetarisierungsarten"
 #: /resources/tmdbhelper/lib/script/discover/tmdb.py
 msgctxt "#32219"
 msgid "Certification Country"
-msgstr "Zertifizierung Land"
+msgstr "Land der Altersfreigabe"
 
 #: /resources/tmdbhelper/lib/script/discover/tmdb/routes.py
 msgctxt "#32220"
@@ -816,12 +933,12 @@ msgstr "Mit Ursprungsland"
 #: /resources/tmdbhelper/lib/addon/consts.py
 msgctxt "#32221"
 msgid "Miniseries"
-msgstr "Miniserien"
+msgstr "Miniserie"
 
 #: /resources/lib/plugin.py
 msgctxt "#32205"
 msgid "Most Played"
-msgstr "Meist wiedergegebene"
+msgstr "Am meisten abgespielte"
 
 #: /resources/lib/plugin.py
 msgctxt "#32206"
@@ -836,22 +953,22 @@ msgstr "Top 10 Kinokassen"
 #: /resources/lib/plugin.py
 msgctxt "#32208"
 msgid "Trending Lists"
-msgstr "Listen im Trend"
+msgstr "Angesagte Listen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32209"
 msgid "Popular Lists"
-msgstr "Pöpuläre Listen"
+msgstr "Beliebte Listen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32210"
-msgid "Liked Lists"
-msgstr "Beliebte Listen"
+msgid "Your Liked Lists"
+msgstr "Deine gelikten Listen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32211"
 msgid "Your Lists"
-msgstr "Persönliche Listen"
+msgstr "Deine Listen"
 
 #: /resources/lib/traktapi.py
 msgctxt "#32212"
@@ -896,7 +1013,7 @@ msgstr "Ähnlich"
 #: /resources/tmdbhelper/lib/addon/consts.py
 msgctxt "#32238"
 msgid "Scripted"
-msgstr "Gescripted"
+msgstr "Gescriptet"
 
 #: /resources/lib/plugin.py
 msgctxt "#32225"
@@ -951,12 +1068,12 @@ msgstr "Listen durchsuchen"
 #: /resources/lib/players.py
 msgctxt "#32236"
 msgid "Select Item"
-msgstr "Element wählen"
+msgstr "Eintrag wählen"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32237"
 msgid "Clear Discover History"
-msgstr "Entdecke Verlauf löschen"
+msgstr "„Entdecken“-Verlauf löschen"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32240"
@@ -981,7 +1098,7 @@ msgstr "Kino (begrenzt)"
 #: /resources/lib/userdiscover.py
 msgctxt "#32244"
 msgid "Theatrical"
-msgstr "Theatralisch"
+msgstr "Kino"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32245"
@@ -1046,7 +1163,7 @@ msgstr "Erscheinungsregion"
 #: /resources/lib/userdiscover.py
 msgctxt "#32257"
 msgid "With Networks"
-msgstr "Mit Netzwerken"
+msgstr "Mit Sendern"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32258"
@@ -1071,7 +1188,7 @@ msgstr "Erster Sendetermin vor"
 #: /resources/lib/userdiscover.py
 msgctxt "#32262"
 msgid "First Air Year"
-msgstr "Erstes Austrahlungsjahr"
+msgstr "Erstes Ausstrahlungsjahr"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32263"
@@ -1106,7 +1223,7 @@ msgstr "Mit Originalsprache"
 #: /resources/lib/userdiscover.py
 msgctxt "#32270"
 msgid "Vote Count ( > or = )"
-msgstr "Stimmenanzahl ( < oder = )"
+msgstr "Stimmenanzahl ( > oder = )"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32271"
@@ -1156,7 +1273,7 @@ msgstr "Diese Woche"
 #: /resources/lib/basedir.py
 msgctxt "#32285"
 msgid "This Fortnight"
-msgstr "Diese 14 Tage"
+msgstr "Nächste 14 Tage"
 
 #: /resources/lib/_trakt_itemlists.py
 msgctxt "#32286"
@@ -1171,22 +1288,22 @@ msgstr "Sortieren nach"
 #: /resources/lib/traktlists.py
 msgctxt "#32288"
 msgid "Because you watched"
-msgstr "Weil persönlich gesehen"
+msgstr "Ähnlich wie"
 
 #: /resources/lib/script.py
 msgctxt "#32289"
 msgid "Add to collection"
-msgstr "Zur Sammlung hinzufügen"
+msgstr "Zur Kollektion hinzufügen"
 
 #: /resources/lib/script.py
 msgctxt "#32290"
 msgid "Remove from collection"
-msgstr "Aus Sammlung entfernen"
+msgstr "Aus Kollektion entfernen"
 
 #: /resources/lib/script.py
 msgctxt "#32291"
 msgid "Add to watchlist"
-msgstr "Zu Merkliste hinzufügen"
+msgstr "Zur Merkliste hinzufügen"
 
 #: /resources/lib/script.py
 msgctxt "#32292"
@@ -1254,7 +1371,7 @@ msgstr "Beliebte Liste"
 #: /resources/lib/basedir.py
 msgctxt "#32303"
 msgid "Your List"
-msgstr "Persönliche Liste"
+msgstr "Deine Liste"
 
 #: /resources/lib/trakt/sync.py
 msgctxt "#32304"
@@ -1323,7 +1440,7 @@ msgstr ""
 #: /resources/lib/trakt/api.py
 msgctxt "#32315"
 msgid "Add to liked lists"
-msgstr "Zu Favoritenlisten hinzufügen"
+msgstr "Zu gelikten Listen hinzufügen"
 
 #: /resources/lib/trakt/api.py
 msgctxt "#32316"
@@ -1333,7 +1450,7 @@ msgstr "Liste erfolgreich {}!"
 #: /resources/lib/trakt/api.py
 msgctxt "#32317"
 msgid "Unable to {} list!"
-msgstr "{} kann nicht aufgelistet werden!"
+msgstr "Liste konnte nicht {} werden!"
 
 #: /resources/lib/trakt/api.py
 msgctxt "#32318"
@@ -1343,17 +1460,17 @@ msgstr "Fehlercode: {}"
 #: /resources/lib/trakt/api.py
 msgctxt "#32319"
 msgid "Remove from liked lists"
-msgstr "Aus Favoritenlisten entfernen"
+msgstr "Aus gelikten Listen entfernen"
 
 #: /resources/lib/trakt/api.py
 msgctxt "#32320"
 msgid "unliked"
-msgstr "Ungeliked"
+msgstr "entfernt"
 
 #: /resources/lib/trakt/api.py
 msgctxt "#32321"
 msgid "liked"
-msgstr "Geliked"
+msgstr "hinzugefügt"
 
 #: /addon.xml
 msgctxt "#32322"
@@ -1407,7 +1524,7 @@ msgid ""
 "\n"
 "[B]WARNING:[/B] This action cannot be undone."
 msgstr ""
-"Soll die Playerdatei [B]{}[/B] auf den ursprünglichen, unveränderten Ausgangszustand zurückgesetzt werden?\n"
+"Soll die Player-Datei [B]{}[/B] auf den ursprünglichen, unveränderten Ausgangszustand zurückgesetzt werden?\n"
 "\n"
 "[B]WARNUNG:[/B] Diese Aktion kann nicht rückgängig gemacht werden."
 
@@ -1424,10 +1541,10 @@ msgid ""
 "\n"
 "If you close without saving, your changes will be lost."
 msgstr ""
-"Die Playerdatei [B]{}[/B] hat sich geändert.\n"
+"Die Player-Datei [B]{}[/B] hat sich geändert.\n"
 "Änderungen speichern?\n"
 "\n"
-"Bei Schließen ohne speichern gehen die Änderungen verloren."
+"Beim Schließen ohne Speichern gehen die Änderungen verloren."
 
 #: /resources/lib/player/configure.py
 msgctxt "#32341"
@@ -1444,15 +1561,35 @@ msgctxt "#32344"
 msgid "Enter New Priority for {}"
 msgstr "Neue Priorität eingeben für {}"
 
+#: /resources/settings.xml
+msgctxt "#32347"
+msgid "Log Trakt request"
+msgstr "Trakt-Anfrage protokollieren"
 
+#: /resources/settings.xml
+msgctxt "#32348"
+msgid "Log TMDb request"
+msgstr "TMDb-Anfrage protokollieren"
 
+#: /resources/settings.xml
+msgctxt "#32349"
+msgid "English plot fallback"
+msgstr "Englische Handlungsbeschreibung als Ersatz"
 
+#: /resources/settings.xml
+msgctxt "#32350"
+msgid "Fetch English plots and biographies when your language has none. Increases lookup time and database size."
+msgstr "Englische Handlungsbeschreibungen und Biografien abrufen, wenn in deiner Sprache keine verfügbar sind. Erhöht die Suchdauer und den Datenbankumfang."
 
 #: /resources/lib/kodi/library.py
 msgctxt "#32351"
 msgid "Dummy ResolvedURL"
 msgstr "ResolvedURL-Dummy"
 
+#: /resources/settings.xml
+msgctxt "#32352"
+msgid "Dummy duration (s)"
+msgstr "Dummy-Dauer (s)"
 
 #: /resources/lib/script/sync.py
 msgctxt "#32355"
@@ -1498,8 +1635,17 @@ msgstr "Listen durchsuchen"
 #: /resources/lib/script/sync.py
 msgctxt "#32362"
 msgid "Do you want to add this item to the library now?"
-msgstr "Soll dieses Element jetzt zur Bibliothek hinzugefügt werden?"
+msgstr "Soll dieser Eintrag jetzt zur Bibliothek hinzugefügt werden?"
 
+#: /resources/settings.xml
+msgctxt "#32363"
+msgid "Resolve delay (s)"
+msgstr "Auflösungsverzögerung (s)"
+
+#: /resources/settings.xml
+msgctxt "#32377"
+msgid "Online monitor artwork"
+msgstr "Online-Monitor für Artwork"
 
 #: /resources/lib/addon/plugin.py
 msgctxt "#32365"
@@ -1514,7 +1660,7 @@ msgstr "Lokale Informationen"
 #: /resources/settings.xml
 msgctxt "#32368"
 msgid "Next Aired / Next Episodes"
-msgstr "Nächste Ausstrahlung / Nächste Episoden"
+msgstr "Nächste Ausstrahlungen / Nächste Episoden"
 
 #: /resources/settings.xml
 msgctxt "#32369"
@@ -1524,16 +1670,37 @@ msgstr "Vorschaubilder"
 #: /resources/settings.xml
 msgctxt "#32370"
 msgid "landscape"
-msgstr "Breitbild"
+msgstr "Querformat"
 
+#: /resources/settings.xml
+msgctxt "#32371"
+msgid "Thumbnail artwork"
+msgstr "Vorschaubild-Artwork"
 
 #: /resources/settings.xml
 msgctxt "#32372"
 msgid "fanart"
 msgstr "Fanart"
 
+#: /resources/settings.xml
+msgctxt "#32386"
+msgid "Online monitor ratings"
+msgstr "Online-Monitor für Bewertungen"
 
+#: /resources/settings.xml
+msgctxt "#32373"
+msgid "Resolve library STRM only"
+msgstr "Auflösung nur für Bibliotheks-STRM-Dateien"
 
+#: /resources/settings.xml
+msgctxt "#32388"
+msgid "Genre fanart"
+msgstr "Genre-Fanart"
+
+#: /resources/settings.xml
+msgctxt "#32389"
+msgid "Provider fanart"
+msgstr "Anbieter-Fanart"
 
 #: /resources/lib/player/players.py
 msgctxt "#32374"
@@ -1548,20 +1715,42 @@ msgstr "Details werden abgerufen"
 #: /resources/lib/player/players.py
 msgctxt "#32376"
 msgid "Building players dialog"
-msgstr "Playerdialog wird erstellt"
+msgstr "Player-Dialog wird erstellt"
 
+#: /resources/settings.xml
+msgctxt "#32396"
+msgid "Delete list cache"
+msgstr "Zwischengespeicherte Listen löschen"
 
+#: /resources/tmdbhelper/lib/script/method/image_functions.py
+msgctxt "#32399"
+msgid "Retrieving Artwork"
+msgstr "Artwork wird abgerufen"
+
+#: /resources/settings.xml
+msgctxt "#32403"
+msgid "Sync"
+msgstr "Sync"
 
 #: /resources/settings.xml
 msgctxt "#32387"
 msgid "Delete {} Cache"
 msgstr "Cache {} löschen"
 
+#: /resources/lib/script/router.py
+msgctxt "#32390"
+msgid "Alternative NFO name"
+msgstr "Alternativer NFO-Dateiname"
 
 #: /resources/lib/script/router.py
 msgctxt "#32391"
 msgid "Select update type"
 msgstr "Aktualisierungstyp auswählen"
+
+#: /resources/settings.xml
+msgctxt "#32408"
+msgid "History"
+msgstr "Verlauf"
 
 #: /resources/lib/script/router.py
 msgctxt "#32392"
@@ -1570,7 +1759,7 @@ msgid ""
 "\n"
 "Use [B]Forced Update[/B] to ignore previously cached update details and recheck all items. Forced updates should only be used when cleaning and rebuilding the Kodi library."
 msgstr ""
-"[B]Schnelles Update[/B] verwenden um neue Einträge zu suchen.\n"
+"[B]Schnelles Update[/B] verwenden, um neue Einträge zu suchen.\n"
 "\n"
 "[B]Erzwungenes Update[/B] ignoriert den Cache und durchsucht alle Einträge erneut. Sollte nur bei Säuberung oder Wiederherstellung der Kodi-Bibliothek benutzt werden."
 
@@ -1584,7 +1773,10 @@ msgctxt "#32394"
 msgid "Quick Update"
 msgstr "Schnelles Update"
 
-
+#: /resources/settings.xml
+msgctxt "#32395"
+msgid "Timer reports"
+msgstr "Timer-Berichte"
 
 #: /resources/settings.xml
 msgctxt "#32397"
@@ -1596,43 +1788,80 @@ msgctxt "#32398"
 msgid "Medium"
 msgstr "Mittel"
 
+#: /resources/settings.xml
+msgctxt "#32400"
+msgid "Play local files"
+msgstr "Lokale Dateien abspielen"
 
+#: /resources/settings.xml
+msgctxt "#32404"
+msgid "Combine same-day episodes"
+msgstr "Episoden desselben Tages zusammenfassen"
 
 #: /resources/lib/container/basedir.py
 msgctxt "#32406"
 msgid "Your In-Progress Episodes"
-msgstr "Persönliche begonnenen Episoden"
+msgstr "Deine angefangenen Episoden"
 
+#: /resources/settings.xml
+msgctxt "#32409"
+msgid "Database folder"
+msgstr "Datenbankordner"
 
+#: /resources/settings.xml
+msgctxt "#32410"
+msgid "Thread limit"
+msgstr "Thread-Limit"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32411"
-msgid "Providers"
-msgstr "Provider"
+msgid "Watch Providers"
+msgstr "Streamingdienste"
 
 #: /resources/lib/api/tmdb/discover.py
 msgctxt "#32412"
 msgid "With Watch Provider"
-msgstr "Mit Watch-Provider"
+msgstr "Mit Streamingdienst"
 
+#: /resources/settings.xml
+msgctxt "#32413"
+msgid "Check calendar"
+msgstr "Kalender prüfen"
 
 #: /resources/lib/addon/consts.py
 msgctxt "#32414"
 msgid "Most Watched"
-msgstr "Meistgesehen"
+msgstr "Am meisten gesehene"
 
+#: /resources/settings.xml
+msgctxt "#32415"
+msgid "Combine plugin players"
+msgstr "Plugin-Player zusammenfassen"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32416"
 msgid "Premieres"
 msgstr "Premieren"
 
+#: /resources/lib/script/sync.py
+msgctxt "#32418"
+msgid "Add text before the certification, such as Rated before PG. Refresh cached items to apply changes."
+msgstr "Text vor der Altersfreigabe hinzufügen, z. B. „Freigegeben ab“ vor „12“. Zwischengespeicherte Einträge aktualisieren, damit die Änderungen übernommen werden."
 
+#: /resources/settings.xml
+msgctxt "#32419"
+msgid "Choose the language and country used for TMDb and Trakt lookups."
+msgstr "Legt die für TMDb- und Trakt-Abfragen verwendete Sprache und das Land fest."
+
+#: /resources/settings.xml
+msgctxt "#32420"
+msgid "Default image quality"
+msgstr "Standard-Bildqualität"
 
 #: /resources/lib/player/configure.py
 msgctxt "#32424"
 msgid "Make episode playlists"
-msgstr "Episoden als Playliste verwenden"
+msgstr "Episoden-Playlists erstellen"
 
 #: /resources/lib/player/configure.py
 msgctxt "#32425"
@@ -1652,12 +1881,12 @@ msgstr "Aktuelles Verzeichnis als Such-URL verwenden"
 #: /resources/lib/player/configure.py
 msgctxt "#32428"
 msgid "Browse for MOVIE search url"
-msgstr "Browse nach Such-URL für Filmsuche"
+msgstr "Nach Such-URL für Filme suchen"
 
 #: /resources/lib/player/configure.py
 msgctxt "#32429"
 msgid "Browse for TVSHOW search url"
-msgstr "Browse nach Such-URL für SERIE"
+msgstr "Nach Such-URL für Serien suchen"
 
 #: /resources/lib/player/configure.py
 msgctxt "#32430"
@@ -1677,7 +1906,7 @@ msgstr "Vorlage auswählen"
 #: /resources/lib/player/configure.py
 msgctxt "#32433"
 msgid "Missing QUERYKEY in URL"
-msgstr "Kein QERYKEY in der URL"
+msgstr "Kein QUERYKEY in der URL"
 
 #: /resources/lib/player/configure.py
 msgctxt "#32434"
@@ -1687,23 +1916,32 @@ msgstr "QUERYKEY muss anstelle des Suchbegriffs in der URL enthalten sein"
 #: /resources/lib/player/configure.py
 msgctxt "#32435"
 msgid "Input QUERYKEY where search query goes"
-msgstr "QUERYKEY eintragen wo der Suchbegriff hingehört"
+msgstr "QUERYKEY an der Position des Suchbegriffs eingeben"
 
 #: /resources/settings.xml
 msgctxt "#32436"
 msgid "Details"
 msgstr "Details"
 
+#: /resources/settings.xml
+msgctxt "#32437"
+msgid "Provider data allowlist"
+msgstr "Streamingdienst-Zulassungsliste"
+
+#: /resources/settings.xml
+msgctxt "#32450"
+msgid "Prefer English fallbacks"
+msgstr "Englische Ersatzwerte bevorzugen"
 
 #: /resources/lib/script/method.py
 msgctxt "#32438"
 msgid "Provider allowlist updated"
-msgstr "Liste erlaubter Provider aktualisiert"
+msgstr "Liste erlaubter Streamingdienste aktualisiert"
 
 #: /resources/lib/script/method.py
 msgctxt "#32439"
 msgid "The provider allowlist has been updated."
-msgstr "Die Liste der Provider wurde aktualisiert."
+msgstr "Die Liste der erlaubten Streamingdienste wurde aktualisiert."
 
 #: /resources/lib/player/configure.py
 msgctxt "#32440"
@@ -1740,52 +1978,85 @@ msgctxt "#32446"
 msgid "plugin:// search URL for {}"
 msgstr "Such-URL für plugin:// {}"
 
+#: /resources/settings.xml
+msgctxt "#32449"
+msgid "Ignore release region"
+msgstr "Veröffentlichungsregion ignorieren"
 
 #: /resources/settings.xml
 msgctxt "#32451"
 msgid "Lowest"
-msgstr "Am Niedrigsten"
+msgstr "Am niedrigsten"
 
 #: /resources/lib/api/trakt/api.py
 msgctxt "#32452"
 msgid "Highest"
-msgstr "Am Höchsten"
+msgstr "Am höchsten"
 
 #: /resources/lib/api/trakt/api.py
 msgctxt "#32453"
 msgid "Least played"
-msgstr "Am wenigsten Gespielte"
+msgstr "Am wenigsten abgespielte"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32456"
 msgid "Watchlist (Released)"
-msgstr "Watchlist (Veröffentlicht)"
+msgstr "Merkliste (Veröffentlicht)"
 
 #: /resources/lib/addon/consts.py
 msgctxt "#32457"
 msgid "Watchlist (Anticipated)"
-msgstr "Watchlist (Erwartet)"
+msgstr "Merkliste (Erwartet)"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32458"
 msgid "Airing Next Library"
-msgstr "Nächste Ausstrahlung (Bibliothek)"
+msgstr "Nächste Ausstrahlungen (Bibliothek)"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32459"
 msgid "Your Episodes Airing Next"
-msgstr "Persönliche als Nächstes laufende Episoden"
+msgstr "Deine als Nächstes laufenden Episoden"
 
+#: /resources/settings.xml
+msgctxt "#32463"
+msgid "Cache own lists for 24h"
+msgstr "Eigene Listen 24 Stunden zwischenspeichern"
 
+#: /resources/settings.xml
+msgctxt "#32479"
+msgid "When regional artwork is missing, prefer English over artwork in your language from other regions."
+msgstr "Wenn regionales Artwork fehlt, englisches Artwork gegenüber Artwork aus anderen Regionen in deiner Sprache bevorzugen."
 
+#: /resources/settings.xml
+msgctxt "#32466"
+msgid "Auto-select provider"
+msgstr "Anbieter automatisch auswählen"
 
+#: /resources/settings.xml
+msgctxt "#32467"
+msgid "Refresh cached details"
+msgstr "Zwischengespeicherte Details aktualisieren"
+
+#: /resources/settings.xml
+msgctxt "#32468"
+msgid "Startup notifications"
+msgstr "Startbenachrichtigungen"
 
 #: /resources/settings.xml
 msgctxt "#32470"
 msgid "Trakt"
 msgstr "Trakt"
 
+#: /resources/settings.xml
+msgctxt "#32471"
+msgid "Connection errors"
+msgstr "Verbindungsfehler"
 
+#: /resources/settings.xml
+msgctxt "#32472"
+msgid "Image folder"
+msgstr "Bildordner"
 
 #: /resources/lib/api/trakt/api.py
 msgctxt "#32473"
@@ -1795,12 +2066,12 @@ msgstr "Gesammelt"
 #: /resources/lib/script/method.py
 msgctxt "#32474"
 msgid "Successfully added {} as default player for {}"
-msgstr "{} als Standardabspieler für {} hinzugefügt"
+msgstr "{} als Standard-Player für {} hinzugefügt"
 
 #: /resources/lib/script/method.py
 msgctxt "#32475"
 msgid "Successfully cleared default player for {}"
-msgstr "Standardabspieler für {} gelöscht"
+msgstr "Standard-Player für {} gelöscht"
 
 #: /resources/lib/items/listitem.py
 msgctxt "#32476"
@@ -1812,7 +2083,20 @@ msgctxt "#32477"
 msgid "Change default player for tvshow, season, or episode"
 msgstr "Standard-Player für Serie, Staffel oder Episode ändern"
 
+#: /resources/settings.xml
+msgctxt "#32481"
+msgid "Set the number of recently watched items available as random seeds for Because You Watched recommendations."
+msgstr "Anzahl der zuletzt gesehenen Inhalte festlegen, die als Zufallsgrundlage für Empfehlungen unter „Ähnlich wie“ verwendet werden können."
 
+#: /resources/settings.xml
+msgctxt "#32482"
+msgid "Seed pool size"
+msgstr "Umfang des Zufallspools"
+
+#: /resources/settings.xml
+msgctxt "#32483"
+msgid "Share credentials"
+msgstr "Anmeldedaten teilen"
 
 #: /resources/tmdbhelper/lib/script/sync.py
 msgctxt "#32485"
@@ -1822,17 +2106,17 @@ msgstr "Bewertung hinzufügen"
 #: /resources/tmdbhelper/lib/api/tmdb/discover.py
 msgctxt "#32486"
 msgid "Certification"
-msgstr "Zertifizierung"
+msgstr "Altersfreigabe"
 
 #: /resources/tmdbhelper/lib/api/tmdb/discover.py
 msgctxt "#32487"
 msgid "Certification ( < or = )"
-msgstr "Zertifizierung ( < oder = )"
+msgstr "Altersfreigabe ( < oder = )"
 
 #: /resources/tmdbhelper/lib/api/tmdb/discover.py
 msgctxt "#32488"
 msgid "Certification ( > or = )"
-msgstr "Zertifizierung ( > oder = )"
+msgstr "Altersfreigabe ( > oder = )"
 
 #: /resources/tmdbhelper/lib/script/sync.py
 msgctxt "#32489"
@@ -1852,7 +2136,7 @@ msgstr "Aus Favoriten entfernen"
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32492"
 msgid "{} already exists in {}!"
-msgstr ""
+msgstr "{} ist bereits in {} vorhanden!"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32493"
@@ -1872,24 +2156,57 @@ msgstr "Neuen Knoten erstellen"
 #: /resources/tmdbhelper/lib/items/container.py
 msgctxt "#32496"
 msgid "Add node"
-msgstr "Benutzerdefinierten Knoten hinzufügen"
+msgstr "Knoten hinzufügen"
 
+#: /resources/settings.xml
+msgctxt "#32497"
+msgid "Container type fallback"
+msgstr "Ersatz für Container-Typ"
 
+#: /resources/settings.xml
+msgctxt "#32498"
+msgid "Use the container's content type when an item has no media type. May cause incorrect matches."
+msgstr "Den Inhaltstyp des Containers verwenden, wenn ein Eintrag keinen Medientyp hat. Dies kann zu falschen Zuordnungen führen."
 
 #: /resources/settings.xml
 msgctxt "#32499"
 msgid "Page multipliers (higher is slower)"
-msgstr "Seitenmultiplikatoren (Höher ist langsamer)"
+msgstr "Seitenmultiplikatoren (höher ist langsamer)"
 
+#: /resources/settings.xml
+msgctxt "#32500"
+msgid "TMDb page multiplier"
+msgstr "TMDb-Seitenmultiplikator"
 
 #: /resources/tmdbhelper/lib/script/method.py
 msgctxt "#32504"
 msgid "Add {} to node"
 msgstr "{} zu Knoten hinzufügen"
 
+#: /resources/settings.xml
+msgctxt "#32505"
+msgid "TMDb genre folder"
+msgstr "Ordner für TMDb-Genres"
 
+#: /resources/settings.xml
+msgctxt "#32506"
+msgid "Provider folder"
+msgstr "Ordner für Streamingdienste"
 
+#: /resources/settings.xml
+msgctxt "#32507"
+msgid "Trakt genre folder"
+msgstr "Ordner für Trakt-Genres"
 
+#: /resources/settings.xml
+msgctxt "#32508"
+msgid "Refresh local details for players"
+msgstr "Lokale Details für Player aktualisieren"
+
+#: /resources/settings.xml
+msgctxt "#32509"
+msgid "Alternate TMDb endpoint"
+msgstr "Alternativer TMDb-Endpunkt"
 
 #: /resources/settings.xml
 msgctxt "#32520"
@@ -1899,8 +2216,12 @@ msgstr "TMDb"
 #: /resources/tmdbhelper/lib/addon/consts.py
 msgctxt "#32521"
 msgid "Rated"
-msgstr "Bewertung"
+msgstr "Bewertet"
 
+#: /resources/settings.xml
+msgctxt "#32522"
+msgid "TMDb options"
+msgstr "TMDb-Optionen"
 
 #: /resources/tmdbhelper/lib/api/tmdb/useritemmethods.py
 msgctxt "#32524"
@@ -1932,6 +2253,10 @@ msgctxt "#32531"
 msgid "Method only available for VIP accounts."
 msgstr "Diese Methode ist nur für VIP-Konten verfügbar."
 
+#: /resources/settings.xml
+msgctxt "#32534"
+msgid "Sync progress"
+msgstr "Synchronisierungsfortschritt"
 
 #: /resources/tmdbhelper/lib/items/database/itemmeta_factories/concrete_classes/person.py
 msgctxt "#32535"
@@ -1943,6 +2268,46 @@ msgctxt "#32536"
 msgid "Unspecified"
 msgstr "Nicht angegeben"
 
+#: /resources/tmdbhelper/lib/script/discover/trakt.py
+msgctxt "#32537"
+msgid "Availability"
+msgstr "Verfügbarkeit"
+
+#: /resources/tmdbhelper/lib/script/discover/trakt.py
+msgctxt "#32538"
+msgid "My favorites"
+msgstr "Meine Favoriten"
+
+#: /resources/tmdbhelper/lib/script/discover/trakt.py
+msgctxt "#32539"
+msgid "Streaming now"
+msgstr "Jetzt im Stream"
+
+#: /resources/tmdbhelper/lib/script/discover/trakt.py
+msgctxt "#32540"
+msgid "All digital releases"
+msgstr "Alle digitalen Veröffentlichungen"
+
+#: /resources/tmdbhelper/lib/items/directories/base/basedir_details.py /resources/tmdbhelper/lib/items/directories/tmdb/lists_episode_groups.py /resources/tmdbhelper/lib/items/database/baseview_factories/concrete_classes/groupsseason.py
+msgctxt "#32541"
+msgid "Groups"
+msgstr "Episodengruppen"
+
+#: /resources/settings.xml
+msgctxt "#32542"
+msgid "Groups"
+msgstr "Episodengruppen"
+
+#: /resources/tmdbhelper/lib/script/discover/trakt.py
+msgctxt "#32547"
+msgid "Subgenres"
+msgstr "Untergenres"
+
+#: /resources/settings.xml
+msgctxt "#32548"
+msgid "Choose a history provider, install one, or select None to disable history lists."
+msgstr "Wähle einen Verlaufsanbieter, installiere einen oder wähle „Keine“, um Verlaufslisten zu deaktivieren."
+
 msgctxt "#30030"
 msgid "Hindi (India)"
 msgstr "Hindi (Indien)"
@@ -1953,7 +2318,7 @@ msgstr "Ungarisch (Ungarn)"
 
 msgctxt "#30032"
 msgid "Indonesian (Indonesia)"
-msgstr "Indonesisch (Indonesisch)"
+msgstr "Indonesisch (Indonesien)"
 
 msgctxt "#30033"
 msgid "Italian (Italy)"
@@ -2095,7 +2460,19 @@ msgctxt "#30067"
 msgid "Zulu (South Africa)"
 msgstr "Zulu (Südafrika)"
 
+msgctxt "#30068"
+msgid "Croatian (Croatia)"
+msgstr "Kroatisch (Kroatien)"
 
+#: /resources/settings.xml
+msgctxt "#32001"
+msgid "OMDb key"
+msgstr "OMDb-Schlüssel"
+
+#: /resources/settings.xml
+msgctxt "#32004"
+msgid "Certification prefix"
+msgstr "Präfix für Altersfreigabe"
 
 #: /resources/settings.xml
 msgctxt "#32005"
@@ -2105,8 +2482,12 @@ msgstr "Sprache und Land"
 #: /resources/lib/utils.py
 msgctxt "#32007"
 msgid "Unauthorised 401 Error"
-msgstr "Fehler 401 (Nicht Autorisiert)"
+msgstr "Fehler 401: Nicht autorisiert"
 
+#: /resources/lib/requestapi.py
+msgctxt "#32010"
+msgid "Sign in"
+msgstr "Anmelden"
 
 #: /resources/lib/traktapi.py
 msgctxt "#32011"
@@ -2122,3 +2503,1124 @@ msgstr "Das Trakt-Konto muss authentifiziert werden, um diese Funktion nutzen zu
 msgctxt "#32014"
 msgid "Players"
 msgstr "Player"
+
+#: /resources/settings.xml
+msgctxt "#32016"
+msgid "Update from URL"
+msgstr "Von URL aktualisieren"
+
+#: /resources/settings.xml
+msgctxt "#32017"
+msgid "Services"
+msgstr "Dienste"
+
+#: /resources/settings.xml
+msgctxt "#32019"
+msgid "Fanart.tv client key"
+msgstr "Fanart.tv-Client-Schlüssel"
+
+#: /resources/settings.xml
+msgctxt "#32021"
+msgid "Enable artwork lookups"
+msgstr "Artwork-Abfragen aktivieren"
+
+#: /resources/settings.xml
+msgctxt "#32024"
+msgid "Movie player"
+msgstr "Film-Player"
+
+#: /resources/settings.xml
+msgctxt "#32025"
+msgid "Episode player"
+msgstr "Episoden-Player"
+
+#: /resources/settings.xml /resources/tmdbhelper/lib/items/context.py
+msgctxt "#32549"
+msgid "Sync options"
+msgstr "Synchronisierungsoptionen"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_setup.py
+msgctxt "#32550"
+msgid "TMDbHelper Sync Provider"
+msgstr "TMDbHelper-Synchronisierungsanbieter"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_install.py
+msgctxt "#32551"
+msgid "Install {0}"
+msgstr "{0} installieren"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_install.py
+msgctxt "#32552"
+msgid "Enable {0}"
+msgstr "{0} aktivieren"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_features.py
+msgctxt "#32553"
+msgid "Choose features for {0}"
+msgstr "Funktionen für {0} auswählen"
+
+#: /resources/tmdbhelper/lib/script/method/sync_provider.py
+msgctxt "#32554"
+msgid "{0} does not support {1}. Choose another provider for this list."
+msgstr "{0} unterstützt {1} nicht. Wähle für diese Liste einen anderen Anbieter."
+
+#: /resources/tmdbhelper/lib/script/sync/provider_setup.py
+msgctxt "#32555"
+msgid "{0} requires a sync provider. Choose a provider to use, install or enable. Installation uses your installed repositories."
+msgstr "{0} benötigt einen Synchronisierungsanbieter. Wähle einen Anbieter aus, installiere oder aktiviere ihn. Für die Installation werden deine installierten Repositorys verwendet."
+
+#: /resources/tmdbhelper/lib/script/sync/provider_setup.py
+msgctxt "#32556"
+msgid "Later"
+msgstr "Später"
+
+#: /resources/settings.xml /resources/tmdbhelper/lib/script/sync/provider_catalog.py
+msgctxt "#32557"
+msgid "Install provider"
+msgstr "Anbieter installieren"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_catalog.py
+msgctxt "#32558"
+msgid "{0} (install)"
+msgstr "{0} (installieren)"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_catalog.py
+msgctxt "#32559"
+msgid "{0} (enable)"
+msgstr "{0} (aktivieren)"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_default.py
+msgctxt "#32560"
+msgid "Set {0} as the default sync provider? This clears all current provider selections and uses {0} for every feature it supports."
+msgstr "{0} als Standard-Synchronisierungsanbieter festlegen? Dadurch werden alle aktuellen Anbieterauswahlen gelöscht und {0} für alle unterstützten Funktionen verwendet."
+
+#: /resources/tmdbhelper/lib/script/sync/provider_default.py
+msgctxt "#32561"
+msgid "Default"
+msgstr "Standard"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_default.py
+msgctxt "#32562"
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: /resources/tmdbhelper/lib/script/method/sync_provider.py
+msgctxt "#32563"
+msgid "You are enabling {0}, a third-party sync service outside TMDbHelper's trusted list. Only continue if you trust this service and understand the risks, including sharing your viewing activity and account data."
+msgstr "Du aktivierst {0}, einen Synchronisierungsdienst eines Drittanbieters, der nicht auf der Vertrauensliste von TMDbHelper steht. Fahre nur fort, wenn du diesem Dienst vertraust und die Risiken verstehst, einschließlich der Weitergabe deiner Wiedergabeaktivitäten und Kontodaten."
+
+#: /resources/settings.xml
+msgctxt "#32564"
+msgid "Image cache limit"
+msgstr "Limit für zwischengespeicherte Bilder"
+
+#: /resources/settings.xml
+msgctxt "#32565"
+msgid "Set the size limit per image-cache folder. Unlimited disables automatic cleanup."
+msgstr "Das Größenlimit für zwischengespeicherte Bilder festlegen. Bei „Unbegrenzt“ wird die automatische Bereinigung deaktiviert."
+
+#: /resources/settings.xml
+msgctxt "#32566"
+msgid "Unlimited"
+msgstr "Unbegrenzt"
+
+#: /resources/settings.xml /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32567"
+msgid "Clean image cache"
+msgstr "Zwischengespeicherte Bilder bereinigen"
+
+#: /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32568"
+msgid "Scanning {0}: {1} of {2} files"
+msgstr "{0} wird durchsucht: {1} von {2} Dateien"
+
+#: /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32569"
+msgid "Cleaning {0}"
+msgstr "{0} wird bereinigt"
+
+#: /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32570"
+msgid "Space reclaimed: {0}"
+msgstr "Freigegebener Speicherplatz: {0}"
+
+#: /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32571"
+msgid "Image cache cleanup finished. Space reclaimed: {0}."
+msgstr "Bereinigung der zwischengespeicherten Bilder abgeschlossen. Freigegebener Speicherplatz: {0}."
+
+#: /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32572"
+msgid "Image cache cleanup cancelled. Space reclaimed: {0}."
+msgstr "Bereinigung der zwischengespeicherten Bilder abgebrochen. Freigegebener Speicherplatz: {0}."
+
+#: /resources/tmdbhelper/lib/script/method/image_cache.py
+msgctxt "#32573"
+msgid "Image cache cleanup is disabled while the target size is Unlimited."
+msgstr "Die Bereinigung der zwischengespeicherten Bilder ist deaktiviert, solange die Zielgröße auf „Unbegrenzt“ gesetzt ist."
+
+#: /resources/settings.xml
+msgctxt "#32574"
+msgid "Save settings and clean the image cache to the selected size limit."
+msgstr "Einstellungen speichern und die zwischengespeicherten Bilder auf das ausgewählte Größenlimit bereinigen."
+
+#: /resources/settings.xml
+msgctxt "#32575"
+msgid "32 MB"
+msgstr "32 MB"
+
+#: /resources/settings.xml
+msgctxt "#32576"
+msgid "64 MB"
+msgstr "64 MB"
+
+#: /resources/settings.xml
+msgctxt "#32577"
+msgid "128 MB"
+msgstr "128 MB"
+
+#: /resources/settings.xml
+msgctxt "#32578"
+msgid "256 MB"
+msgstr "256 MB"
+
+#: /resources/settings.xml
+msgctxt "#32579"
+msgid "512 MB"
+msgstr "512 MB"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_directory.py
+msgctxt "#32580"
+msgid "The route \"{0}\" is not available in TMDbHelper. It may be available in the {1} sync module. Install or enable this module?"
+msgstr "Die Route \"{0}\" ist in TMDbHelper nicht verfügbar. Möglicherweise ist sie im Synchronisierungsmodul {1} verfügbar. Dieses Modul installieren oder aktivieren?"
+
+#: /resources/settings.xml
+msgctxt "#32581"
+msgid "Ratings providers"
+msgstr "Bewertungsanbieter"
+
+#: /resources/settings.xml
+msgctxt "#32582"
+msgid "Choose which installed ratings providers to use. Existing cached ratings are retained."
+msgstr "Auswählen, welche installierten Bewertungsanbieter verwendet werden sollen. Vorhandene zwischengespeicherte Bewertungen bleiben erhalten."
+
+#: /resources/tmdbhelper/lib/script/ratings/providers.py
+msgctxt "#32583"
+msgid "{0}. {1} ({2})"
+msgstr "{0}. {1} ({2})"
+
+#: /resources/tmdbhelper/lib/script/ratings/providers.py
+msgctxt "#32584"
+msgid "Enabled"
+msgstr "Aktiviert"
+
+#: /resources/tmdbhelper/lib/script/ratings/providers.py
+msgctxt "#32585"
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+#: /resources/tmdbhelper/lib/script/ratings/providers.py
+msgctxt "#32586"
+msgid "Move up"
+msgstr "Nach oben verschieben"
+
+#: /resources/tmdbhelper/lib/script/ratings/providers.py
+msgctxt "#32587"
+msgid "Move down"
+msgstr "Nach unten verschieben"
+
+#: /resources/tmdbhelper/lib/script/ratings/providers.py
+msgctxt "#32588"
+msgid "No ratings providers are installed."
+msgstr "Es sind keine Bewertungsanbieter installiert."
+
+#: /resources/settings.xml
+msgctxt "#32591"
+msgid "Ratings provider priority"
+msgstr "Priorität der Bewertungsanbieter"
+
+#: /resources/settings.xml
+msgctxt "#32592"
+msgid "Order ratings providers from highest to lowest priority. Existing cached ratings are retained."
+msgstr "Bewertungsanbieter nach absteigender Priorität sortieren. Vorhandene zwischengespeicherte Bewertungen bleiben erhalten."
+
+#: /resources/settings.xml /resources/tmdbhelper/lib/player/dialog/episode_groups.py
+msgctxt "#32593"
+msgid "Episode numbering"
+msgstr "Episodennummerierung"
+
+#: /resources/settings.xml /resources/tmdbhelper/lib/player/dialog/episode_groups.py
+msgctxt "#32594"
+msgid "Default"
+msgstr "Standard"
+
+#: /resources/settings.xml
+msgctxt "#32595"
+msgid "Select"
+msgstr "Auswählen"
+
+#: /resources/settings.xml
+msgctxt "#32596"
+msgid "Group"
+msgstr "Gruppe"
+
+#: /resources/settings.xml
+msgctxt "#32597"
+msgid "Use TMDb numbers, ask for a group, or use the current group. Individual players can override this choice."
+msgstr "TMDb-Nummern verwenden, nach einer Gruppe fragen oder die aktuelle Gruppe verwenden. Einzelne Player können diese Auswahl überschreiben."
+
+#: /resources/settings.xml
+msgctxt "#32599"
+msgid "Choose providers to receive playback activity. Clear all selections to disable scrobbling."
+msgstr "Wähle Anbieter aus, die Wiedergabeaktivitäten erhalten sollen. Hebe alle Auswahlen auf, um Scrobbling zu deaktivieren."
+
+#: /resources/tmdbhelper/lib/items/directories/base/basedir_sync.py
+msgctxt "#32600"
+msgid "Currently Watching"
+msgstr "Momentan gesehene"
+
+#: /resources/tmdbhelper/lib/items/directories/base/basedir_sync.py
+msgctxt "#32602"
+msgid "Your Next Movies"
+msgstr "Deine nächsten Filme"
+
+#: /resources/settings.xml
+msgctxt "#32603"
+msgid "Update collections"
+msgstr "Kollektionen aktualisieren"
+
+#: /resources/settings.xml
+msgctxt "#32604"
+msgid "Discover new movie collections daily and refresh older ones for Your Next Movies after its first use."
+msgstr "Täglich neue Filmkollektionen entdecken und ältere Sammlungen für „Deine nächsten Filme“ nach der ersten Verwendung aktualisieren."
+
+#: /resources/settings.xml
+msgctxt "#32605"
+msgid "Daily request limit"
+msgstr "Tägliches Anfrage-Limit"
+
+#: /resources/settings.xml
+msgctxt "#32606"
+msgid "Limit daily movie collection requests, including retries. New collections take priority over overdue refreshes."
+msgstr "Tägliche Anfragen für Filmkollektionen einschließlich Wiederholungsversuchen begrenzen. Neue Kollektionen haben Vorrang vor überfälligen Aktualisierungen."
+
+#: /resources/tmdbhelper/lib/items/directories/sync/mapper_nextmovies.py
+msgctxt "#32607"
+msgid "Drop collection"
+msgstr "Kollektion entfernen"
+
+#: /resources/settings.xml
+msgctxt "#32608"
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: /resources/settings.xml
+msgctxt "#32609"
+msgid "Include movie releases outside your selected country when filtering TMDb lists."
+msgstr "Filmveröffentlichungen außerhalb des ausgewählten Landes beim Filtern von TMDb-Listen einbeziehen."
+
+#: /resources/settings.xml
+msgctxt "#32610"
+msgid "Show authorisation and sync notifications when Kodi starts."
+msgstr "Autorisierungs- und Synchronisierungsbenachrichtigungen beim Start von Kodi anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32611"
+msgid "Show notifications while user data is synchronising."
+msgstr "Benachrichtigungen anzeigen, während Benutzerdaten synchronisiert werden."
+
+#: /resources/settings.xml
+msgctxt "#32612"
+msgid "Show a notification when a service connection fails."
+msgstr "Eine Benachrichtigung anzeigen, wenn eine Dienstverbindung fehlschlägt."
+
+#: /resources/settings.xml
+msgctxt "#32613"
+msgid "Show Browse lists in the item context menu."
+msgstr "„Listen durchsuchen“ im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32614"
+msgid "Show sync actions in the item context menu."
+msgstr "„Synchronisierungsoptionen“ im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32615"
+msgid "Show TMDb account actions in the item context menu."
+msgstr "TMDb-Kontoaktionen im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32616"
+msgid "Show Refresh details in the item context menu."
+msgstr "„Details aktualisieren“ im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32617"
+msgid "Show Modify artwork in the item context menu."
+msgstr "„Artwork bearbeiten“ im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32618"
+msgid "Add to library"
+msgstr "Zur Bibliothek hinzufügen"
+
+#: /resources/settings.xml
+msgctxt "#32619"
+msgid "Show Add to library in the item context menu."
+msgstr "„Zur Bibliothek hinzufügen“ im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32620"
+msgid "Show Add node in the item context menu."
+msgstr "„Knoten hinzufügen“ im Kontextmenü anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32621"
+msgid "Show a next-page item in widgets when more results are available."
+msgstr "Ein Element für die nächste Seite in Widgets anzeigen, wenn weitere Ergebnisse verfügbar sind."
+
+#: /resources/settings.xml
+msgctxt "#32622"
+msgid "Open the episode list directly instead of showing seasons."
+msgstr "Die Episodenliste direkt öffnen, statt die Staffeln anzuzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32623"
+msgid "Show the additional Specials season entry."
+msgstr "Den zusätzlichen Staffeleintrag „Sonderfolgen“ anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32624"
+msgid "Show the additional Anticipated season entry."
+msgstr "Den zusätzlichen Staffeleintrag „Erwartete“ anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32625"
+msgid "Show the additional episode Groups entry."
+msgstr "Den zusätzlichen Eintrag „Episodengruppen“ anzeigen."
+
+#: /resources/settings.xml
+msgctxt "#32626"
+msgid "Show the additional Up next season entry when signed in to Trakt."
+msgstr "Den zusätzlichen Staffeleintrag „Als Nächstes“ anzeigen, wenn du bei Trakt angemeldet bist."
+
+#: /resources/settings.xml
+msgctxt "#32627"
+msgid "Combine episodes from the same show airing on the same day into one calendar entry."
+msgstr "Episoden derselben Serie, die am selben Tag ausgestrahlt werden, zu einem Kalendereintrag zusammenfassen."
+
+#: /resources/settings.xml
+msgctxt "#32628"
+msgid "Open the local TV show from entries in the next-aired library calendar."
+msgstr "Die lokale Serie aus Einträgen im Bibliothekskalender für die nächsten Ausstrahlungen öffnen."
+
+#: /resources/settings.xml
+msgctxt "#32629"
+msgid "Choose the artwork used for next-episode thumbnails."
+msgstr "Legt das für Vorschaubilder der nächsten Episoden verwendete Artwork fest."
+
+#: /resources/settings.xml
+msgctxt "#32630"
+msgid "Check the calendar for next episodes. Slower, but more accurate."
+msgstr "Den Kalender auf nächste Episoden prüfen. Dauert länger, ist aber genauer."
+
+#: /resources/settings.xml
+msgctxt "#32631"
+msgid "Load this many pages per request for basic TMDb lists. Higher values are slower."
+msgstr "Diese Anzahl von Seiten pro Anfrage für einfache TMDb-Listen laden. Höhere Werte sind langsamer."
+
+#: /resources/settings.xml
+msgctxt "#32632"
+msgid "Load this many pages per request for other basic lists. Higher values are slower."
+msgstr "Diese Anzahl von Seiten pro Anfrage für andere einfache Listen laden. Höhere Werte sind langsamer."
+
+#: /resources/settings.xml
+msgctxt "#32633"
+msgid "Load this many pages per request for synced database lists. Higher values are slower."
+msgstr "Diese Anzahl von Seiten pro Anfrage für synchronisierte Datenbanklisten laden. Höhere Werte sind langsamer."
+
+#: /resources/settings.xml
+msgctxt "#32634"
+msgid "Cache the items in Trakt custom lists you own for 24 hours."
+msgstr "Einträge in eigenen benutzerdefinierten Trakt-Listen 24 Stunden zwischenspeichern."
+
+#: /resources/settings.xml
+msgctxt "#32635"
+msgid "Choose the default resolution of artwork downloaded from TMDb. Poster and fanart settings can override this default."
+msgstr "Legt die Standardauflösung des von TMDb heruntergeladenen Artwork fest. Poster- und Fanart-Einstellungen können diesen Standard überschreiben."
+
+#: /resources/settings.xml
+msgctxt "#32636"
+msgid "Fetch Fanart.tv artwork for plugin items. Additional lookups are slower."
+msgstr "Fanart.tv-Artwork für Plugin-Einträge abrufen. Zusätzliche Abfragen dauern länger."
+
+#: /resources/settings.xml
+msgctxt "#32637"
+msgid "Prefer Fanart.tv artwork over TMDb artwork when both are available."
+msgstr "Fanart.tv-Artwork gegenüber TMDb-Artwork bevorzugen, wenn beide verfügbar sind."
+
+#: /resources/settings.xml
+msgctxt "#32638"
+msgid "Prefer artwork in your selected language when choosing images."
+msgstr "Artwork in der ausgewählten Sprache bei der Bildauswahl bevorzugen."
+
+#: /resources/settings.xml
+msgctxt "#32639"
+msgid "Choose the folder containing custom icons for TMDb genres."
+msgstr "Legt den Ordner mit benutzerdefinierten Symbolen für TMDb-Genres fest."
+
+#: /resources/settings.xml
+msgctxt "#32640"
+msgid "Choose the folder containing custom icons for Trakt genres."
+msgstr "Legt den Ordner mit benutzerdefinierten Symbolen für Trakt-Genres fest."
+
+#: /resources/settings.xml
+msgctxt "#32641"
+msgid "Choose the folder containing custom TMDb watch provider icons."
+msgstr "Legt den Ordner mit benutzerdefinierten Symbolen für TMDb-Streamingdienste fest."
+
+#: /resources/settings.xml
+msgctxt "#32642"
+msgid "Retrieve background artwork for genre entries."
+msgstr "Hintergrund-Artwork für Genreeinträge abrufen."
+
+#: /resources/settings.xml
+msgctxt "#32643"
+msgid "Retrieve background artwork for watch provider entries."
+msgstr "Hintergrund-Artwork für Einträge von Streamingdiensten abrufen."
+
+#: /resources/settings.xml
+msgctxt "#32644"
+msgid "Choose the default player used for movies."
+msgstr "Legt den Standard-Player für Filme fest."
+
+#: /resources/settings.xml
+msgctxt "#32645"
+msgid "Choose the default player used for TV episodes."
+msgstr "Legt den Standard-Player für Episoden fest."
+
+#: /resources/settings.xml
+msgctxt "#32646"
+msgid "Automatically play using available providers instead of asking for a player."
+msgstr "Automatisch mit verfügbaren Anbietern wiedergeben, statt nach einem Player zu fragen."
+
+#: /resources/settings.xml
+msgctxt "#32647"
+msgid "Choose how playback uses files already in the Kodi library."
+msgstr "Legt fest, wie bei der Wiedergabe Dateien verwendet werden, die sich bereits in der Kodi-Bibliothek befinden."
+
+#: /resources/settings.xml
+msgctxt "#32648"
+msgid "Show one player entry per plugin instead of separate entries for each player."
+msgstr "Einen Player-Eintrag pro Plugin anzeigen, statt separate Einträge für jeden Player."
+
+#: /resources/settings.xml
+msgctxt "#32649"
+msgid "Include player definitions supplied with the add-on."
+msgstr "Mit dem Addon bereitgestellte Player-Definitionen einbeziehen."
+
+#: /resources/settings.xml
+msgctxt "#32650"
+msgid "Download player definitions from the URL you provide."
+msgstr "Player-Definitionen von der angegebenen URL herunterladen."
+
+#: /resources/settings.xml
+msgctxt "#32651"
+msgid "Choose and customise the available player definitions."
+msgstr "Verfügbare Player-Definitionen auswählen und anpassen."
+
+#: /resources/settings.xml
+msgctxt "#32652"
+msgid "Ask for a TMDb rating after watching an item when signed in to TMDb."
+msgstr "Nach dem Ansehen eine TMDb-Bewertung anfragen, wenn du bei TMDb angemeldet bist."
+
+#: /resources/settings.xml
+msgctxt "#32653"
+msgid "Movies folder"
+msgstr "Filmordner"
+
+#: /resources/settings.xml
+msgctxt "#32654"
+msgid "Choose where movie STRM and NFO files are created for the Kodi library."
+msgstr "Legt fest, wo Film-STRM- und NFO-Dateien für die Kodi-Bibliothek erstellt werden."
+
+#: /resources/settings.xml
+msgctxt "#32655"
+msgid "Choose where TV show STRM and NFO files are created for the Kodi library."
+msgstr "Legt fest, wo Serien-STRM- und NFO-Dateien für die Kodi-Bibliothek erstellt werden."
+
+#: /resources/settings.xml
+msgctxt "#32656"
+msgid "Scan the Kodi library after adding items through TMDbHelper."
+msgstr "Die Kodi-Bibliothek scannen, nachdem Einträge über TMDbHelper hinzugefügt wurden."
+
+#: /resources/settings.xml
+msgctxt "#32657"
+msgid "Automatically update library exports and add new or missing episodes."
+msgstr "Bibliotheksexporte automatisch aktualisieren und neue oder fehlende Episoden hinzufügen."
+
+#: /resources/settings.xml
+msgctxt "#32658"
+msgid "Choose the hour for the daily library update."
+msgstr "Legt die Stunde für die tägliche Bibliotheksaktualisierung fest."
+
+#: /resources/settings.xml
+msgctxt "#32659"
+msgid "Choose the lists used to add items during automatic library updates."
+msgstr "Legt die Listen fest, die bei automatischen Bibliotheksaktualisierungen zum Hinzufügen von Einträgen verwendet werden."
+
+#: /resources/settings.xml
+msgctxt "#32660"
+msgid "Store the source-list identifiers used by automatic library updates."
+msgstr "Die Kennungen der Quelllisten speichern, die bei automatischen Bibliotheksaktualisierungen verwendet werden."
+
+#: /resources/settings.xml
+msgctxt "#32661"
+msgid "Choose which library exports to update now."
+msgstr "Legt fest, welche Bibliotheksexporte jetzt aktualisiert werden sollen."
+
+#: /resources/settings.xml
+msgctxt "#32662"
+msgid "Choose whether to add local Kodi library details to items."
+msgstr "Legt fest, ob lokale Kodi-Bibliotheksdetails zu Einträgen hinzugefügt werden sollen."
+
+#: /resources/settings.xml
+msgctxt "#32663"
+msgid "Refresh TMDbHelper's cached details from the local Kodi library."
+msgstr "Aktualisiert die zwischengespeicherten Details von TMDbHelper anhand der lokalen Kodi-Bibliothek."
+
+#: /resources/settings.xml
+msgctxt "#32664"
+msgid "Skip checks after creating library folders on systems that report new folders slowly."
+msgstr "Prüfungen nach dem Erstellen von Bibliotheksordnern auf Systemen überspringen, die neue Ordner verzögert melden."
+
+#: /resources/settings.xml
+msgctxt "#32665"
+msgid "Use movie-tmdbhelper.nfo or tvshow-tmdbhelper.nfo instead of the standard NFO filename."
+msgstr "„movie-tmdbhelper.nfo“ oder „tvshow-tmdbhelper.nfo“ statt des standardmäßigen NFO-Dateinamens verwenden."
+
+#: /resources/settings.xml
+msgctxt "#32666"
+msgid "Connect your Trakt account to TMDbHelper."
+msgstr "Dein Trakt-Konto mit TMDbHelper verbinden."
+
+#: /resources/settings.xml
+msgctxt "#32667"
+msgid "Disconnect your Trakt account from TMDbHelper."
+msgstr "Dein Trakt-Konto von TMDbHelper trennen."
+
+#: /resources/settings.xml
+msgctxt "#32668"
+msgid "MDbList settings"
+msgstr "MDbList-Einstellungen"
+
+#: /resources/settings.xml
+msgctxt "#32669"
+msgid "Install MDbList support if needed, then open its provider settings."
+msgstr "Bei Bedarf die MDbList-Unterstützung installieren und anschließend die Anbietereinstellungen öffnen."
+
+#: /resources/settings.xml
+msgctxt "#32671"
+msgid "Enter your OMDb API key for additional ratings and metadata."
+msgstr "Deinen OMDb-API-Schlüssel für zusätzliche Bewertungen und Metadaten eingeben."
+
+#: /resources/settings.xml
+msgctxt "#32672"
+msgid "Enter your RatingPosterDB API key for posters with ratings."
+msgstr "Deinen RatingPosterDB-API-Schlüssel für Poster mit Bewertungen eingeben."
+
+#: /resources/settings.xml
+msgctxt "#32674"
+msgid "Enter your Fanart.tv client key for artwork lookups."
+msgstr "Deinen Fanart.tv-Schlüssel für Artwork-Abfragen eingeben."
+
+#: /resources/settings.xml
+msgctxt "#32675"
+msgid "Configure providers"
+msgstr "Anbieter konfigurieren"
+
+#: /resources/settings.xml
+msgctxt "#32676"
+msgid "Store the selected ratings providers and their priority order."
+msgstr "Die ausgewählten Bewertungsanbieter und ihre Prioritätsreihenfolge speichern."
+
+#: /resources/settings.xml
+msgctxt "#32677"
+msgid "Choose a watchlist provider, install one, or select None to disable watchlist lists."
+msgstr "Wähle einen Merklistenanbieter, installiere einen oder wähle „Keine“, um Merklisten zu deaktivieren."
+
+#: /resources/settings.xml
+msgctxt "#32678"
+msgid "Choose a collection provider, install one, or select None to disable collection lists."
+msgstr "Wähle einen Kollektionsanbieter, installiere einen oder wähle „Keine“, um Kollektionslisten zu deaktivieren."
+
+#: /resources/settings.xml
+msgctxt "#32680"
+msgid "Choose a supported sync provider to install or enable."
+msgstr "Wähle einen unterstützten Synchronisierungsanbieter zum Installieren oder Aktivieren aus."
+
+#: /resources/settings.xml
+msgctxt "#32681"
+msgid "Synchronise watched status and resume points with the selected history provider."
+msgstr "Gesehen-Status und Wiedergabepositionen mit dem ausgewählten Verlaufsanbieter synchronisieren."
+
+#: /resources/settings.xml
+msgctxt "#32682"
+msgid "Clear cached synced user data so it can be downloaded again."
+msgstr "Zwischengespeicherte synchronisierte Benutzerdaten löschen, damit sie erneut heruntergeladen werden können."
+
+#: /resources/settings.xml
+msgctxt "#32683"
+msgid "Choose which watch providers are included in provider data lookups."
+msgstr "Legt fest, welche Streamingdienste bei Abfragen von Anbieterdaten berücksichtigt werden."
+
+#: /resources/settings.xml
+msgctxt "#32684"
+msgid "Allow the image monitor to fetch artwork from online sources."
+msgstr "Dem Grafikmonitor erlauben, Artwork aus Online-Quellen abzurufen."
+
+#: /resources/settings.xml
+msgctxt "#32685"
+msgid "Allow the details monitor to fetch ratings from online sources."
+msgstr "Dem Detailmonitor erlauben, Bewertungen aus Online-Quellen abzurufen."
+
+#: /resources/settings.xml
+msgctxt "#32686"
+msgid "Use TMDbHelper artwork instead of the clearlogo supplied by the playback monitor."
+msgstr "TMDbHelper-Artwork statt des vom Wiedergabemonitor bereitgestellten Clearlogos verwenden."
+
+#: /resources/settings.xml
+msgctxt "#32687"
+msgid "Set how long the dummy video plays when resolving playback, in seconds."
+msgstr "Festlegen, wie lange das Dummy-Video während der Auflösung der Wiedergabe in Sekunden abgespielt wird."
+
+#: /resources/settings.xml
+msgctxt "#32688"
+msgid "Set the delay after the dummy video stops before playback continues, in seconds."
+msgstr "Die Verzögerung in Sekunden festlegen, nachdem das Dummy-Video gestoppt wurde und bevor die Wiedergabe fortgesetzt wird."
+
+#: /resources/settings.xml
+msgctxt "#32689"
+msgid "Restrict URL resolving to library STRM playback."
+msgstr "Die URL-Auflösung auf die Wiedergabe von Bibliotheks-STRM-Dateien beschränken."
+
+#: /resources/settings.xml
+msgctxt "#32690"
+msgid "Refresh cached Kodi library details when building the player list."
+msgstr "Zwischengespeicherte Kodi-Bibliotheksdetails beim Erstellen der Player-Liste aktualisieren."
+
+#: /resources/settings.xml
+msgctxt "#32691"
+msgid "Use the alternative TMDb API address for network compatibility."
+msgstr "Die alternative TMDb-API-Adresse für Netzwerkkompatibilität verwenden."
+
+#: /resources/settings.xml
+msgctxt "#32692"
+msgid "Set the maximum number of concurrent threads. Zero means unlimited."
+msgstr "Die maximale Anzahl gleichzeitiger Threads festlegen. Null bedeutet unbegrenzt."
+
+#: /resources/settings.xml
+msgctxt "#32693"
+msgid "Choose a custom location for TMDbHelper cache databases."
+msgstr "Legt einen benutzerdefinierten Speicherort für zwischengespeicherte TMDbHelper-Datenbanken fest."
+
+#: /resources/settings.xml
+msgctxt "#32694"
+msgid "Choose a custom location for cached images."
+msgstr "Legt einen benutzerdefinierten Speicherort für zwischengespeicherte Bilder fest."
+
+#: /resources/settings.xml
+msgctxt "#32695"
+msgid "Delete cached TMDb list details for troubleshooting. Lists will be downloaded again when needed."
+msgstr "Zwischengespeicherte TMDb-Listendetails zur Fehlerbehebung löschen. Listen werden bei Bedarf erneut heruntergeladen."
+
+#: /resources/settings.xml
+msgctxt "#32696"
+msgid "Write additional diagnostic information to the Kodi log."
+msgstr "Zusätzliche Diagnoseinformationen in das Kodi-Protokoll schreiben."
+
+#: /resources/settings.xml
+msgctxt "#32697"
+msgid "Disabled collects no timer reports. Basic collects directory timer reports. Detailed also collects item detail timer reports."
+msgstr "„Deaktiviert“ erfasst keine Timer-Berichte. „Einfach“ erfasst Timer-Berichte für Verzeichnisse. „Detailliert“ erfasst zusätzlich Timer-Berichte für Eintragsdetails."
+
+#: /resources/settings.xml
+msgctxt "#32698"
+msgid "Run a TMDb request and write its response to the Kodi log."
+msgstr "Eine TMDb-Anfrage ausführen und ihre Antwort in das Kodi-Protokoll schreiben."
+
+#: /resources/settings.xml
+msgctxt "#32699"
+msgid "Run a Trakt request and write its response to the Kodi log."
+msgstr "Eine Trakt-Anfrage ausführen und ihre Antwort in das Kodi-Protokoll schreiben."
+
+#: /resources/settings.xml
+msgctxt "#32701"
+msgid "Store the TMDb account authentication token used by TMDbHelper."
+msgstr "Das TMDb-Kontoauthentifizierungstoken speichern, das von TMDbHelper verwendet wird."
+
+#: /resources/settings.xml
+msgctxt "#32702"
+msgid "Store the Trakt account authentication token used by TMDbHelper."
+msgstr "Das Trakt-Kontoauthentifizierungstoken speichern, das von TMDbHelper verwendet wird."
+
+#: /resources/settings.xml
+msgctxt "#32703"
+msgid "Allow other plugins to access the saved OMDb API key."
+msgstr "Anderen Plugins den Zugriff auf den gespeicherten OMDb-API-Schlüssel erlauben."
+
+#: /resources/settings.xml
+msgctxt "#32704"
+msgid "Allow other plugins to access the saved Fanart.tv client key."
+msgstr "Anderen Plugins den Zugriff auf den gespeicherten Fanart.tv-Client-Schlüssel erlauben."
+
+#: /resources/settings.xml
+msgctxt "#32706"
+msgid "Allow other plugins to access the saved TMDb account token."
+msgstr "Anderen Plugins den Zugriff auf das gespeicherte TMDb-Kontotoken erlauben."
+
+#: /resources/settings.xml
+msgctxt "#32707"
+msgid "Allow other plugins to access the saved Trakt account token."
+msgstr "Anderen Plugins den Zugriff auf das gespeicherte Trakt-Kontotoken erlauben."
+
+#: /resources/settings.xml
+msgctxt "#32708"
+msgid "Regional"
+msgstr "Regional"
+
+#: /resources/settings.xml
+msgctxt "#32709"
+msgid "Notifications"
+msgstr "Benachrichtigungen"
+
+#: /resources/settings.xml
+msgctxt "#32710"
+msgid "Context menu"
+msgstr "Kontextmenü"
+
+#: /resources/settings.xml
+msgctxt "#32711"
+msgid "Navigation"
+msgstr "Navigation"
+
+#: /resources/settings.xml
+msgctxt "#32712"
+msgid "Extra seasons"
+msgstr "Zusätzliche Staffeln"
+
+#: /resources/settings.xml
+msgctxt "#32713"
+msgid "Next episodes"
+msgstr "Nächste Episoden"
+
+#: /resources/settings.xml
+msgctxt "#32714"
+msgid "Next movies"
+msgstr "Nächste Filme"
+
+#: /resources/settings.xml
+msgctxt "#32715"
+msgid "Recommendations"
+msgstr "Empfehlungen"
+
+#: /resources/settings.xml
+msgctxt "#32716"
+msgid "Pagination"
+msgstr "Seitennavigation"
+
+#: /resources/settings.xml
+msgctxt "#32717"
+msgid "Fanart.tv"
+msgstr "Fanart.tv"
+
+#: /resources/settings.xml
+msgctxt "#32718"
+msgid "Icons"
+msgstr "Symbole"
+
+#: /resources/settings.xml
+msgctxt "#32719"
+msgid "Backgrounds"
+msgstr "Hintergründe"
+
+#: /resources/settings.xml
+msgctxt "#32720"
+msgid "Defaults"
+msgstr "Standardeinstellungen"
+
+#: /resources/settings.xml
+msgctxt "#32721"
+msgid "Configuration"
+msgstr "Konfiguration"
+
+#: /resources/settings.xml
+msgctxt "#32722"
+msgid "After playback"
+msgstr "Nach der Wiedergabe"
+
+#: /resources/settings.xml
+msgctxt "#32723"
+msgid "Folders"
+msgstr "Ordner"
+
+#: /resources/settings.xml
+msgctxt "#32724"
+msgid "Updates"
+msgstr "Aktualisierungen"
+
+#: /resources/settings.xml
+msgctxt "#32725"
+msgid "Local details"
+msgstr "Lokale Details"
+
+#: /resources/settings.xml
+msgctxt "#32726"
+msgid "MDbList"
+msgstr "MDbList"
+
+#: /resources/settings.xml
+msgctxt "#32727"
+msgid "API keys"
+msgstr "API-Schlüssel"
+
+#: /resources/settings.xml
+msgctxt "#32728"
+msgid "Credentials"
+msgstr "Anmeldedaten"
+
+#: /resources/settings.xml
+msgctxt "#32729"
+msgid "Status"
+msgstr "Status"
+
+#: /resources/settings.xml
+msgctxt "#32730"
+msgid "Maintenance"
+msgstr "Wartung"
+
+#: /resources/settings.xml
+msgctxt "#32731"
+msgid "Skin integration"
+msgstr "Skin-Integration"
+
+#: /resources/settings.xml
+msgctxt "#32732"
+msgid "Playback"
+msgstr "Wiedergabe"
+
+#: /resources/settings.xml
+msgctxt "#32733"
+msgid "Network"
+msgstr "Netzwerk"
+
+#: /resources/settings.xml
+msgctxt "#32734"
+msgid "Cache"
+msgstr "Cache"
+
+#: /resources/settings.xml
+msgctxt "#32735"
+msgid "Logging"
+msgstr "Protokollierung"
+
+#: /resources/settings.xml
+msgctxt "#32736"
+msgid "Gemini settings"
+msgstr "Gemini-Einstellungen"
+
+#: /resources/settings.xml
+msgctxt "#32737"
+msgid "Install or enable the Gemini module and open its API settings."
+msgstr "Das Gemini-Modul installieren oder aktivieren und die API-Einstellungen öffnen."
+
+#: /resources/settings.xml
+msgctxt "#32738"
+msgid "TVDb settings"
+msgstr "TVDb-Einstellungen"
+
+#: /resources/settings.xml
+msgctxt "#32739"
+msgid "Install or enable the TVDb module and open its API settings."
+msgstr "Das TVDb-Modul installieren oder aktivieren und die API-Einstellungen öffnen."
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager.py
+msgctxt "#32740"
+msgid "Provider modules"
+msgstr "Anbietermodule"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager.py
+msgctxt "#32741"
+msgid "{0} ({1})"
+msgstr "{0} ({1})"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager_features.py
+msgctxt "#32742"
+msgid "Set {0} as the default sync provider? This replaces the current sync selections and clears features it does not support. Ratings and scrobbling are configured separately."
+msgstr "{0} als Standard-Synchronisierungsanbieter festlegen? Dadurch werden die aktuellen Synchronisierungsauswahlen ersetzt und nicht unterstützte Funktionen gelöscht. Bewertungen und Scrobbling werden separat konfiguriert."
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager_features.py
+msgctxt "#32743"
+msgid "Enable {0} as a ratings provider?"
+msgstr "{0} als Bewertungsanbieter aktivieren?"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager_features.py
+msgctxt "#32744"
+msgid "Enable scrobbling with {0}?"
+msgstr "Scrobbling mit {0} aktivieren?"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager.py
+msgctxt "#32745"
+msgid "Are you sure you want to disable {0}? The module and its features will be unavailable."
+msgstr "Möchtest du {0} wirklich deaktivieren? Das Modul und seine Funktionen sind dann nicht mehr verfügbar."
+
+#: /resources/tmdbhelper/lib/script/sync/provider_manager.py
+msgctxt "#32746"
+msgid "Disabling this module will remove it from:\n{0}"
+msgstr "Durch das Deaktivieren dieses Moduls wird es aus folgenden Bereichen entfernt:\n{0}"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_errors.py
+msgctxt "#32747"
+msgid "Provider module unavailable"
+msgstr "Anbietermodul nicht verfügbar"
+
+#: /resources/tmdbhelper/lib/script/sync/provider_errors.py
+msgctxt "#32748"
+msgid "The {0} module could not be loaded and its features are temporarily unavailable. Update the module to the latest version and try again. Your settings and synced data have been kept."
+msgstr "Das Modul {0} konnte nicht geladen werden und seine Funktionen sind vorübergehend nicht verfügbar. Aktualisiere das Modul auf die neueste Version und versuche es erneut. Deine Einstellungen und synchronisierten Daten wurden beibehalten."
+
+#: /resources/settings.xml
+msgctxt "#32749"
+msgid "Trakt settings"
+msgstr "Trakt-Einstellungen"
+
+#: /resources/settings.xml
+msgctxt "#32750"
+msgid "Configure Trakt list caching, genre icons, and next-episode calendar checks."
+msgstr "Trakt-Listen-Caching, Genre-Symbole und Kalenderprüfungen für nächste Episoden konfigurieren."
+
+#: /resources/settings.xml
+msgctxt "#32751"
+msgid "Poster image quality"
+msgstr "Poster-Bildqualität"
+
+#: /resources/settings.xml
+msgctxt "#32752"
+msgid "Fanart image quality"
+msgstr "Fanart-Bildqualität"
+
+#: /resources/settings.xml
+msgctxt "#32754"
+msgid "Choose the resolution of TMDb posters and actor portraits, or use the default image quality setting."
+msgstr "Legt die Auflösung von TMDb-Postern und Schauspielerporträts fest oder verwendet die Standardbildqualität."
+
+#: /resources/settings.xml
+msgctxt "#32755"
+msgid "Choose the resolution of TMDb fanart, landscape, and extra fanart, or use the default image quality setting."
+msgstr "Legt die Auflösung von TMDb-Fanart, Querformatbildern und zusätzlichem Fanart fest oder verwendet die Standardbildqualität."
+
+#: /resources/settings.xml
+msgctxt "#32756"
+msgid "TMDb account"
+msgstr "TMDb-Konto"
+
+#: /resources/settings.xml
+msgctxt "#32757"
+msgid "Sign in to your TMDb account using a web browser or QR code."
+msgstr "Über einen Webbrowser oder QR-Code bei deinem TMDb-Konto anmelden."
+
+#: /resources/settings.xml
+msgctxt "#32758"
+msgid "Sign out of your TMDb account and remove the saved authentication token."
+msgstr "Von deinem TMDb-Konto abmelden und das gespeicherte Authentifizierungstoken entfernen."
+
+#: /resources/settings.xml
+msgctxt "#32759"
+msgid "Basic"
+msgstr "Einfach"
+
+#: /resources/settings.xml
+msgctxt "#32760"
+msgid "Detailed"
+msgstr "Detailliert"
+
+#: /resources/settings.xml
+msgctxt "#32761"
+msgid "Show expired widget lists for up to"
+msgstr "Abgelaufene Widget-Listen anzeigen für maximal"
+
+#: /resources/settings.xml
+msgctxt "#32762"
+msgid "When a widget's TMDb list is older than its normal 6 hour cache, show the saved list straight away and download the new list after the widget has loaded. The new list appears the next time Kodi reloads the widget. Lists for today, such as Airing Today, always wait for new data. Off waits for new data every time."
+msgstr "Wenn eine TMDb-Liste eines Widgets älter als ihr regulärer 6-Stunden-Cache ist, die gespeicherte Liste sofort anzeigen und die neue Liste herunterladen, nachdem das Widget geladen wurde. Die neue Liste erscheint beim nächsten Neuladen des Kodi-Widgets. Listen für den aktuellen Tag, z. B. „Heute im TV“, warten immer auf neue Daten. Bei „Aus“ wird jedes Mal auf neue Daten gewartet."
+
+#: /resources/settings.xml
+msgctxt "#32763"
+msgid "Off"
+msgstr "Aus"
+
+#: /resources/settings.xml
+msgctxt "#32764"
+msgid "24 hours"
+msgstr "24 Stunden"
+
+#: /resources/settings.xml
+msgctxt "#32765"
+msgid "48 hours"
+msgstr "48 Stunden"
+
+#: /resources/settings.xml
+msgctxt "#32766"
+msgid "72 hours"
+msgstr "72 Stunden"
+
+#: /resources/settings.xml
+#: /resources/tmdbhelper/lib/items/context_random.py
+msgctxt "#32767"
+msgid "Play random"
+msgstr "Zufällig wiedergeben"
+
+#: /resources/settings.xml
+msgctxt "#32768"
+msgid "Show an option in the context menu to play a random movie or episode from a folder, choosing from the current page at each level."
+msgstr "„Zufällig wiedergeben“ im Kontextmenü anzeigen, um einen zufälligen Film oder eine zufällige Episode aus einem Ordner wiederzugeben. Dabei wird auf jeder Ebene der aktuellen Seite ausgewählt."
+
+#: /resources/tmdbhelper/lib/script/method/play_random.py
+msgctxt "#32769"
+msgid "No playable items found."
+msgstr "Keine abspielbaren Inhalte gefunden."
+
+#: /resources/tmdbhelper/lib/items/context_nextepisodes.py
+msgctxt "#32770"
+msgid "Browse next episodes"
+msgstr "Nächste Episoden durchsuchen"
+
+#: /resources/settings.xml
+msgctxt "#32771"
+msgid "Extra fanart slots to cycle"
+msgstr "Zusätzliche Fanart-Slots zum Durchblättern"
+
+#: /resources/settings.xml
+msgctxt "#32772"
+msgid "Choose which extra fanart slots (fanart1 to fanart9) are included when cycling image sources such as Art(fanart{x}). The main fanart is always included."
+msgstr "Legt fest, welche zusätzlichen Fanart-Slots (fanart1 bis fanart9) beim Durchblättern von Bildquellen wie Art(fanart{x}) einbezogen werden. Die Haupt-Fanart wird immer einbezogen."
+
+#: /resources/tmdbhelper/lib/script/method/tmdb.py
+msgctxt "#32773"
+msgid "Choose media type"
+msgstr "Medientyp auswählen"
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32774"
+msgid "List name"
+msgstr "Listenname"
+
+#: /resources/tmdbhelper/lib/sync/providers/tmdb/actions/userlist.py
+msgctxt "#32775"
+msgid "List description"
+msgstr "Listenbeschreibung"
+
+#: /resources/settings.xml
+msgctxt "#32776"
+msgid "Sync providers"
+msgstr "Synchronisierungsanbieter"
