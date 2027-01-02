@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: XBMC-Addons\n"
 "Report-Msgid-Bugs-To: alanwww1@xbmc.org\n"
 "POT-Creation-Date: 2014-10-26 17:05+0000\n"
-"PO-Revision-Date: 2026-12-24 12:00+0100\n"
+"PO-Revision-Date: 2027-01-02 12:00+0100\n"
 "Last-Translator: 3vtv\n"
 "Language-Team: POLISH\n"
 "Language: pl_PL\n"
@@ -250,12 +250,12 @@ msgstr "Usunięto {} pozycji z pamięci podręcznej"
 #: /resources/settings.xml
 msgctxt "#32052"
 msgid "Delete item cache"
-msgstr "Usuń pamięć podręczną pozycji"
+msgstr "Wyczyść pamięć podręczną pozycji"
 
 #: /resources/settings.xml
 msgctxt "#32053"
 msgid "Delete cached TMDb item details for troubleshooting. Routine deletion slows lookups and increases API requests."
-msgstr "Usuń pamięć podręczną pozycji TMDb, by rozwiązać problemy. Regularne usuwanie spowalnia wyszukiwanie i zwiększa liczbę zapytań do API."
+msgstr "Wyczyść pamięć podręczną pozycji TMDb, by rozwiązać problemy. Regularne czyszczenie spowalnia wyszukiwanie i zwiększa liczbę zapytań do API."
 
 msgctxt "#30029"
 msgid "Hebrew (Israel)"
@@ -604,7 +604,7 @@ msgstr "Utwórz nowego playera"
 #: /resources/tmdbhelper/lib/player/configure.py
 msgctxt "#32141"
 msgid "Delete fallback"
-msgstr "Usuń rozwiązanie zastępcze"
+msgstr "Usuń player zastępczy"
 
 #: /resources/lib/container.py
 msgctxt "#32117"
@@ -958,7 +958,7 @@ msgstr "Listy na czasie"
 #: /resources/lib/plugin.py
 msgctxt "#32209"
 msgid "Popular Lists"
-msgstr "Popularne listy"
+msgstr "Listy popularne"
 
 #: /resources/lib/plugin.py
 msgctxt "#32210"
@@ -1073,7 +1073,7 @@ msgstr "Wybierz pozycję"
 #: /resources/lib/userdiscover.py
 msgctxt "#32237"
 msgid "Clear Discover History"
-msgstr "Wyczyść historię 'Odkrywaj'"
+msgstr "Wyczyść historię „Odkrywaj”"
 
 #: /resources/lib/userdiscover.py
 msgctxt "#32240"
@@ -1645,7 +1645,7 @@ msgstr "Opóźnienie rozwiązywania linku (s)"
 #: /resources/settings.xml
 msgctxt "#32377"
 msgid "Online monitor artwork"
-msgstr "Grafiki online w monitorze obrazów"
+msgstr "Grafiki online w monitorze"
 
 #: /resources/lib/addon/plugin.py
 msgctxt "#32365"
@@ -1690,7 +1690,7 @@ msgstr "Oceny online w monitorze"
 #: /resources/settings.xml
 msgctxt "#32373"
 msgid "Resolve library STRM only"
-msgstr "Ogranicz rozwiązywanie linków do plików STRM biblioteki"
+msgstr "Ogranicz rozwiązywanie linków do STRM biblioteki"
 
 #: /resources/settings.xml
 msgctxt "#32388"
@@ -1720,7 +1720,7 @@ msgstr "Tworzę okno dialogowe playerów"
 #: /resources/settings.xml
 msgctxt "#32396"
 msgid "Delete list cache"
-msgstr "Usuń pamięć podręczną list"
+msgstr "Wyczyść pamięć podręczną list"
 
 #: /resources/tmdbhelper/lib/script/method/image_functions.py
 msgctxt "#32399"
@@ -1735,7 +1735,7 @@ msgstr "Synchronizacja"
 #: /resources/settings.xml
 msgctxt "#32387"
 msgid "Delete {} Cache"
-msgstr "Usuń pamięć podręczną {}"
+msgstr "Wyczyść pamięć podręczną {}"
 
 #: /resources/lib/script/router.py
 msgctxt "#32390"
@@ -1815,7 +1815,7 @@ msgstr "Limit wątków"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32411"
-msgid "Providers"
+msgid "Watch Providers"
 msgstr "Dostawcy"
 
 #: /resources/lib/api/tmdb/discover.py
@@ -1846,7 +1846,7 @@ msgstr "Premiery"
 #: /resources/lib/script/sync.py
 msgctxt "#32418"
 msgid "Add text before the certification, such as Rated before PG. Refresh cached items to apply changes."
-msgstr "Dodaj tekst przed kategorią wiekową, np. „Ocenione” przed „PG”. Odśwież pozycje z pamięci podręcznej, aby zastosować zmiany."
+msgstr "Dodaj tekst przed kategorią wiekową, np. „Kategoria” przed „PG”. Odśwież pozycje z pamięci podręcznej, aby zastosować zmiany."
 
 #: /resources/settings.xml
 msgctxt "#32419"
@@ -1921,7 +1921,7 @@ msgstr "Wprowadź QUERYKEY w miejscu zapytania wyszukiwania"
 #: /resources/settings.xml
 msgctxt "#32436"
 msgid "Details"
-msgstr "Informacje"
+msgstr "Szczegóły"
 
 #: /resources/settings.xml
 msgctxt "#32437"
@@ -2006,7 +2006,7 @@ msgstr "Obserwowane (wydane)"
 #: /resources/lib/addon/consts.py
 msgctxt "#32457"
 msgid "Watchlist (Anticipated)"
-msgstr "Obserwowane (Wyczekiwane)"
+msgstr "Obserwowane (nadchodzące)"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32458"
@@ -2166,7 +2166,7 @@ msgstr "Zastępczy typ kontenera"
 #: /resources/settings.xml
 msgctxt "#32498"
 msgid "Use the container's content type when an item has no media type. May cause incorrect matches."
-msgstr "Użyj typu zawartości kontenera, gdy pozycja nie ma typu nośnika. Może powodować nieprawidłowe dopasowania."
+msgstr "Użyj typu zawartości kontenera, gdy pozycja nie ma typu mediów. Może powodować nieprawidłowe dopasowania."
 
 #: /resources/settings.xml
 msgctxt "#32499"
@@ -2516,8 +2516,8 @@ msgstr "Usługi"
 
 #: /resources/settings.xml
 msgctxt "#32019"
-msgid "Fanart.tv key"
-msgstr "Klucz Fanart.tv"
+msgid "Fanart.tv client key"
+msgstr "Klucz klienta Fanart.tv"
 
 #: /resources/settings.xml
 msgctxt "#32021"
@@ -2736,8 +2736,8 @@ msgstr "Nie zainstalowano żadnych dostawców ocen."
 
 #: /resources/settings.xml
 msgctxt "#32591"
-msgid "Provider priority"
-msgstr "Priorytet dostawców"
+msgid "Ratings provider priority"
+msgstr "Priorytet dostawców ocen"
 
 #: /resources/settings.xml
 msgctxt "#32592"
@@ -2837,7 +2837,7 @@ msgstr "Pokazuj powiadomienie, gdy połączenie z usługą nie powiedzie się."
 #: /resources/settings.xml
 msgctxt "#32613"
 msgid "Show Browse lists in the item context menu."
-msgstr "Pokazuj „Przeglądaj listy” w menu kontekstowym pozycji."
+msgstr "Pokazuj „Przeglądaj infolisty” w menu kontekstowym pozycji."
 
 #: /resources/settings.xml
 msgctxt "#32614"
@@ -2852,7 +2852,7 @@ msgstr "Pokazuj akcje konta TMDb w menu kontekstowym pozycji."
 #: /resources/settings.xml
 msgctxt "#32616"
 msgid "Show Refresh details in the item context menu."
-msgstr "Pokazuj „Odśwież szczegóły” w menu kontekstowym pozycji."
+msgstr "Pokazuj „Odśwież informacje” w menu kontekstowym pozycji."
 
 #: /resources/settings.xml
 msgctxt "#32617"
@@ -2976,7 +2976,7 @@ msgstr "Wybierz folder zawierający niestandardowe ikony gatunków Trakt."
 
 #: /resources/settings.xml
 msgctxt "#32641"
-msgid "Choose the folder containing custom TMDb watch-provider icons."
+msgid "Choose the folder containing custom TMDb watch provider icons."
 msgstr "Wybierz folder zawierający niestandardowe ikony dostawców TMDb."
 
 #: /resources/settings.xml
@@ -3111,8 +3111,8 @@ msgstr "Odłącz swoje konto Trakt od TMDbHelper."
 
 #: /resources/settings.xml
 msgctxt "#32668"
-msgid "Open settings"
-msgstr "Otwórz ustawienia"
+msgid "MDbList settings"
+msgstr "Ustawienia MDbList"
 
 #: /resources/settings.xml
 msgctxt "#32669"
@@ -3232,7 +3232,7 @@ msgstr "Wybierz niestandardową lokalizację pamięci podręcznej obrazów."
 #: /resources/settings.xml
 msgctxt "#32695"
 msgid "Delete cached TMDb list details for troubleshooting. Lists will be downloaded again when needed."
-msgstr "Usuń pamięć podręczną list TMDb, by rozwiązać problemy. Listy zostaną ponownie pobrane w razie potrzeby."
+msgstr "Wyczyść pamięć podręczną list TMDb, by rozwiązać problemy. Listy zostaną ponownie pobrane w razie potrzeby."
 
 #: /resources/settings.xml
 msgctxt "#32696"
@@ -3517,7 +3517,7 @@ msgstr "Wybierz rozdzielczość plakatów i portretów aktorów z TMDb lub skorz
 #: /resources/settings.xml
 msgctxt "#32755"
 msgid "Choose the resolution of TMDb fanart, landscape, and extra fanart, or use the default image quality setting."
-msgstr "Wybierz rozdzielczość fanartów, landscape'ów i dodatkowych fanartów TMDb lub skorzystaj z domyślnych ustawień jakości obrazu."
+msgstr "Wybierz rozdzielczość fanartów, landscape’ów i dodatkowych fanartów TMDb lub skorzystaj z domyślnych ustawień jakości obrazu."
 
 #: /resources/settings.xml
 msgctxt "#32756"
@@ -3547,7 +3547,7 @@ msgstr "Szczegółowy"
 #: /resources/settings.xml
 msgctxt "#32761"
 msgid "Show expired widget lists for up to"
-msgstr "Pokaż wygasłe listy widżetów do maks."
+msgstr "Pokazuj wygasłe listy widżetów przez maks."
 
 #: /resources/settings.xml
 msgctxt "#32762"
@@ -3598,7 +3598,7 @@ msgstr "Przeglądaj następne odcinki"
 #: /resources/settings.xml
 msgctxt "#32771"
 msgid "Extra fanart slots to cycle"
-msgstr "Dodatkowe sloty fanartów do wyświetlania cyklicznego"
+msgstr "Dodatkowe sloty fanartów w cyklu"
 
 #: /resources/settings.xml
 msgctxt "#32772"
@@ -3619,3 +3619,8 @@ msgstr "Nazwa listy"
 msgctxt "#32775"
 msgid "List description"
 msgstr "Opis listy"
+
+#: /resources/settings.xml
+msgctxt "#32776"
+msgid "Sync providers"
+msgstr "Dostawcy synchronizacji"
