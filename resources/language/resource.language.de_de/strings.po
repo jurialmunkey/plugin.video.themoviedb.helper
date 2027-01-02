@@ -803,7 +803,7 @@ msgstr "Im TV"
 #: /resources/lib/plugin.py
 msgctxt "#32183"
 msgid "Next Aired Library"
-msgstr "Nächste Ausstrahlungen (Bibliothek)"
+msgstr "Ausstrahlungskalender (Bibliothek)"
 
 #: /resources/lib/plugin.py
 msgctxt "#32184"
@@ -2011,7 +2011,7 @@ msgstr "Merkliste (Erwartet)"
 #: /resources/lib/items/basedir.py
 msgctxt "#32458"
 msgid "Airing Next Library"
-msgstr "Nächste Ausstrahlung (Bibliothek)"
+msgstr "Nächste Ausstrahlungen (Bibliothek)"
 
 #: /resources/lib/items/basedir.py
 msgctxt "#32459"
@@ -2912,7 +2912,7 @@ msgstr "Episoden derselben Serie, die am selben Tag ausgestrahlt werden, zu eine
 #: /resources/settings.xml
 msgctxt "#32628"
 msgid "Open the local TV show from entries in the next-aired library calendar."
-msgstr "Die lokale Serie aus Einträgen im Bibliothekskalender für die nächste Ausstrahlung öffnen."
+msgstr "Die lokale Serie aus Einträgen im Bibliothekskalender für die nächsten Ausstrahlungen öffnen."
 
 #: /resources/settings.xml
 msgctxt "#32629"
