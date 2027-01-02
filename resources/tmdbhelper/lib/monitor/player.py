@@ -7,6 +7,22 @@ from tmdbhelper.lib.addon.thread import SafeThread
 from tmdbhelper.lib.monitor.scrobbler import PlayerScrobblerFactory
 
 
+NOT_PLAYING_ERROR = 'Kodi is not playing any'
+
+
+def ignore_not_playing(func):
+    """ decorator to abandon calls which Kodi runs after playback has already ended """
+
+    def wrapper(self, *args, **kwargs):
+        try:
+            return func(self, *args, **kwargs)
+        except RuntimeError as exc:
+            if not str(exc).startswith(NOT_PLAYING_ERROR):
+                raise
+
+    return wrapper
+
+
 class PlayerItem():
     def __init__(self, parent):
         self._parent = parent
@@ -291,6 +307,7 @@ class PlayerMonitor(Player, CommonMonitorFunctions):
         self.scrobbler_update()
         self.scrobbler.stop(self.tmdb_type, self.tmdb_id)
 
+    @ignore_not_playing
     def scrobbler_sync(self):
         if not self.scrobbler or not self.isPlayingVideo():
             return
@@ -302,6 +319,7 @@ class PlayerMonitor(Player, CommonMonitorFunctions):
         self.scrobbler_update()
         self.scrobbler.sync(self.tmdb_type, self.tmdb_id)
 
+    @ignore_not_playing
     def scrobbler_update(self):
         if not self.scrobbler or not self.isPlayingVideo():
             return
@@ -433,6 +451,7 @@ class PlayerMonitor(Player, CommonMonitorFunctions):
     def on_fullscreen(self):
         self.scrobbler_sync()
 
+    @ignore_not_playing
     def get_playingitem(self):
         # Check that video other than dummy splash video is playing
         if self.getPlayingFile() and self.getPlayingFile().endswith('dummy.mp4'):
