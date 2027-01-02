@@ -823,7 +823,7 @@ msgstr "Alle"
 #: /resources/lib/plugin.py
 msgctxt "#32187"
 msgid "Collections"
-msgstr "Sammlungen"
+msgstr "Filmreihen"
 
 #: /resources/lib/plugin.py
 msgctxt "#32188"
@@ -848,7 +848,7 @@ msgstr "Bilder"
 #: /resources/lib/plugin.py
 msgctxt "#32192"
 msgid "Collection"
-msgstr "Sammlung"
+msgstr "Kollektion"
 
 #: /resources/lib/plugin.py
 msgctxt "#32193"
@@ -1293,12 +1293,12 @@ msgstr "Ähnlich wie"
 #: /resources/lib/script.py
 msgctxt "#32289"
 msgid "Add to collection"
-msgstr "Zur Sammlung hinzufügen"
+msgstr "Zur Kollektion hinzufügen"
 
 #: /resources/lib/script.py
 msgctxt "#32290"
 msgid "Remove from collection"
-msgstr "Aus Sammlung entfernen"
+msgstr "Aus Kollektion entfernen"
 
 #: /resources/lib/script.py
 msgctxt "#32291"
@@ -2787,12 +2787,12 @@ msgstr "Deine nächsten Filme"
 #: /resources/settings.xml
 msgctxt "#32603"
 msgid "Update collections"
-msgstr "Sammlungen aktualisieren"
+msgstr "Kollektionen aktualisieren"
 
 #: /resources/settings.xml
 msgctxt "#32604"
 msgid "Discover new movie collections daily and refresh older ones for Your Next Movies after its first use."
-msgstr "Täglich neue Filmsammlungen entdecken und ältere Sammlungen für „Deine nächsten Filme“ nach der ersten Verwendung aktualisieren."
+msgstr "Täglich neue Filmkollektionen entdecken und ältere Sammlungen für „Deine nächsten Filme“ nach der ersten Verwendung aktualisieren."
 
 #: /resources/settings.xml
 msgctxt "#32605"
@@ -2802,12 +2802,12 @@ msgstr "Tägliches Anfrage-Limit"
 #: /resources/settings.xml
 msgctxt "#32606"
 msgid "Limit daily movie collection requests, including retries. New collections take priority over overdue refreshes."
-msgstr "Tägliche Anfragen für Filmsammlungen einschließlich Wiederholungsversuchen begrenzen. Neue Sammlungen haben Vorrang vor überfälligen Aktualisierungen."
+msgstr "Tägliche Anfragen für Filmkollektionen einschließlich Wiederholungsversuchen begrenzen. Neue Kollektionen haben Vorrang vor überfälligen Aktualisierungen."
 
 #: /resources/tmdbhelper/lib/items/directories/sync/mapper_nextmovies.py
 msgctxt "#32607"
 msgid "Drop collection"
-msgstr "Sammlung entfernen"
+msgstr "Kollektion entfernen"
 
 #: /resources/settings.xml
 msgctxt "#32608"
@@ -3152,7 +3152,7 @@ msgstr "Wähle einen Merklistenanbieter, installiere einen oder wähle „Keine�
 #: /resources/settings.xml
 msgctxt "#32678"
 msgid "Choose a collection provider, install one, or select None to disable collection lists."
-msgstr "Wähle einen Sammlungsanbieter, installiere einen oder wähle „Keine“, um Sammlungslisten zu deaktivieren."
+msgstr "Wähle einen Kollektionsanbieter, installiere einen oder wähle „Keine“, um Kollektionslisten zu deaktivieren."
 
 #: /resources/settings.xml
 msgctxt "#32680"
